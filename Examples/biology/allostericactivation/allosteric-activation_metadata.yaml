@@ -1,0 +1,55 @@
+id: "allosteric-activation"
+name: "allosteric activation"
+description: "Binding constants"
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["allosteric", "activation", "enzyme", "substrate", "activator", "product"]
+
+date:
+  last_tested: 2026-06-26
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: true
+  vcell_errors: 
+  simulation_methods: [ "ode", "ssa", "nf", "vcell" ]
+  nfsim_compatible: true
+  molclustpy_compatible: false    
+  comments: " cannot access local variable 'stdout_str' where it is not associated with a value"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: false 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: true
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/allosteric-activation.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["test-models"]
+  featured: false
+  difficulty: "advanced"
+ 

@@ -1,0 +1,62 @@
+id: "jnk-mapk-signaling"
+name: "jnk mapk signaling"
+description: "JNK MAPK Signaling: Scaffold-mediated activation and feedback."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["jnk", "mapk", "signaling", "mkk7", "jip1", "v_dephos"]
+date:
+  last_tested: 2026-07-07
+
+category: "signaling"
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  bngp_compatible: true 
+  vcell_compatible: true 
+  vcell_errors: "RuntimeException-Application 'NFSim app' has no generated Math, Failed to generate new Math: not mass action: flattened Kf for reactionRule(r5) is not numeric, exp = '(3.0 * Total_pJNK / (250.0 + Total_pJNK))' MappingException-not mass action: flattened Kf for reactionRule(r5) is not numeric, exp = '(3.0 * Total_pJNK / (250.0 + Total_pJNK))'"
+  simulation_methods: ["ode", "ssa"]
+  molclustpy_compatible: false 
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+  nfsim_compatible: true 
+  comments: "false in orignal metadata.yaml file, but runs with bng2; mcp: cannot access local variable 'stdout_str' where it is not associated with a value"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/jak-stat-cytokine-signaling.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+
+

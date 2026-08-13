@@ -1,0 +1,56 @@
+id: "dual-site-phosphorylation"
+name: "dual site phosphorylation"
+description: "Dual-site phosphorylation: Requires two sequential modifications for activity."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["dual", "site", "phosphorylation", "kinase", "phosphatase", "substrate"]
+
+date:
+  last_tested: 2026-07-02
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true 
+  bngp_compatible: true
+  vcell_compatible: true 
+  vcell_errors: "#put actions outside of model, however, does not run simulation: Failed to generate new Math, Reactant Site state!? and its matching Product Site state~on have incompatible Bond Types. "
+  simulation_methods: ["ode", "ssa","nf"]
+  nfsim_compatible: false  
+  molclustpy_compatible: false 
+  comments: "NFSim: #true in original metadata.yaml, nf works on bngp but not bng2:  You created a reaction (_R2) that deletes a molecule, but you did not use the 'DeleteMolecules' keyword cannot access local variable 'stdout_str' where it is not associated with a value"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: false
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: true
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/dual-site-phosphorylation.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+

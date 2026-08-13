@@ -1,0 +1,24 @@
+id: "Lin_TCR_2019"
+name: "Lin 2019"
+description: "TCR signaling"
+tags: ["published", "literature", "immune", "lin", "tcr", "2019", "pmhc", "lck", "shp", "zap", "mek", "erk"]
+category: "other"
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  bng2_compatible: true
+  simulation_methods: ["ode", "ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/literature/Lin_TCR_2019.bngl"
+playground:
+  visible: true
+  gallery_categories: ["immunology"]
+  featured: false
+  difficulty: "intermediate"

@@ -1,0 +1,62 @@
+id: "parp1-mediated-dna-repair"
+name: "parp1 mediated dna repair"
+description: "PARP1-mediated DNA damage sensing and repair."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["parp1", "mediated", "dna", "repair", "par", "nad", "v_parylate"]
+
+date:
+  last_tested: 2026-07-12
+
+category: "signaling"
+biol_categories: ["dna_repair"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: false
+  vcell_errors: "Encountered DeleteMolecules at line 71"
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+  nfsim_compatible: true
+  molclustpy_compatible: false
+  comments: "changed nfsim_compatible to true. MCP There was an issue parsing BNGL file parp1-mediated-dna-repair.bnglFailed to parse action generate_network({overwrite=>1,max_stoich=>{PAR=>20}})"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: true
+  uses_exclude_include_reactants: false
+  uses_functions: true
+  uses_compartments: false
+  uses_energy: false
+  
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/parp1-mediated-dna-repair.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["cell-cycle","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+
+

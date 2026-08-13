@@ -1,0 +1,66 @@
+id: "Barua_2013"
+name: "Barua 2013"
+description: "JAK2-SH2B signaling"
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+citation:
+  year: "2013"
+  pmid: "24086117"  
+  reference: "Barua & Hlavacek, 2013"
+
+tags: ["published", "barua", "2009", "s", "j"]
+date:
+  last_tested: 2026-07-15
+
+category: "regulation"
+biol_categories: ["regulation"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: false
+  vcell_errors: "Encountered I at line 45"
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: false
+  uses_compartments: false
+  nfsim_compatible: true
+  molclustpy_compatible: false
+  mpd_compatible: true
+  comments: "nfsim false in original but runs with bng2   MCP There was an issue parsing BNGL file: Barua_2013.bnglFailed to parse action generate_network({overwrite=>1,max_stoich=>{APC=>1,AXIN=>1,bCat=>1}});"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_functions: false
+  uses_compartments: false
+  uses_energy: false
+  
+
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/cell-regulation/Barua_2013.bngl"
+ 
+playground:
+  visible: true
+  gallery_categories: ["cancer"]
+  featured: false
+  difficulty: "intermediate"
+ 
+
+

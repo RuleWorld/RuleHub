@@ -1,0 +1,54 @@
+id: "blood-coagulation-thrombin"
+name: "blood coagulation thrombin"
+description: "Blood coagulation: Thrombin burst and feedback propagation."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["blood", "coagulation", "thrombin", "signaling"]
+
+date:
+  last_tested: 2026-06-26
+
+biol_categories: ["signaling"]
+
+comp_categories: ["tutorial"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: true
+  vcell_errors: " Encountered TotalRate "
+  simulation_methods: ["ode", "ssa", "nf"]
+  nfsim_compatible: true         
+  molclustpy_compatible: true
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: false 
+  uses_totalrate: true
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/blood-coagulation-thrombin.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["immunology", "test-models"]
+  featured: false
+  difficulty: "advanced"
+ 

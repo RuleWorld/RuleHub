@@ -1,0 +1,61 @@
+id: "ras-gef-gap-cycle"
+name: "ras gef gap cycle"
+description: "Ras-GEF-GAP cycle with explicit nucleotide exchange."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["ras", "gef", "gap", "cycle", "sos", "rasgap", "v_gef", "v_gap"]
+date:
+  last_tested: 2026-07-13
+
+category: "signaling"
+biol_categories: ["cycle"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: true
+  vcell_errors: 
+  simulation_methods: ["ode", "ssa", "nf"]
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+  nfsim_compatible: true
+  molclustpy_compatible: true
+  comments: "vcell put actions out of model"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_functions: true
+  uses_compartments: false
+  uses_energy: false
+  
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/ras-gef-gap-cycle.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["cancer","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+
+

@@ -1,0 +1,24 @@
+id: "Lang_2024"
+name: "Lang 2024"
+description: "Cell cycle regulation"
+tags: ["published", "lang", "2024", "e2f", "rb1", "ppp2r2b", "ccnb_promoter", "ccna", "ccna_promoter", "foxm1_promoter", "ensa_arpp19"]
+category: "signaling"
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: true
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/growth-factor-signaling/Lang_2024.bngl"
+playground:
+  visible: true
+  gallery_categories: ["cell-cycle"]
+  featured: false
+  difficulty: "intermediate"

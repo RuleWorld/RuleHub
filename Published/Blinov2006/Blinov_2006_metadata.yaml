@@ -1,0 +1,65 @@
+id: "Blinov_2006"
+name: "Blinov 2006"
+description: "Phosphotyrosine signaling"
+contributors:
+  - name: "Nabil Mardhy"
+
+citation:
+  year: "2006"
+  pmid: "16233948"  
+  reference: "Blinov et al., 2006"
+
+tags: ["published", "immunology", "baruabcr", "2012", "bcr", "lyn", "fyn", "csk", "pag", "syk"]
+date:
+  last_tested: 2026-07-16
+
+category: "immunology"
+biol_categories: ["immunology"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  bngp_compatible: true
+  vcell_compatible: false
+  vcell_errors: "Encountered = at line 67"
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: false
+  uses_compartments: false
+  nfsim_compatible: true
+  molclustpy_compatible: false
+  mpd_compatible: true
+  comments: "nfsim false in original but runs with bngp2 if lower numbers of molecules     MCP cannot access local variable stdout_str where it is not associated with a value (after removing sparse)"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_functions: false
+  uses_compartments: false
+  uses_energy: false
+  
+
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/complex-models/Blinov_2006.bngl"
+
+playground:
+  visible: true
+  gallery_categories: ["cell-cycle"]
+  featured: false
+  difficulty: "intermediate"
+
+
+

@@ -1,0 +1,55 @@
+id: "checkpoint-kinase-signaling"
+name: "checkpoint kinase signaling"
+description: "DNA Checkpoint: ATM/ATR mediated damage sensing."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["checkpoint", "kinase", "signaling", "dna", "atm", "atr", "chk1", "chk2", "p53", "cdc25"]
+
+date:
+  last_tested: 2026-07-01
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true 
+  bngp_compatible: true
+  vcell_compatible: true 
+  vcell_errors: "import works but simulation fails: RuntimeException-Application 'NFSim app' has no generated Math"
+  simulation_methods: ["ode", "ssa"]
+  nfsim_compatible: true 
+  molclustpy_compatible: true
+  comments: "false in original metadata.yaml, but runs with nf on bng2  "
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: true 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/checkpoint-kinase-signaling.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["cancer","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 

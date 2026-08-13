@@ -1,0 +1,55 @@
+id: "polymer"
+name: "polymer"
+description: "Polymerization model"
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["published", "tutorials", "nfsim", "polymer", "a", "b", "c", "simulate_nf"]
+
+date:
+  last_tested: 2026-06-30
+
+biol_categories: ["tutorial"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true  
+  vcell_compatible: true
+  vcell_errors:
+  simulation_methods: ["ode", "ssa","nf"]
+  nfsim_compatible: true         
+  molclustpy_compatible: false  
+  comments: "bng2: true in original metadata.yaml, but when ran in bionetgen shows this error: WARNING: Species with more than 20 molecules will be labeled with the Quasi method.readNFspecies::Reading from file polymer.species cannot access local variable 'stdout_str' where it is not associated with a value"
+
+features:
+  uses_generate_network: false
+  default_sim_command: "nf" 
+  uses_energy: false
+  uses_functions: true 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "tutorial"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/tutorials/polymer.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["tutorials"]
+  featured: false
+  difficulty: "advanced"
+ 

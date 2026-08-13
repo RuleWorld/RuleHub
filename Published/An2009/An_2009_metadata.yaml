@@ -1,0 +1,67 @@
+id: "An_2009"
+name: "An 2009"
+description: "TLR4 signaling"
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+citation:
+  year: "2009"
+  pmid: "18835283"  
+  reference: "An & Faeder, 2009"
+
+tags: ["published", "immunology", "an", "2009", "cd14", "md2", "tlr4", "tram", "trif", "sarm", "traf4", "irak1"]
+date:
+  last_tested: 2026-07-14
+
+category: "immunology"
+biol_categories: ["immunology"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: false
+  vcell_errors: "Encountered ! at line 183"
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: false
+  uses_compartments: false
+  nfsim_compatible: false
+  molclustpy_compatible: false
+  mpd_compatible: false
+  comments: "nfsim did not run successfully at line 242 I can only handle a site that has 0 or 1 bonds in pattern: O13_P1 You gave me 2 instead for component Activation      MCP There was an issue parsing BNGL file NoneAction argument atol not recognized! Check to make sure action is correctly formatted     bngp Simulation failed NFsim simulation failed NFsim completed but output file /model.gdat not found"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_functions: false
+  uses_compartments: false
+  uses_energy: false
+  
+
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/immune-signaling/An_2009.bngl"
+ 
+playground:
+  visible: true
+  gallery_categories: ["immunology"]
+  featured: false
+  difficulty: "intermediate"
+ 
+
+

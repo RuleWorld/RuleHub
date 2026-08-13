@@ -1,0 +1,24 @@
+id: "Model_ZAP"
+name: "Model ZAP"
+description: "ZAP-70 recruitment"
+tags: ["published", "immunology", "nfsim", "model", "zap", "kon", "a", "cbl", "cd16", "lck", "ligand", "zeta", "dead"]
+category: "immunology"
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  bng2_compatible: true
+  simulation_methods: ["nf"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: true
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/immune-signaling/Model_ZAP.bngl"
+playground:
+  visible: false
+  gallery_categories: ["immunology"]
+  featured: false
+  difficulty: "advanced"

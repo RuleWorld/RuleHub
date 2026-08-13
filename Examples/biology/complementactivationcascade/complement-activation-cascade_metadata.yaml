@@ -1,0 +1,55 @@
+id: "complement-activation-cascade"
+name: "complement activation cascade"
+description: "Complement System: Pathogen opsonization and the Alternative Pathway."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["complement", "activation", "cascade", "c3", "fb", "c5", "mac", "surf"]
+
+date:
+  last_tested: 2026-07-02
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true 
+  bngp_compatible: true
+  vcell_compatible: false
+  vcell_errors:  "Encountered -> at line 85" 
+  simulation_methods: ["ode", "ssa"]
+  nfsim_compatible: true  
+  molclustpy_compatible: false 
+  comments: "#IndexError: list index out of range"
+
+features:
+  uses_generate_network: false
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: false
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/complement-activation-cascade.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["immunology","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 

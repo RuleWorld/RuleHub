@@ -1,24 +1,62 @@
 id: "ire1a-xbp1-er-stress"
 name: "ire1a xbp1 er stress"
 description: "IRE1a/XBP1 ER Stress: Chaperone buffering and mRNA decay (RIDD)."
+
 contributors:
   - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
 tags: ["ire1a", "xbp1", "er", "stress", "ire1", "bip", "unfolded", "ridd_target"]
+date:
+  last_tested: 2026-07-07
+
 category: "signaling"
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
 compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
   bng2_compatible: true
-  simulation_methods: ["ode"]
-  uses_compartments: false
+  bngp_compatible: true
+  vcell_compatible: false
+  vcell_errors: "Encountered -> at line 69"
+  simulation_methods: ["ode", "ssa"]
+  molclustpy_compatible: true
   uses_energy: false
   uses_functions: true
-  nfsim_compatible: false
+  uses_compartments: false
+  nfsim_compatible: true
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: true
+  uses_exclude_include_reactants: false
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+
 source:
   origin: "ai-generated"
   original_format: "bngl"
   original_repository: "bionetgen-web-simulator"
   source_path: "example-models/ire1a-xbp1-er-stress.bngl"
+ 
 playground:
   visible: false
   gallery_categories: ["test-models"]
   featured: false
   difficulty: "advanced"
+ 
+
+
+

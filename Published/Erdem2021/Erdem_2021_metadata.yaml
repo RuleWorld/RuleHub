@@ -1,0 +1,40 @@
+id: "Erdem_2021"
+name: "Erdem 2021"
+description: "InsR/IGF1R signaling"
+
+citation:
+  year: "2021"
+  pmid: "34191793"
+  reference: "Erdem et al., 2021"
+  
+tags: ["published", "erdem", "2021", "igf1", "ins", "igf1r", "insr", "irs", "sos", "ras", "raf"]
+category: "signaling"
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  bng2_compatible: false
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  nfsim_compatible: false
+  uses_cbngl_compartments: false
+  uses_vcell_compartments: false
+  uses_energy: false
+  uses_functions: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_generate_network: true
+  default_sim_command: simulate
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/complex-models/Erdem_2021.bngl"
+playground:
+  visible: false
+  gallery_categories: ["metabolism"]
+  featured: false
+  difficulty: "advanced"

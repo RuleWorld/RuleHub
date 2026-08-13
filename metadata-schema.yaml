@@ -16,7 +16,7 @@ citation:
   doi: string     # DOI only, no link
   pmid: string    # PubMed ID only, no link
   url: string      # either journal link or preprint link or website link
-  reference: string  # regular citation string, e.g. "Author et al., Journal, Year, Volume, Pages"
+  reference: string  # website or a regular citation string, e.g. "Author, Year" (for 1 author); "Author & Author, Year" (for 2 authors); "Author et al., Year" (for 3+ authors)
 
 date:
   created: YYYY-MM-DD
@@ -33,6 +33,8 @@ comp_categories:
   - enum(tutorial, validation, showcase, computer-science, other, compartments, energy, feature-demos, nfsim, processes, wacky, cs, ml, other)
 
 compatibility:
+  database_visible: boolean
+  bngp_compatible: boolean
   bng2_compatible: boolean
   min_bng_version: string
   rr_compatible: boolean     
@@ -43,6 +45,7 @@ compatibility:
   simulation_methods:
     - enum(ode, ssa, nf, pla, hybrid, molclustpy, vcell)
   nfsim_compatible: boolean
+  mpd_compatible: boolean
   excluded: boolean
 
 features:

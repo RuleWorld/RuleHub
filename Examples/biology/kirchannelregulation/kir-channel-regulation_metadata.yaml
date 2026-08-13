@@ -1,0 +1,62 @@
+id: "kir-channel-regulation"
+name: "kir channel regulation"
+description: "Kir Channel Regulation: PIP2 modulation and G-protein potentiation."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["kir", "channel", "regulation", "pip2", "gbg", "v_opening", "v_gbg_factor"]
+date:
+  last_tested: 2026-07-07
+
+category: "signaling"
+
+biol_categories: ["regulation"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  bngp_compatible: true 
+  vcell_compatible: false
+  vcell_errors: "Function 'v_opening can not be added, function v_gbg_factor() not found as a bngl function or as a vcell built-in function"
+  simulation_methods: ["ode", "ssa"]
+  molclustpy_compatible: false 
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+  nfsim_compatible: false # 
+  comments: "Composite Functions (functions that call other functions) cannot have references to observables. "
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/kir-channel-regulation.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+
+

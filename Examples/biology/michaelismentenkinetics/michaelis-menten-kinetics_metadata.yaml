@@ -1,0 +1,61 @@
+id: "michaelis-menten-kinetics"
+name: "michaelis menten kinetics"
+description: "Kinetic Constants"
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["michaelis", "menten", "kinetics", "e", "s", "p", "generate_network", "simulate", "writesbml"]
+
+date:
+  last_tested: 2026-07-09
+
+category: "signaling"
+biol_categories: ["kinetics"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  bngp_compatible: true
+  vcell_compatible: true
+  vcell_errors:
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+  nfsim_compatible: false
+  molclustpy_compatible: false
+  comments: "MCP IndexError: list index out of range  bngp Simulation failed: NFsim simulation failed: NFsim completed but output file not found   nfsim  You created a reaction (Catalysis) that deletes a molecule, but you did not use the DeleteMolecules keyword."
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_energy: false
+  uses_functions: false
+  uses_compartments: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/michaelis-menten-kinetics.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["metabolism","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+
+

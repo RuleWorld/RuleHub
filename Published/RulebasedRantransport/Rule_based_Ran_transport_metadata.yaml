@@ -1,0 +1,24 @@
+id: "Rule_based_Ran_transport"
+name: "Rule based Ran transport"
+description: "Nuclear Ran transport"
+tags: ["published", "rule", "based", "ran", "transport", "c", "rcc1", "generate_network"]
+category: "regulation"
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  bng2_compatible: false
+  simulation_methods: ["ode"]
+  uses_compartments: true
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/cell-regulation/Rule_based_Ran_transport.bngl"
+playground:
+  visible: false
+  gallery_category: "regulation"
+  featured: false
+  difficulty: "advanced"

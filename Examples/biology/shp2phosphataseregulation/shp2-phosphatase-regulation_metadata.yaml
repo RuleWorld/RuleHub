@@ -1,0 +1,61 @@
+id: "shp2-phosphatase-regulation"
+name: "shp2 phosphatase regulation"
+description: "SHP2 phosphatase regulation via autoinhibition and SH2 binding."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["shp2", "phosphatase", "regulation", "rtk", "substrate", "v_dephos"]
+date:
+  last_tested: 2026-07-13
+
+category: "signaling"
+biol_categories: ["signaling"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: true
+  vcell_errors: 
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: true
+  uses_compartments: false
+  nfsim_compatible: true
+  molclustpy_compatible: true
+  comments: "nfsim false in original but runs with bng2  vcell simulation doesn't run has an error,    RuntimeException-Application BioNetGen app has no generated Math, Failed to generate new Math Local parameter Active_Substrat math namescope name is Active_Substrate and conflicts with existing global parameter named Active_Substrate. "
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_functions: true
+  uses_compartments: false
+  uses_energy: false
+  
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/rho-gtpase-actin-cytoskeleton.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+
+

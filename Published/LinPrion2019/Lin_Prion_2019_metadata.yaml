@@ -1,0 +1,24 @@
+id: "Lin_Prion_2019"
+name: "Lin 2019"
+description: "Prion replication"
+tags: ["published", "literature", "prion", "lin", "2019", "prp", "scaledupspecies1", "scaledupspecies2", "scaledupspecies15", "scaledupspecies30"]
+category: "other"
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  bng2_compatible: true
+  simulation_methods: ["ode", "ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/literature/Lin_Prion_2019.bngl"
+playground:
+  visible: false
+  gallery_categories: ["neuroscience"]
+  featured: false
+  difficulty: "advanced"

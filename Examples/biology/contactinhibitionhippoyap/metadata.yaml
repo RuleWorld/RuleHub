@@ -1,24 +1,58 @@
 id: "contact-inhibition-hippo-yap"
 name: "contact inhibition hippo yap"
 description: "Hippo Pathway: Contact inhibition and YAP regulation."
+
 contributors:
   - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
 tags: ["contact", "inhibition", "hippo", "yap", "mst", "lats", "tead"]
+
+date:
+  last_tested: 2026-07-02
+
 category: "signaling"
+biol_categories: ["signaling"]
+comp_categories: ["other"]
+
 compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
   bng2_compatible: true
-  simulation_methods: ["ode"]
+  bngp_compatible: true
+  vcell_compatible: true
+  vcell_errors: "to run put actions outside of model"
+  simulation_methods: ["ode", "ssa"]
+  nfsim_compatible: true
+  molclustpy_compatible: true
   uses_compartments: false
   uses_energy: false
   uses_functions: true
-  nfsim_compatible: false
+
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: true
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
 source:
   origin: "ai-generated"
   original_format: "bngl"
   original_repository: "bionetgen-web-simulator"
   source_path: "example-models/contact-inhibition-hippo-yap.bngl"
+ 
 playground:
   visible: false
   gallery_categories: ["test-models"]
   featured: false
   difficulty: "advanced"
+ 

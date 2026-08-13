@@ -1,0 +1,55 @@
+id: "brusselator-oscillator"
+name: "brusselator oscillator"
+description: "The Brusselator: Auto-catalytic chemical oscillator."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["brusselator", "oscillator", "a", "b", "x", "y"]
+
+date:
+  last_tested: 2026-06-29
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  vcell_compatible: true
+  vcell_errors: 
+  simulation_methods: ["ode", "ssa"]
+  nfsim_compatible: true    
+  molclustpy_compatible: false   
+  comments: "list index out of range, after continue=>1 is removed "
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: true 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/brusselator-oscillator.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["physics", "test-models"]
+  featured: false
+  difficulty: "advanced"
+ 

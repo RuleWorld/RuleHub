@@ -1,0 +1,58 @@
+id: "interferon-signaling"
+name: "interferon signaling"
+description: "Rate Constants"
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["interferon", "signaling", "ifn", "ifnar", "tyk2", "stat1"]
+date:
+  last_tested: 2026-07-07
+
+category: "signaling"
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  bngp_compatible: true 
+  vcell_compatible: true
+  vcell_errors: 
+  simulation_methods: ["ode", "ssa","nf"]
+  molclustpy_compatible: true
+  uses_energy: false
+  uses_functions: false
+  uses_compartments: false
+  nfsim_compatible: true 
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/interferon-signaling.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["immunology","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+
+

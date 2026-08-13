@@ -1,0 +1,65 @@
+id: "Faeder_2003"
+name: "Faeder 2003"
+description: "FceRI signaling"
+contributors:
+  - name: "Nabil Mardhy"
+
+citation:
+  year: "2003"
+  pmid: "12646643"
+  reference: "Faeder et al., 2003"
+  
+tags: ["published", "immunology", "faeder", "2003", "lig", "lyn", "syk", "rec"]
+date:
+  last_tested: 2026-07-16
+
+category: "immunology"
+biol_categories: ["immunology"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  bngp_compatible: true
+  vcell_compatible: false
+  vcell_errors: "Encountered . at line 108"
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: false
+  uses_compartments: false
+  nfsim_compatible: true
+  molclustpy_compatible: false
+  mpd_compatible: true
+  comments: "nfsim runs after lowering number of molecules and changing molecules to molecule types    MCP There was an issue with BNGL model: Faeder_2003.bngl XML file couldn't be generated"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_functions: false
+  uses_compartments: false
+  uses_energy: false
+  
+
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/immune-signaling/Faeder_2003.bngl"
+
+playground:
+  visible: true
+  gallery_categories: ["immunology"]
+  featured: false
+  difficulty: "advanced"
+
+
+

@@ -1,0 +1,67 @@
+id: "Mertins_2023"
+name: "Mertins 2023"
+description: "DNA damage response"
+contributors:
+  - name: "Nabil Mardhy"
+
+citation:
+  year: "2023"
+  pmid: "no id"  
+  reference: "Mertins et al., 2023"
+
+tags: ["published", "mertins", "2023", "dnadsb", "p53", "mrna_bax", "bax", "bclxl", "bad", "fourteen_3_3", "caspase"]
+date:  
+  last_tested: 2026-07-19
+
+category: "signaling"
+biol_categories: ["signaling"]
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true
+  bngp_compatible: true
+  vcell_compatible: false
+  vcell_errors: "Encountered begin at line 41"
+  simulation_methods: ["ode", "ssa"]
+  uses_energy: false
+  uses_functions: false
+  uses_compartments: false
+  nfsim_compatible: true
+  molclustpy_compatible: false
+  mpd_compatible: false
+  comments: "MCP There was an issue with BNGL model Mertins_2023.bngl XML file couldn't be generated   nfsim begin block before end of previous block parameters at line 41"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: true
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+  uses_functions: false
+  uses_compartments: false
+  uses_energy: false
+  
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/growth-factor-signaling/Mertins_2023.bngl"
+
+playground:
+  visible: false
+  gallery_categories: ["cancer"]
+  featured: false
+  difficulty: "advanced"
+
+
+
+
+
+

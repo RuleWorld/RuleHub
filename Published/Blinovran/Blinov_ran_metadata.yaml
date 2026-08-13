@@ -1,0 +1,24 @@
+id: "Blinov_ran"
+name: "Blinov ran"
+description: "Ran GTPase cycle"
+tags: ["published", "nfsim", "blinov", "ran", "c", "rcc1", "simulate_nf"]
+category: "regulation"
+compatibility:
+  database_visible: true
+  bngp_compatible: true
+  bng2_compatible: false
+  simulation_methods: ["nf"]
+  uses_compartments: true
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: true
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "published-models/cell-regulation/Blinov_ran.bngl"
+playground:
+  visible: false
+  gallery_categories: ["cell-cycle"]
+  featured: false
+  difficulty: "advanced"

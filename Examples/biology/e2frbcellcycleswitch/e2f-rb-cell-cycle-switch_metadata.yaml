@@ -1,0 +1,55 @@
+id: "e2f-rb-cell-cycle-switch"
+name: "e2f rb cell cycle switch"
+description: "E2F/Rb Switch: The G1/S transition gate."
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["e2f", "rb", "cell", "cycle", "switch", "mitogen", "cycd", "cyce", "p27"]
+date:
+  last_tested: 2026-07-02
+
+biol_categories: ["signaling", "cell cycle"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true 
+  bngp_compatible: true
+  vcell_compatible: false 
+  vcell_errors: "Encountered -> at line 73"
+  simulation_methods: ["ode", "ssa"]
+  nfsim_compatible: false 
+  molclustpy_compatible: false 
+  comments: "NFsim does not support 'continue' option. at line 101; IndexError: list index out of range"
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: true
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/e2f-rb-cell-cycle-switch.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["cell-cycle","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
+

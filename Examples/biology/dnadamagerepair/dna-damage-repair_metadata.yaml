@@ -1,0 +1,54 @@
+id: "dna-damage-repair"
+name: "dna damage repair"
+description: "DNA damage sensing and repair pathway (ATM-CHK2-p53 axis)"
+
+contributors:
+  - name: "Achyudhan"
+  - name: "Nabil Mardhy"
+
+tags: ["dna", "damage", "repair", "mrn", "atm", "chk2", "repaircomplex"]
+
+date:
+  last_tested: 2026-07-02
+
+biol_categories: ["signaling"]
+
+comp_categories: ["other"]
+
+compatibility:
+  database_visible: true
+  rr_compatible: true
+  bnglviz_compatible: true
+  bng2_compatible: true 
+  bngp_compatible: true
+  vcell_compatible: true 
+  vcell_errors: "put actions outside of model"
+  simulation_methods: ["ode", "ssa","nf"]
+  nfsim_compatible: true  
+  molclustpy_compatible: true
+
+features:
+  uses_generate_network: true
+  default_sim_command: "ode" 
+  uses_energy: false
+  uses_functions: false
+  uses_totalrate: false
+  uses_moveconnected: false
+  uses_trash_molecules: false
+  uses_anchors: false
+  uses_multiple_identical_sites: false
+  uses_deletes_molecules: false
+  uses_exclude_include_reactants: false
+
+source:
+  origin: "ai-generated"
+  original_format: "bngl"
+  original_repository: "bionetgen-web-simulator"
+  source_path: "example-models/dna-damage-repair.bngl"
+ 
+playground:
+  visible: false
+  gallery_categories: ["cancer","test-models"]
+  featured: false
+  difficulty: "advanced"
+ 
