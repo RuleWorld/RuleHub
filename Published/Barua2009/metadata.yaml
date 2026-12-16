@@ -1,6 +1,12 @@
 id: "Barua_2009"
 name: "Barua 2009"
 description: "JAK2-SH2B signaling"
+citation:
+  year: "2009"
+  doi: "10.1371/journal.pcbi.1000364"
+  pmid: "19381268"
+  url: "https://doi.org/10.1371/journal.pcbi.1000364"
+  reference: "Barua D, Faeder JR, Haugh JM. A bipolar clamp mechanism for activation of Jak-family protein tyrosine kinases. PLOS Comput. Biol. (2009)."
 tags: ["published", "barua", "2009", "s", "j"]
 category: "signaling"
 compatibility:
@@ -13,8 +19,13 @@ compatibility:
 source:
   origin: "published"
   original_format: "bngl"
-  original_repository: "bionetgen-web-simulator"
+  original_repository: "https://doi.org/10.1371/journal.pcbi.1000364"
   source_path: "published-models/complex-models/Barua_2009.bngl"
+collection:
+  type: "parameter-fit-variants"
+  parent_model: "Barua_2009"
+  variant_key: "supplement"
+  count: 3
 playground:
   visible: true
   gallery_categories: ["cancer"]
