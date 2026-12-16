@@ -1,0 +1,31 @@
+id: "Yonosh2026"
+name: "Yonosh 2026"
+description: "Processive Ras activation by SOS revealing a general mechanism for digital signaling."
+citation:
+  year: "2026"
+  doi: "10.1038/s41540-026-00840-x"
+  url: "https://doi.org/10.1038/s41540-026-00840-x"
+  reference: "Yonosh KA, Faeder JR. Mathematical modeling of processive Ras activation by SOS reveals a general mechanism for digital signaling. NPJ Syst. Biol. Appl. (2026)."
+tags: ["published", "yonosh", "2026", "ras", "sos", "signaling"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode", "ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/kyonosh/RasActivation-Simulator"
+collection:
+  type: "parameter-fit-variants"
+  parent_model: "Model1"
+  variant_key: "variant"
+  count: 4
+playground:
+  visible: false
+  gallery_categories: []
+  featured: false
+  difficulty: "advanced"

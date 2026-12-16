@@ -1,0 +1,27 @@
+id: "Kirsch2020"
+name: "Kirsch 2020"
+description: "Co-regulation of the transcription-controlling ATF2 phosphoswitch by JNK and p38."
+citation:
+  year: "2020"
+  doi: "10.1038/s41467-020-19582-3"
+  pmid: "33188182"
+  url: "https://doi.org/10.1038/s41467-020-19582-3"
+  reference: "Kirsch K et al. Co-regulation of the transcription controlling ATF2 phosphoswitch by JNK and p38. Nat. Commun. (2020)."
+tags: ["published", "kirsch", "2020", "jnk", "p38", "atf2", "signaling"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/s41467-020-19582-3"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

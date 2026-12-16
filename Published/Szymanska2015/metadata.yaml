@@ -1,0 +1,27 @@
+id: "Szymanska2015"
+name: "Szymanska 2015"
+description: "Computational analysis of an autophagy/translation switch based on mutual inhibition of MTORC1 and ULK1."
+citation:
+  year: "2015"
+  doi: "10.1371/journal.pone.0116550"
+  pmid: "25761126"
+  url: "https://doi.org/10.1371/journal.pone.0116550"
+  reference: "Szymanska P et al. Computational analysis of an autophagy/translation switch based on mutual inhibition of MTORC1 and ULK1. PLOS One (2015)."
+tags: ["published", "szymanska", "2015", "autophagy", "mtorc1", "ulk1"]
+category: "regulation"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1371/journal.pone.0116550"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

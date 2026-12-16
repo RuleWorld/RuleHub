@@ -1,0 +1,27 @@
+id: "Korwek2016"
+name: "Korwek 2016"
+description: "Importins promote high-frequency NF-kB oscillations increasing information channel capacity."
+citation:
+  year: "2016"
+  doi: "10.1186/s13062-016-0164-z"
+  pmid: "27835978"
+  url: "https://doi.org/10.1186/s13062-016-0164-z"
+  reference: "Korwek Z et al. Importins promote high-frequency NF-kB oscillations increasing information channel capacity. Biol. Direct (2016)."
+tags: ["published", "korwek", "2016", "nfkb", "importins", "oscillations"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1186/s13062-016-0164-z"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

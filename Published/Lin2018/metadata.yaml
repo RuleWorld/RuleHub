@@ -1,0 +1,27 @@
+id: "Lin2018"
+name: "Lin 2018"
+description: "Stochastic and dynamical model of pluripotency in mouse embryonic stem cells."
+citation:
+  year: "2018"
+  doi: "10.1371/journal.pcbi.1006000"
+  pmid: "29451874"
+  url: "https://doi.org/10.1371/journal.pcbi.1006000"
+  reference: "Lin YT et al. A stochastic and dynamical view of pluripotency in mouse embryonic stem cells. PLOS Comput. Biol. (2018)."
+tags: ["published", "lin", "2018", "pluripotency", "mesc", "stem-cells"]
+category: "gene-expression"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1371/journal.pcbi.1006000"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

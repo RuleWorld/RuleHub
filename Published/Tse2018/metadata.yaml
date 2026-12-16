@@ -1,0 +1,27 @@
+id: "Tse2018"
+name: "Tse 2018"
+description: "Rare-event sampling of epigenetic landscapes and phenotype transitions in embryonic stem cells."
+citation:
+  year: "2018"
+  doi: "10.1371/journal.pcbi.1006336"
+  pmid: "30074987"
+  url: "https://doi.org/10.1371/journal.pcbi.1006336"
+  reference: "Tse MJ et al. Rare-event sampling of epigenetic landscapes and phenotype transitions. PLOS Comput. Biol. (2018)."
+tags: ["published", "tse", "2018", "epigenetics", "rare-event", "stem-cells"]
+category: "gene-expression"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/Read-Lab-UCI/Rare-Event-Sampling-Gene-Networks"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

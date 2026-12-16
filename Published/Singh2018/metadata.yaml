@@ -1,0 +1,27 @@
+id: "Singh2018"
+name: "Singh 2018"
+description: "Shift from stochastic to spatially-ordered expression of serine-glycine synthesis enzymes in 3D microtumors."
+citation:
+  year: "2018"
+  doi: "10.1038/s41598-018-27266-8"
+  pmid: "29925909"
+  url: "https://doi.org/10.1038/s41598-018-27266-8"
+  reference: "Singh M et al. Shift from stochastic to spatially-ordered expression of serine-glycine synthesis enzymes in 3D microtumors. Sci. Rep. (2018)."
+tags: ["published", "singh", "2018", "metabolism", "microtumor", "serine-glycine"]
+category: "metabolism"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/s41598-018-27266-8"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

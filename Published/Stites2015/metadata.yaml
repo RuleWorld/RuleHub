@@ -1,0 +1,32 @@
+id: "Stites2015"
+name: "Stites 2015"
+description: "Mechanistic EGFR signaling models integrating multiple cell-line proteomic datasets."
+citation:
+  year: "2015"
+  doi: "10.1016/j.bpj.2015.02.030"
+  pmid: "25863072"
+  url: "https://doi.org/10.1016/j.bpj.2015.02.030"
+  reference: "Stites EC et al. Use of mechanistic models to integrate and analyze multiple proteomic datasets. Biophys. J. (2015)."
+tags: ["published", "stites", "2015", "egfr", "proteomics", "cell-lines"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1016/j.bpj.2015.02.030"
+collection:
+  type: "patient-specific"
+  parent_model: "EGFR_G_HeLa"
+  variant_key: "cell_line"
+  count: 13
+playground:
+  visible: false
+  gallery_categories: []
+  featured: false
+  difficulty: "advanced"

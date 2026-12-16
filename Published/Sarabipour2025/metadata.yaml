@@ -1,0 +1,27 @@
+id: "Sarabipour2025"
+name: "Sarabipour 2025"
+description: "Impact of ligand binding on VEGFR1, VEGFR2, and NRP1 localization in human endothelial cells."
+citation:
+  year: "2025"
+  doi: "10.1371/journal.pcbi.1013254"
+  pmid: "40668864"
+  url: "https://doi.org/10.1371/journal.pcbi.1013254"
+  reference: "Sarabipour S et al. Impact of ligand binding on VEGFR1, VEGFR2, and NRP1 localization in human endothelial cells. PLOS Comput. Biol. (2025)."
+tags: ["published", "sarabipour", "2025", "vegfr", "nrp1", "trafficking", "signaling"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/SSarabipour/VEGFR-Trafficking-Projects"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"
