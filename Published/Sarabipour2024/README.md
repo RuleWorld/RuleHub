@@ -20,8 +20,8 @@ Sarabipour S et al. Trafficking dynamics of VEGFR1, VEGFR2, and NRP1 in human en
 
 | File | Description |
 | :--- | :--- |
-| `Unligated_VEGFR_model_20230321.bngl` | Published BNGL model file (verbatim) |
-| `Unligated_VEGFR_model_20230831.bngl` | Published BNGL model file (verbatim) |
+| `Unligated_VEGFR_model_20230831.bngl` | Updated (Aug 2023) HUVEC unligated VEGFR1/VEGFR2/NRP1 trafficking model in receptors/cell (primary collection model) |
+| `Unligated_VEGFR_model_20230321.bngl` | Earlier (Mar 2023) HUVEC unligated VEGFR1/VEGFR2/NRP1 trafficking model in receptors/µm² |
 
 ## Tags
 

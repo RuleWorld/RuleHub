@@ -4,7 +4,7 @@ Rule-based model of MAPK/ERK system regulation encompassing RAF isoforms and 14-
 
 ## Citation
 
-Kocieniewski P et al. A computational rule-based model of MAPK/ERK system regulation. Sci. Rep. (2026).
+Kocieniewski P, Lipniacki T. A computational rule-based model of MAPK/ERK system regulation. Sci. Rep. (2026).
 
 - DOI: [10.1038/s41598-026-44353-3](https://doi.org/10.1038/s41598-026-44353-3)
 - PMID: 41865127

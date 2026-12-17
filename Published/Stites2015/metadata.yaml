@@ -11,11 +11,11 @@ tags: ["published", "stites", "2015", "egfr", "proteomics", "cell-lines"]
 category: "signaling"
 compatibility:
   bng2_compatible: true
-  simulation_methods: ["ode"]
+  simulation_methods: ["nf"]
   uses_compartments: false
   uses_energy: false
   uses_functions: false
-  nfsim_compatible: false
+  nfsim_compatible: true
 source:
   origin: "published"
   original_format: "bngl"
@@ -27,6 +27,6 @@ collection:
   count: 13
 playground:
   visible: false
-  gallery_categories: []
+  gallery_categories: ["cancer"]
   featured: false
   difficulty: "advanced"

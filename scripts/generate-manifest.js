@@ -162,6 +162,17 @@ function isCollectionEntry(metadata, modelFiles) {
   return Boolean(metadata.collection);
 }
 
+function selectPrimaryModelFile(metadata, modelFiles) {
+  const parentModel = metadata?.collection?.parent_model;
+  if (typeof parentModel === 'string' && parentModel.trim()) {
+    const target = parentModel.trim();
+    const withExt = target.endsWith('.bngl') ? target : `${target}.bngl`;
+    const match = modelFiles.find(file => file === target || file === withExt);
+    if (match) return match;
+  }
+  return modelFiles[0];
+}
+
 async function main() {
   const { root, output, slim } = parseArgs(process.argv.slice(2));
   const metadataFiles = SEARCH_ROOTS.flatMap(searchRoot => listMetadataFiles(path.join(root, searchRoot)));
@@ -176,7 +187,8 @@ async function main() {
     const isCollection = isCollectionEntry(metadata, modelFiles);
 
     if (isCollection) {
-      return [buildEntry(root, metadata, metadataFile, modelFiles[0], true, slim, modelFiles)];
+      const primaryModelFile = selectPrimaryModelFile(metadata, modelFiles);
+      return [buildEntry(root, metadata, metadataFile, primaryModelFile, true, slim, modelFiles)];
     }
 
     return modelFiles.map(modelFile =>
@@ -203,4 +215,5 @@ module.exports = {
   buildEntry,
   listMetadataFiles,
   isCollectionEntry,
+  selectPrimaryModelFile,
 };

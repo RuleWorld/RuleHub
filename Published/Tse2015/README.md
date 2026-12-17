@@ -12,8 +12,8 @@ Tse MJ et al. DNA-Binding Kinetics Determines the Mechanism of Noise-Induced Swi
 
 ## Compatibility
 
-- BNG2.pl (2.9.3 --check): fail — Fails BNG2.pl --check: reversible rules on lines 32-33 omit comma between rate laws (`kon koff` instead of `kon, koff`). File retained verbatim.
-- BNG3 (bng_cpp --check): 0/1 fail (same missing comma on lines 32-33)
+- BNG2.pl (2.9.3 --check): fail — Reversible rules on lines 32–33 omit the comma between forward and reverse rate laws (`kon koff` instead of `kon, koff`), and line 45 uses `t_steps=>100` (invalid option; should be `n_steps=>100`) in `simulate_ssa`. File retained verbatim.
+- BNG3 (bng_cpp --check): 0/1 fail (same missing comma on lines 32–33 and invalid `t_steps` option on line 45)
 - Simulation methods: ssa
 
 ## Files

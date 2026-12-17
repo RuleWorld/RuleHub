@@ -1711,8 +1711,8 @@
     "gallery": [
       "cancer"
     ],
-    "path": "Published/Barua2009/1000364.s005.txt.bngl",
-    "file": "1000364.s005.txt.bngl",
+    "path": "Published/Barua2009/Barua_2009.bngl",
+    "file": "Barua_2009.bngl",
     "collectionId": "Barua_2009",
     "collection": {
       "type": "parameter-fit-variants",
@@ -1765,8 +1765,8 @@
       ]
     },
     "gallery": [],
-    "path": "Published/Barua2013/1003217.s006.txt.bngl",
-    "file": "1003217.s006.txt.bngl",
+    "path": "Published/Barua2013/Barua_2013.bngl",
+    "file": "Barua_2013.bngl",
     "collectionId": "Barua_2013",
     "collection": {
       "type": "parameter-fit-variants",
@@ -5506,7 +5506,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
@@ -5514,13 +5514,15 @@
         "ode"
       ]
     },
-    "gallery": [],
-    "path": "Published/Erickson2019/A549.bngl",
-    "file": "A549.bngl",
+    "gallery": [
+      "cancer"
+    ],
+    "path": "Published/Erickson2019/original_IGF1R_model_Hela_S3.bngl",
+    "file": "original_IGF1R_model_Hela_S3.bngl",
     "collectionId": "Erickson2019",
     "collection": {
       "type": "patient-specific",
-      "count": 48,
+      "count": 46,
       "variant_key": "cell_line",
       "variants": [
         {
@@ -5582,10 +5584,6 @@
         {
           "id": "HepG2",
           "file": "HepG2.bngl"
-        },
-        {
-          "id": "IGF1R_fit",
-          "file": "IGF1R_fit.bngl"
         },
         {
           "id": "Jurkat",
@@ -5710,10 +5708,6 @@
         {
           "id": "original_IGF1R_model_Hela_S3",
           "file": "original_IGF1R_model_Hela_S3.bngl"
-        },
-        {
-          "id": "restructured_IGF1R_model_generic",
-          "file": "restructured_IGF1R_model_generic.bngl"
         }
       ]
     },
@@ -8114,9 +8108,7 @@
       "bng2": false,
       "nfsim": false,
       "excluded": false,
-      "methods": [
-        "ode"
-      ]
+      "methods": []
     },
     "gallery": [],
     "path": "Published/Ibrahim2013/rosette_unattached.bngl",
@@ -16492,7 +16484,9 @@
         "ode"
       ]
     },
-    "gallery": [],
+    "gallery": [
+      "cancer"
+    ],
     "path": "Published/Rukhlenko2022/SKMEL-133-3.bngl",
     "file": "SKMEL-133-3.bngl",
     "collectionId": "Rukhlenko2022",
@@ -16689,8 +16683,8 @@
       ]
     },
     "gallery": [],
-    "path": "Published/Sarabipour2024/Unligated_VEGFR_model_20230321.bngl",
-    "file": "Unligated_VEGFR_model_20230321.bngl",
+    "path": "Published/Sarabipour2024/Unligated_VEGFR_model_20230831.bngl",
+    "file": "Unligated_VEGFR_model_20230831.bngl",
     "collectionId": "Sarabipour2024",
     "collection": {
       "type": "parameter-fit-variants",
@@ -17564,15 +17558,17 @@
     "visible": false,
     "compatibility": {
       "bng2": true,
-      "nfsim": false,
+      "nfsim": true,
       "excluded": false,
       "methods": [
-        "ode"
+        "nf"
       ]
     },
-    "gallery": [],
-    "path": "Published/Stites2015/EGFR_G_A549.bngl",
-    "file": "EGFR_G_A549.bngl",
+    "gallery": [
+      "cancer"
+    ],
+    "path": "Published/Stites2015/EGFR_G_HeLa.bngl",
+    "file": "EGFR_G_HeLa.bngl",
     "collectionId": "Stites2015",
     "collection": {
       "type": "patient-specific",
@@ -19548,7 +19544,9 @@
         "ssa"
       ]
     },
-    "gallery": [],
+    "gallery": [
+      "cancer"
+    ],
     "path": "Published/Yonosh2026/Model1.bngl",
     "file": "Model1.bngl",
     "collectionId": "Yonosh2026",

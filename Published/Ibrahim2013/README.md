@@ -12,9 +12,10 @@ Ibrahim B et al. Spatial rule-based modeling: a method and its application to th
 
 ## Compatibility
 
-- BNG2.pl (2.9.3 --check): fail — Fails BNG2.pl --check: identifiers contain hyphens (e.g. `CenpQ-N`, `CenpC-C`). File retained verbatim.
-- BNG3 (bng_cpp --check): 0/1 fail (same hyphenated identifier syntax error)
-- Simulation methods: ode
+- Target simulator: SRSim (Spatial Rule-Based Simulator). This file is an SRSim rule input rather than a standalone BioNetGen ODE model: it omits `begin molecule types`, `begin observables`, and simulation actions, and uses SRSim-specific hyphenated identifiers (`CenpQ-N`, `CenpC-C`, etc.).
+- BNG2.pl (2.9.3 --check): fail — SRSim-specific hyphenated identifiers (e.g. `CenpQ-N`, `CenpC-C`). File retained verbatim.
+- BNG3 (bng_cpp --check): 0/1 fail (same SRSim hyphenated identifier syntax)
+- Simulation methods: none (SRSim spatial rule-based simulator)
 
 ## Files
 

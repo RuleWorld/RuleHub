@@ -20,10 +20,10 @@ Rukhlenko OS et al. Control of cell state transitions. Nature (2022).
 
 | File | Description |
 | :--- | :--- |
-| `SKMEL-133-3.bngl` | Published BNGL model file (verbatim) |
-| `TrkA_S_model.bngl` | Published BNGL model file (verbatim) |
-| `TrkA_S_model_myrAKT.bngl` | Published BNGL model file (verbatim) |
-| `TrkB_S_model.bngl` | Published BNGL model file (verbatim) |
+| `SKMEL-133-3.bngl` | SKMEL-133 melanoma IGF1R/INSR–IRS–ERK/AKT/PKC signaling model |
+| `TrkA_S_model.bngl` | TrkA receptor signaling model (JNK/ERK/AKT/RSK pathways) |
+| `TrkA_S_model_myrAKT.bngl` | TrkA receptor signaling model with constitutively active myristoylated AKT (`myrAKT`) |
+| `TrkB_S_model.bngl` | TrkB receptor signaling model (JNK/ERK/AKT/RSK pathways) |
 
 ## Tags
 

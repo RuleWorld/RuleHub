@@ -27,6 +27,6 @@ collection:
   count: 4
 playground:
   visible: false
-  gallery_categories: []
+  gallery_categories: ["cancer"]
   featured: false
   difficulty: "advanced"

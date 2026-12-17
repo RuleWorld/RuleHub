@@ -6,7 +6,7 @@ citation:
   doi: "10.1038/s41598-026-44353-3"
   pmid: "41865127"
   url: "https://doi.org/10.1038/s41598-026-44353-3"
-  reference: "Kocieniewski P et al. A computational rule-based model of MAPK/ERK system regulation. Sci. Rep. (2026)."
+  reference: "Kocieniewski P, Lipniacki T. A computational rule-based model of MAPK/ERK system regulation. Sci. Rep. (2026)."
 tags: ["published", "kocieniewski", "2026", "mapk", "erk", "raf", "signaling"]
 category: "signaling"
 compatibility:

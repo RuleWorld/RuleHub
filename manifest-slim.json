@@ -4839,7 +4839,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
@@ -4847,7 +4847,9 @@
         "ode"
       ]
     },
-    "gallery": [],
+    "gallery": [
+      "cancer"
+    ],
     "collectionId": "Erickson2019"
   },
   {
@@ -6982,9 +6984,7 @@
       "bng2": false,
       "nfsim": false,
       "excluded": false,
-      "methods": [
-        "ode"
-      ]
+      "methods": []
     },
     "gallery": [],
     "collectionId": null
@@ -13091,7 +13091,9 @@
         "ode"
       ]
     },
-    "gallery": [],
+    "gallery": [
+      "cancer"
+    ],
     "collectionId": "Rukhlenko2022"
   },
   {
@@ -13985,13 +13987,15 @@
     "visible": false,
     "compatibility": {
       "bng2": true,
-      "nfsim": false,
+      "nfsim": true,
       "excluded": false,
       "methods": [
-        "ode"
+        "nf"
       ]
     },
-    "gallery": [],
+    "gallery": [
+      "cancer"
+    ],
     "collectionId": "Stites2015"
   },
   {
@@ -15674,7 +15678,9 @@
         "ssa"
       ]
     },
-    "gallery": [],
+    "gallery": [
+      "cancer"
+    ],
     "collectionId": "Yonosh2026"
   },
   {

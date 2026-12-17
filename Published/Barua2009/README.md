@@ -20,9 +20,9 @@ Barua D, Faeder JR, Haugh JM. A bipolar clamp mechanism for activation of Jak-fa
 
 | File | Description |
 | :--- | :--- |
-| `Barua_2009.bngl` | RuleHub BNG2-compatible version of supplement S4 (`1000364.s004`) |
-| `1000364.s005.txt.bngl` | Published PLOS supplement S5 (verbatim) |
-| `1000364.s006.txt.bngl` | Published PLOS supplement S6 (verbatim) |
+| `Barua_2009.bngl` | RuleHub BNG2-compatible minimal JAK2–SH2B1 (S + J) bipolar clamp model from supplement S4 (`1000364.s004`; primary collection model) |
+| `1000364.s005.txt.bngl` | Full ligand–receptor–JAK2–SH2B1 (L, R, S, J) signaling model (verbatim PLOS supplement S5) |
+| `1000364.s006.txt.bngl` | Full ligand–receptor–JAK2–SH2B1 model with membrane phosphoinositide recruitment `P(M)` (verbatim PLOS supplement S6) |
 
 ## Tags
 

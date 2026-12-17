@@ -19,10 +19,10 @@ Yonosh KA, Faeder JR. Mathematical modeling of processive Ras activation by SOS 
 
 | File | Description |
 | :--- | :--- |
-| `Model1.bngl` | Published BNGL model file (verbatim) |
-| `Model2.bngl` | Published BNGL model file (verbatim) |
-| `Model2_noFB.bngl` | Published BNGL model file (verbatim) |
-| `Model3.bngl` | Published BNGL model file (verbatim) |
+| `Model1.bngl` | Processive Ras–SOS activation model 1 with baseline parameters from Lee et al. (primary collection model) |
+| `Model2.bngl` | Processive Ras–SOS activation model 2 with altered parameters for multimodality (increased `Kcat2`, decreased `Koff1`) |
+| `Model2_noFB.bngl` | Model 2 variant modified to remove positive feedback |
+| `Model3.bngl` | Nonprocessive Ras–SOS activation model 3 with increased binding and dissociation rates |
 
 ## Tags
 

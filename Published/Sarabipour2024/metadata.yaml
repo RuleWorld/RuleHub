@@ -22,7 +22,7 @@ source:
   original_repository: "https://github.com/SSarabipour/VEGFR-Trafficking-Projects"
 collection:
   type: "parameter-fit-variants"
-  parent_model: "Unligated_VEGFR_model"
+  parent_model: "Unligated_VEGFR_model_20230831"
   variant_key: "version"
   count: 2
 playground:

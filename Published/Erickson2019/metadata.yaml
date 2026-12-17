@@ -10,23 +10,24 @@ citation:
 tags: ["published", "erickson", "2019", "igf1r", "cell-lines", "signaling"]
 category: "signaling"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["nf", "ode"]
   uses_compartments: false
   uses_energy: false
-  uses_functions: true
+  uses_functions: false
   nfsim_compatible: true
 source:
   origin: "published"
   original_format: "bngl"
   original_repository: "https://doi.org/10.1371/journal.pcbi.1006706"
+  aux_dirs: ["fitting"]
 collection:
   type: "patient-specific"
   parent_model: "original_IGF1R_model_Hela_S3"
   variant_key: "cell_line"
-  count: 48
+  count: 46
 playground:
   visible: false
-  gallery_categories: []
+  gallery_categories: ["cancer"]
   featured: false
   difficulty: "advanced"
