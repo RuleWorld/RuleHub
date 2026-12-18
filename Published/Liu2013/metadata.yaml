@@ -1,0 +1,27 @@
+id: "Liu2013"
+name: "Liu 2013"
+description: "Single-cell model of IgE-mediated FceRI signaling in mast cells."
+citation:
+  year: "2013"
+  doi: "10.1371/journal.pone.0060159"
+  pmid: "23544131"
+  url: "https://doi.org/10.1371/journal.pone.0060159"
+  reference: "Liu Y et al. Single-cell measurements of IgE-mediated FceRI signaling using an integrated microfluidic platform. PLOS One (2013)."
+tags: ["published", "liu", "2013", "fceri", "ige", "immunology", "signaling"]
+category: "immunology"
+compatibility:
+  bng2_compatible: false
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1371/journal.pone.0060159"
+playground:
+  visible: false
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

@@ -1,0 +1,27 @@
+id: "Tse2015"
+name: "Tse 2015"
+description: "Exclusive genetic switch model investigating DNA-binding kinetics and noise-induced switching."
+citation:
+  year: "2015"
+  doi: "10.1016/j.bpj.2015.08.035"
+  pmid: "26488666"
+  url: "https://doi.org/10.1016/j.bpj.2015.08.035"
+  reference: "Tse MJ et al. DNA-Binding Kinetics Determines the Mechanism of Noise-Induced Switching in Gene Networks. Biophys. J. (2015)."
+tags: ["published", "tse", "2015", "gene-network", "switch", "stochastic"]
+category: "gene-expression"
+compatibility:
+  bng2_compatible: false
+  simulation_methods: ["ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/Read-lab/WE-string-GRN"
+playground:
+  visible: false
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

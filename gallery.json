@@ -230,6 +230,9 @@
       "cell-cycle",
       "published-models"
     ],
+    "Bullock2022": [
+      "published-models"
+    ],
     "CaMKII_holo": [
       "published-models"
     ],
@@ -290,6 +293,10 @@
       "metabolism",
       "published-models"
     ],
+    "Erickson2019": [
+      "cancer",
+      "published-models"
+    ],
     "Faeder_2003": [
       "immunology",
       "published-models"
@@ -314,6 +321,9 @@
     ],
     "Harmon_2017": [
       "immunology",
+      "published-models"
+    ],
+    "Hat2020": [
       "published-models"
     ],
     "Hat_2016": [
@@ -344,6 +354,9 @@
     "IGF1R_Model_receptor_activation_bnf": [
       "published-models"
     ],
+    "Ibrahim2013": [
+      "published-models"
+    ],
     "Jaruszewicz-Blonska_2023": [
       "immunology",
       "published-models"
@@ -356,7 +369,16 @@
       "cell-cycle",
       "published-models"
     ],
+    "Kirsch2020": [
+      "published-models"
+    ],
+    "Kocieniewski2026": [
+      "published-models"
+    ],
     "Kocieniewski_2012": [
+      "published-models"
+    ],
+    "Korwek2016": [
       "published-models"
     ],
     "Kozer_2013": [
@@ -393,6 +415,9 @@
       "cancer",
       "published-models"
     ],
+    "Lin2018": [
+      "published-models"
+    ],
     "Lin2019_ERK_model": [
       "published-models"
     ],
@@ -415,6 +440,9 @@
     "Lisman_bifurcate": [
       "native-tutorials",
       "neuroscience"
+    ],
+    "Liu2013": [
+      "published-models"
     ],
     "Macken_1982": [
       "physics",
@@ -498,6 +526,10 @@
       "published-models",
       "synbio"
     ],
+    "Rukhlenko2022": [
+      "cancer",
+      "published-models"
+    ],
     "Rule_based_Ran_transport": [
       "published-models"
     ],
@@ -517,14 +549,40 @@
     "Salazar_Cavazos2019_190127_CHO_EGFR_best_fit": [
       "published-models"
     ],
+    "Sarabipour2024": [
+      "published-models"
+    ],
+    "Sarabipour2025": [
+      "published-models"
+    ],
+    "Singh2018": [
+      "published-models"
+    ],
+    "Stites2015": [
+      "cancer",
+      "published-models"
+    ],
     "Suderman_2013": [
       "native-tutorials"
+    ],
+    "Szymanska2015": [
+      "published-models"
     ],
     "Thomas2016_example1_fit": [
       "published-models"
     ],
+    "Tse2015": [
+      "published-models"
+    ],
+    "Tse2018": [
+      "published-models"
+    ],
     "Yang_2008": [
       "physics",
+      "published-models"
+    ],
+    "Yonosh2026": [
+      "cancer",
       "published-models"
     ],
     "Zhang_2021": [
@@ -1030,9 +1088,6 @@
       "test-models"
     ],
     "nfkb-feedback": [
-      "test-models"
-    ],
-    "nfsim_aggregation_gelation": [
       "test-models"
     ],
     "nfsim_coarse_graining": [

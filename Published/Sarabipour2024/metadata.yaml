@@ -1,0 +1,32 @@
+id: "Sarabipour2024"
+name: "Sarabipour 2024"
+description: "Trafficking dynamics of unligated VEGFR1, VEGFR2, and NRP1 in human endothelial cells."
+citation:
+  year: "2024"
+  doi: "10.1371/journal.pcbi.1011798"
+  pmid: "38324585"
+  url: "https://doi.org/10.1371/journal.pcbi.1011798"
+  reference: "Sarabipour S et al. Trafficking dynamics of VEGFR1, VEGFR2, and NRP1 in human endothelial cells. PLOS Comput. Biol. (2024)."
+tags: ["published", "sarabipour", "2024", "vegfr", "nrp1", "trafficking", "signaling"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/SSarabipour/VEGFR-Trafficking-Projects"
+collection:
+  type: "parameter-fit-variants"
+  parent_model: "Unligated_VEGFR_model_20230831"
+  variant_key: "version"
+  count: 2
+playground:
+  visible: false
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

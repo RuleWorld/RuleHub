@@ -1,0 +1,32 @@
+id: "Rukhlenko2022"
+name: "Rukhlenko 2022"
+description: "Rule-based signaling models for cSTAR control of cell state transitions (SKMEL-133 and TrkA/TrkB)."
+citation:
+  year: "2022"
+  doi: "10.1038/s41586-022-05194-y"
+  pmid: "36104561"
+  url: "https://doi.org/10.1038/s41586-022-05194-y"
+  reference: "Rukhlenko OS et al. Control of cell state transitions. Nature (2022)."
+tags: ["published", "rukhlenko", "2022", "cstar", "mapk", "trka", "trkb", "cell-fate"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/OleksiiR/cSTAR_Nature"
+collection:
+  type: "parameter-fit-variants"
+  parent_model: "cSTAR_models"
+  variant_key: "cell_system"
+  count: 4
+playground:
+  visible: false
+  gallery_categories: ["cancer"]
+  featured: false
+  difficulty: "advanced"

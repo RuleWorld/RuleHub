@@ -1711,11 +1711,33 @@
     "gallery": [
       "cancer"
     ],
-    "path": "Published/Barua2009/Barua_2009.bngl",
-    "file": "Barua_2009.bngl",
-    "collectionId": null,
+    "path": "Published/Barua2009/1000364.s005.txt.bngl",
+    "file": "1000364.s005.txt.bngl",
+    "collectionId": "Barua_2009",
+    "collection": {
+      "type": "parameter-fit-variants",
+      "count": 3,
+      "variant_key": "supplement",
+      "variants": [
+        {
+          "id": "1000364.s005.txt",
+          "file": "1000364.s005.txt.bngl"
+        },
+        {
+          "id": "1000364.s006.txt",
+          "file": "1000364.s006.txt.bngl"
+        },
+        {
+          "id": "Barua_2009",
+          "file": "Barua_2009.bngl"
+        }
+      ]
+    },
     "featured": false,
-    "difficulty": "intermediate"
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1000364"
+    }
   },
   {
     "id": "Barua_2013",
@@ -1735,7 +1757,7 @@
     "origin": "published",
     "visible": true,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -1743,11 +1765,53 @@
       ]
     },
     "gallery": [],
-    "path": "Published/Barua2013/Barua_2013.bngl",
-    "file": "Barua_2013.bngl",
-    "collectionId": null,
+    "path": "Published/Barua2013/1003217.s006.txt.bngl",
+    "file": "1003217.s006.txt.bngl",
+    "collectionId": "Barua_2013",
+    "collection": {
+      "type": "parameter-fit-variants",
+      "count": 8,
+      "variant_key": "supplement",
+      "variants": [
+        {
+          "id": "1003217.s006.txt",
+          "file": "1003217.s006.txt.bngl"
+        },
+        {
+          "id": "1003217.s007.txt",
+          "file": "1003217.s007.txt.bngl"
+        },
+        {
+          "id": "1003217.s008.txt",
+          "file": "1003217.s008.txt.bngl"
+        },
+        {
+          "id": "1003217.s009.txt",
+          "file": "1003217.s009.txt.bngl"
+        },
+        {
+          "id": "1003217.s010.txt",
+          "file": "1003217.s010.txt.bngl"
+        },
+        {
+          "id": "1003217.s011.txt",
+          "file": "1003217.s011.txt.bngl"
+        },
+        {
+          "id": "1003217.s012.txt",
+          "file": "1003217.s012.txt.bngl"
+        },
+        {
+          "id": "Barua_2013",
+          "file": "Barua_2013.bngl"
+        }
+      ]
+    },
     "featured": false,
-    "difficulty": "intermediate"
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1003217"
+    }
   },
   {
     "id": "BaruaBCR_2012",
@@ -2338,6 +2402,39 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "advanced"
+  },
+  {
+    "id": "Bullock2022",
+    "name": "Bullock 2022",
+    "description": "Transcriptional cycling model recapitulating chromatin-dependent features of noisy inducible transcription.",
+    "tags": [
+      "published",
+      "bullock",
+      "2022",
+      "transcription",
+      "chromatin",
+      "noise"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Bullock2022/TranscriptionalCyclingModel.bngl",
+    "file": "TranscriptionalCyclingModel.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1010152"
+    }
   },
   {
     "id": "calcineurin-nfat-pathway",
@@ -5394,6 +5491,239 @@
     "difficulty": "advanced"
   },
   {
+    "id": "Erickson2019",
+    "name": "Erickson 2019",
+    "description": "Cell line-specific recruitment of signaling proteins to the insulin-like growth factor 1 receptor (IGF1R).",
+    "tags": [
+      "published",
+      "erickson",
+      "2019",
+      "igf1r",
+      "cell-lines",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": true,
+      "excluded": false,
+      "methods": [
+        "nf",
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Erickson2019/A549.bngl",
+    "file": "A549.bngl",
+    "collectionId": "Erickson2019",
+    "collection": {
+      "type": "patient-specific",
+      "count": 48,
+      "variant_key": "cell_line",
+      "variants": [
+        {
+          "id": "A549",
+          "file": "A549.bngl"
+        },
+        {
+          "id": "BREAST_MCF7",
+          "file": "BREAST_MCF7.bngl"
+        },
+        {
+          "id": "BREAST_MCF7ADR",
+          "file": "BREAST_MCF7ADR.bngl"
+        },
+        {
+          "id": "C2C12",
+          "file": "C2C12.bngl"
+        },
+        {
+          "id": "CNS_SNB19",
+          "file": "CNS_SNB19.bngl"
+        },
+        {
+          "id": "CNS_U251",
+          "file": "CNS_U251.bngl"
+        },
+        {
+          "id": "COLON_COLO205",
+          "file": "COLON_COLO205.bngl"
+        },
+        {
+          "id": "COLON_HCC2998",
+          "file": "COLON_HCC2998.bngl"
+        },
+        {
+          "id": "COLON_HT29",
+          "file": "COLON_HT29.bngl"
+        },
+        {
+          "id": "GAMG",
+          "file": "GAMG.bngl"
+        },
+        {
+          "id": "HEK293",
+          "file": "HEK293.bngl"
+        },
+        {
+          "id": "HeLa_Kyo",
+          "file": "HeLa_Kyo.bngl"
+        },
+        {
+          "id": "HeLa_S3",
+          "file": "HeLa_S3.bngl"
+        },
+        {
+          "id": "HeLa_S3_G",
+          "file": "HeLa_S3_G.bngl"
+        },
+        {
+          "id": "HepG2",
+          "file": "HepG2.bngl"
+        },
+        {
+          "id": "IGF1R_fit",
+          "file": "IGF1R_fit.bngl"
+        },
+        {
+          "id": "Jurkat",
+          "file": "Jurkat.bngl"
+        },
+        {
+          "id": "K562",
+          "file": "K562.bngl"
+        },
+        {
+          "id": "LEUK_CCRFCEM",
+          "file": "LEUK_CCRFCEM.bngl"
+        },
+        {
+          "id": "LEUK_SR",
+          "file": "LEUK_SR.bngl"
+        },
+        {
+          "id": "LnCap",
+          "file": "LnCap.bngl"
+        },
+        {
+          "id": "MCF7",
+          "file": "MCF7.bngl"
+        },
+        {
+          "id": "MELAN_M14",
+          "file": "MELAN_M14.bngl"
+        },
+        {
+          "id": "MELAN_MALME3M",
+          "file": "MELAN_MALME3M.bngl"
+        },
+        {
+          "id": "MELAN_SKMEL28",
+          "file": "MELAN_SKMEL28.bngl"
+        },
+        {
+          "id": "MELAN_SKMEL5",
+          "file": "MELAN_SKMEL5.bngl"
+        },
+        {
+          "id": "MELAN_UACC257",
+          "file": "MELAN_UACC257.bngl"
+        },
+        {
+          "id": "MELAN_UACC62",
+          "file": "MELAN_UACC62.bngl"
+        },
+        {
+          "id": "NSCLC_A549",
+          "file": "NSCLC_A549.bngl"
+        },
+        {
+          "id": "NSCLC_EKVX",
+          "file": "NSCLC_EKVX.bngl"
+        },
+        {
+          "id": "NSCLC_H226",
+          "file": "NSCLC_H226.bngl"
+        },
+        {
+          "id": "NSCLC_H23",
+          "file": "NSCLC_H23.bngl"
+        },
+        {
+          "id": "NSCLC_H322M",
+          "file": "NSCLC_H322M.bngl"
+        },
+        {
+          "id": "NSCLC_H460",
+          "file": "NSCLC_H460.bngl"
+        },
+        {
+          "id": "NSCLC_HOP92",
+          "file": "NSCLC_HOP92.bngl"
+        },
+        {
+          "id": "OVAR_IGROV1",
+          "file": "OVAR_IGROV1.bngl"
+        },
+        {
+          "id": "OVAR_OVCAR4",
+          "file": "OVAR_OVCAR4.bngl"
+        },
+        {
+          "id": "OVAR_OVCAR5",
+          "file": "OVAR_OVCAR5.bngl"
+        },
+        {
+          "id": "OVAR_SKOV3",
+          "file": "OVAR_SKOV3.bngl"
+        },
+        {
+          "id": "PROSTATE_DU145",
+          "file": "PROSTATE_DU145.bngl"
+        },
+        {
+          "id": "PROSTATE_PC3",
+          "file": "PROSTATE_PC3.bngl"
+        },
+        {
+          "id": "RENAL_RXF393",
+          "file": "RENAL_RXF393.bngl"
+        },
+        {
+          "id": "RENAL_TK10",
+          "file": "RENAL_TK10.bngl"
+        },
+        {
+          "id": "RENAL_UO31",
+          "file": "RENAL_UO31.bngl"
+        },
+        {
+          "id": "RKO",
+          "file": "RKO.bngl"
+        },
+        {
+          "id": "U2OS",
+          "file": "U2OS.bngl"
+        },
+        {
+          "id": "original_IGF1R_model_Hela_S3",
+          "file": "original_IGF1R_model_Hela_S3.bngl"
+        },
+        {
+          "id": "restructured_IGF1R_model_generic",
+          "file": "restructured_IGF1R_model_generic.bngl"
+        }
+      ]
+    },
+    "featured": false,
+    "difficulty": "advanced",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1006706"
+    }
+  },
+  {
     "id": "ERK_model",
     "name": "ERK_model.bngl",
     "description": "filename: ERK_model.bngl",
@@ -7391,6 +7721,40 @@
     "difficulty": "intermediate"
   },
   {
+    "id": "Hat2020",
+    "name": "Hat 2020",
+    "description": "Model-based optimization of combination protocols for irradiation-insensitive cancers.",
+    "tags": [
+      "published",
+      "hat",
+      "2020",
+      "p53",
+      "radiotherapy",
+      "cancer"
+    ],
+    "category": "regulation",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode",
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Hat2020/combination_protocol.bngl",
+    "file": "combination_protocol.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1038/s41598-020-69380-6"
+    }
+  },
+  {
     "id": "Haugh2b",
     "name": "Haugh2b",
     "description": "R(KD,Y1~U,Y2~U) 1.00",
@@ -7730,6 +8094,39 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "advanced"
+  },
+  {
+    "id": "Ibrahim2013",
+    "name": "Ibrahim 2013",
+    "description": "Spatial rule-based model of the human mitotic kinetochore.",
+    "tags": [
+      "published",
+      "ibrahim",
+      "2013",
+      "kinetochore",
+      "mitosis",
+      "spatial"
+    ],
+    "category": "regulation",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Ibrahim2013/rosette_unattached.bngl",
+    "file": "rosette_unattached.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.3390/cells2030506"
+    }
   },
   {
     "id": "IGF1R_Model_receptor_activation_bnf",
@@ -8395,6 +8792,40 @@
     "difficulty": "advanced"
   },
   {
+    "id": "Kirsch2020",
+    "name": "Kirsch 2020",
+    "description": "Co-regulation of the transcription-controlling ATF2 phosphoswitch by JNK and p38.",
+    "tags": [
+      "published",
+      "kirsch",
+      "2020",
+      "jnk",
+      "p38",
+      "atf2",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Kirsch2020/Bionetgen_JNK-p38-ATF2_model.bngl",
+    "file": "Bionetgen_JNK-p38-ATF2_model.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1038/s41467-020-19582-3"
+    }
+  },
+  {
     "id": "Kocieniewski_2012",
     "name": "Kocieniewski 2012",
     "description": "Actin dynamics",
@@ -8426,6 +8857,40 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "advanced"
+  },
+  {
+    "id": "Kocieniewski2026",
+    "name": "Kocieniewski 2026",
+    "description": "Rule-based model of MAPK/ERK system regulation encompassing RAF isoforms and 14-3-3 proteins.",
+    "tags": [
+      "published",
+      "kocieniewski",
+      "2026",
+      "mapk",
+      "erk",
+      "raf",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Kocieniewski2026/Kocieniewski_Lipniacki_MAPK_ERK_model.bngl",
+    "file": "Kocieniewski_Lipniacki_MAPK_ERK_model.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1038/s41598-026-44353-3"
+    }
   },
   {
     "id": "Korwek_2023",
@@ -8463,6 +8928,39 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "intermediate"
+  },
+  {
+    "id": "Korwek2016",
+    "name": "Korwek 2016",
+    "description": "Importins promote high-frequency NF-kB oscillations increasing information channel capacity.",
+    "tags": [
+      "published",
+      "korwek",
+      "2016",
+      "nfkb",
+      "importins",
+      "oscillations"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Korwek2016/13062_2016_164_MOESM2_ESM.bngl",
+    "file": "13062_2016_164_MOESM2_ESM.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1186/s13062-016-0164-z"
+    }
   },
   {
     "id": "Kozer_2013",
@@ -8820,6 +9318,39 @@
     "difficulty": "intermediate"
   },
   {
+    "id": "Lin2018",
+    "name": "Lin 2018",
+    "description": "Stochastic and dynamical model of pluripotency in mouse embryonic stem cells.",
+    "tags": [
+      "published",
+      "lin",
+      "2018",
+      "pluripotency",
+      "mesc",
+      "stem-cells"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Lin2018/mESC.bngl",
+    "file": "mESC.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1006000"
+    }
+  },
+  {
     "id": "lipid-mediated-pip3-signaling",
     "name": "lipid mediated pip3 signaling",
     "description": "Kinetic Parameters",
@@ -8917,6 +9448,40 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "advanced"
+  },
+  {
+    "id": "Liu2013",
+    "name": "Liu 2013",
+    "description": "Single-cell model of IgE-mediated FceRI signaling in mast cells.",
+    "tags": [
+      "published",
+      "liu",
+      "2013",
+      "fceri",
+      "ige",
+      "immunology",
+      "signaling"
+    ],
+    "category": "immunology",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Liu2013/Liu_2013.bngl",
+    "file": "Liu_2013.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pone.0060159"
+    }
   },
   {
     "id": "localfunc",
@@ -12431,36 +12996,6 @@
     "difficulty": "advanced"
   },
   {
-    "id": "nfsim_aggregation_gelation",
-    "name": "nfsim aggregation gelation",
-    "description": "Model: nfsim_aggregation_gelation.bngl",
-    "tags": [
-      "nfsim",
-      "aggregation",
-      "gelation",
-      "m"
-    ],
-    "category": "other",
-    "origin": "ai-generated",
-    "visible": false,
-    "compatibility": {
-      "bng2": true,
-      "nfsim": false,
-      "excluded": false,
-      "methods": [
-        "nf"
-      ]
-    },
-    "gallery": [
-      "test-models"
-    ],
-    "path": "Examples/nfsim/nfsimaggregationgelation/nfsim_aggregation_gelation.bngl",
-    "file": "nfsim_aggregation_gelation.bngl",
-    "collectionId": null,
-    "featured": false,
-    "difficulty": "advanced"
-  },
-  {
     "id": "nfsim_coarse_graining",
     "name": "nfsim coarse graining",
     "description": "Model: nfsim_coarse_graining.bngl",
@@ -15933,6 +16468,64 @@
     "difficulty": "advanced"
   },
   {
+    "id": "Rukhlenko2022",
+    "name": "Rukhlenko 2022",
+    "description": "Rule-based signaling models for cSTAR control of cell state transitions (SKMEL-133 and TrkA/TrkB).",
+    "tags": [
+      "published",
+      "rukhlenko",
+      "2022",
+      "cstar",
+      "mapk",
+      "trka",
+      "trkb",
+      "cell-fate"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Rukhlenko2022/SKMEL-133-3.bngl",
+    "file": "SKMEL-133-3.bngl",
+    "collectionId": "Rukhlenko2022",
+    "collection": {
+      "type": "parameter-fit-variants",
+      "count": 4,
+      "variant_key": "cell_system",
+      "variants": [
+        {
+          "id": "SKMEL-133-3",
+          "file": "SKMEL-133-3.bngl"
+        },
+        {
+          "id": "TrkA_S_model",
+          "file": "TrkA_S_model.bngl"
+        },
+        {
+          "id": "TrkA_S_model_myrAKT",
+          "file": "TrkA_S_model_myrAKT.bngl"
+        },
+        {
+          "id": "TrkB_S_model",
+          "file": "TrkB_S_model.bngl"
+        }
+      ]
+    },
+    "featured": false,
+    "difficulty": "advanced",
+    "citation": {
+      "doi": "10.1038/s41586-022-05194-y"
+    }
+  },
+  {
     "id": "Rule_based_egfr_compart",
     "name": "Rule based egfr compart",
     "description": "Compartmental EGFR model",
@@ -16070,6 +16663,89 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "advanced"
+  },
+  {
+    "id": "Sarabipour2024",
+    "name": "Sarabipour 2024",
+    "description": "Trafficking dynamics of unligated VEGFR1, VEGFR2, and NRP1 in human endothelial cells.",
+    "tags": [
+      "published",
+      "sarabipour",
+      "2024",
+      "vegfr",
+      "nrp1",
+      "trafficking",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Sarabipour2024/Unligated_VEGFR_model_20230321.bngl",
+    "file": "Unligated_VEGFR_model_20230321.bngl",
+    "collectionId": "Sarabipour2024",
+    "collection": {
+      "type": "parameter-fit-variants",
+      "count": 2,
+      "variant_key": "version",
+      "variants": [
+        {
+          "id": "Unligated_VEGFR_model_20230321",
+          "file": "Unligated_VEGFR_model_20230321.bngl"
+        },
+        {
+          "id": "Unligated_VEGFR_model_20230831",
+          "file": "Unligated_VEGFR_model_20230831.bngl"
+        }
+      ]
+    },
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1011798"
+    }
+  },
+  {
+    "id": "Sarabipour2025",
+    "name": "Sarabipour 2025",
+    "description": "Impact of ligand binding on VEGFR1, VEGFR2, and NRP1 localization in human endothelial cells.",
+    "tags": [
+      "published",
+      "sarabipour",
+      "2025",
+      "vegfr",
+      "nrp1",
+      "trafficking",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Sarabipour2025/All_Lig_Traff_model_Bionetgen_20231016.bngl",
+    "file": "All_Lig_Traff_model_Bionetgen_20231016.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1013254"
+    }
   },
   {
     "id": "Scaff-22_ground",
@@ -16569,6 +17245,39 @@
     "difficulty": "advanced"
   },
   {
+    "id": "Singh2018",
+    "name": "Singh 2018",
+    "description": "Shift from stochastic to spatially-ordered expression of serine-glycine synthesis enzymes in 3D microtumors.",
+    "tags": [
+      "published",
+      "singh",
+      "2018",
+      "metabolism",
+      "microtumor",
+      "serine-glycine"
+    ],
+    "category": "metabolism",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Singh2018/41598_2018_27266_MOESM2_ESM.bngl",
+    "file": "41598_2018_27266_MOESM2_ESM.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1038/s41598-018-27266-8"
+    }
+  },
+  {
     "id": "SIR",
     "name": "SIR",
     "description": "BioNetGen model: SIR",
@@ -16837,6 +17546,98 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "advanced"
+  },
+  {
+    "id": "Stites2015",
+    "name": "Stites 2015",
+    "description": "Mechanistic EGFR signaling models integrating multiple cell-line proteomic datasets.",
+    "tags": [
+      "published",
+      "stites",
+      "2015",
+      "egfr",
+      "proteomics",
+      "cell-lines"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Stites2015/EGFR_G_A549.bngl",
+    "file": "EGFR_G_A549.bngl",
+    "collectionId": "Stites2015",
+    "collection": {
+      "type": "patient-specific",
+      "count": 13,
+      "variant_key": "cell_line",
+      "variants": [
+        {
+          "id": "EGFR_G_A549",
+          "file": "EGFR_G_A549.bngl"
+        },
+        {
+          "id": "EGFR_G_GAMG",
+          "file": "EGFR_G_GAMG.bngl"
+        },
+        {
+          "id": "EGFR_G_HEK293",
+          "file": "EGFR_G_HEK293.bngl"
+        },
+        {
+          "id": "EGFR_G_HeLa",
+          "file": "EGFR_G_HeLa.bngl"
+        },
+        {
+          "id": "EGFR_G_HepG2",
+          "file": "EGFR_G_HepG2.bngl"
+        },
+        {
+          "id": "EGFR_G_Jurkat",
+          "file": "EGFR_G_Jurkat.bngl"
+        },
+        {
+          "id": "EGFR_G_K562",
+          "file": "EGFR_G_K562.bngl"
+        },
+        {
+          "id": "EGFR_G_LnCap",
+          "file": "EGFR_G_LnCap.bngl"
+        },
+        {
+          "id": "EGFR_G_MCF7",
+          "file": "EGFR_G_MCF7.bngl"
+        },
+        {
+          "id": "EGFR_G_RKO",
+          "file": "EGFR_G_RKO.bngl"
+        },
+        {
+          "id": "EGFR_G_U2OS",
+          "file": "EGFR_G_U2OS.bngl"
+        },
+        {
+          "id": "EGFR_K_HeLa",
+          "file": "EGFR_K_HeLa.bngl"
+        },
+        {
+          "id": "EGFR_generic",
+          "file": "EGFR_generic.bngl"
+        }
+      ]
+    },
+    "featured": false,
+    "difficulty": "advanced",
+    "citation": {
+      "doi": "10.1016/j.bpj.2015.02.030"
+    }
   },
   {
     "id": "stress-response-adaptation",
@@ -17111,6 +17912,39 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "advanced"
+  },
+  {
+    "id": "Szymanska2015",
+    "name": "Szymanska 2015",
+    "description": "Computational analysis of an autophagy/translation switch based on mutual inhibition of MTORC1 and ULK1.",
+    "tags": [
+      "published",
+      "szymanska",
+      "2015",
+      "autophagy",
+      "mtorc1",
+      "ulk1"
+    ],
+    "category": "regulation",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Szymanska2015/0116550.s001.txt.bngl",
+    "file": "0116550.s001.txt.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pone.0116550"
+    }
   },
   {
     "id": "t-cell-activation",
@@ -18065,6 +18899,72 @@
     "difficulty": "advanced"
   },
   {
+    "id": "Tse2015",
+    "name": "Tse 2015",
+    "description": "Exclusive genetic switch model investigating DNA-binding kinetics and noise-induced switching.",
+    "tags": [
+      "published",
+      "tse",
+      "2015",
+      "gene-network",
+      "switch",
+      "stochastic"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Tse2015/exclusive_switch_I.bngl",
+    "file": "exclusive_switch_I.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1016/j.bpj.2015.08.035"
+    }
+  },
+  {
+    "id": "Tse2018",
+    "name": "Tse 2018",
+    "description": "Rare-event sampling of epigenetic landscapes and phenotype transitions in embryonic stem cells.",
+    "tags": [
+      "published",
+      "tse",
+      "2018",
+      "epigenetics",
+      "rare-event",
+      "stem-cells"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Tse2018/eSC_f10.bngl",
+    "file": "eSC_f10.bngl",
+    "collectionId": null,
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1006336"
+    }
+  },
+  {
     "id": "two-component-system",
     "name": "two component system",
     "description": "BioNetGen model: two component system",
@@ -18623,6 +19523,63 @@
     "collectionId": null,
     "featured": false,
     "difficulty": "intermediate"
+  },
+  {
+    "id": "Yonosh2026",
+    "name": "Yonosh 2026",
+    "description": "Processive Ras activation by SOS revealing a general mechanism for digital signaling.",
+    "tags": [
+      "published",
+      "yonosh",
+      "2026",
+      "ras",
+      "sos",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode",
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "path": "Published/Yonosh2026/Model1.bngl",
+    "file": "Model1.bngl",
+    "collectionId": "Yonosh2026",
+    "collection": {
+      "type": "parameter-fit-variants",
+      "count": 4,
+      "variant_key": "variant",
+      "variants": [
+        {
+          "id": "Model1",
+          "file": "Model1.bngl"
+        },
+        {
+          "id": "Model2",
+          "file": "Model2.bngl"
+        },
+        {
+          "id": "Model2_noFB",
+          "file": "Model2_noFB.bngl"
+        },
+        {
+          "id": "Model3",
+          "file": "Model3.bngl"
+        }
+      ]
+    },
+    "featured": false,
+    "difficulty": "advanced",
+    "citation": {
+      "doi": "10.1038/s41540-026-00840-x"
+    }
   },
   {
     "id": "Zhang_2021",

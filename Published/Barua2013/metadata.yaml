@@ -1,10 +1,16 @@
 id: "Barua_2013"
 name: "Barua 2013"
 description: "Beta-catenin destruction"
+citation:
+  year: "2013"
+  doi: "10.1371/journal.pcbi.1003217"
+  pmid: "24086117"
+  url: "https://doi.org/10.1371/journal.pcbi.1003217"
+  reference: "Barua D, Hlavacek WS. Modeling the effect of APC truncation on destruction complex function in colorectal cancer cells. PLOS Comput. Biol. (2013)."
 tags: ["published", "barua", "2013", "axin", "gsk3b", "apc", "bcat", "ck1a"]
 category: "regulation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false
@@ -13,8 +19,13 @@ compatibility:
 source:
   origin: "published"
   original_format: "bngl"
-  original_repository: "bionetgen-web-simulator"
+  original_repository: "https://doi.org/10.1371/journal.pcbi.1003217"
   source_path: "published-models/cell-regulation/Barua_2013.bngl"
+collection:
+  type: "parameter-fit-variants"
+  parent_model: "Barua_2013"
+  variant_key: "supplement"
+  count: 8
 playground:
   visible: true
   gallery_categories: []

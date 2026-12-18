@@ -1,0 +1,33 @@
+id: "Erickson2019"
+name: "Erickson 2019"
+description: "Cell line-specific recruitment of signaling proteins to the insulin-like growth factor 1 receptor (IGF1R)."
+citation:
+  year: "2019"
+  doi: "10.1371/journal.pcbi.1006706"
+  pmid: "30653502"
+  url: "https://doi.org/10.1371/journal.pcbi.1006706"
+  reference: "Erickson KE et al. Modeling cell line-specific recruitment of signaling proteins to the insulin-like growth factor 1 receptor. PLOS Comput. Biol. (2019)."
+tags: ["published", "erickson", "2019", "igf1r", "cell-lines", "signaling"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["nf", "ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: true
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1371/journal.pcbi.1006706"
+  aux_dirs: ["fitting"]
+collection:
+  type: "patient-specific"
+  parent_model: "original_IGF1R_model_Hela_S3"
+  variant_key: "cell_line"
+  count: 46
+playground:
+  visible: false
+  gallery_categories: ["cancer"]
+  featured: false
+  difficulty: "advanced"

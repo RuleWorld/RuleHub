@@ -3,7 +3,7 @@ const assert = require('node:assert');
 const path = require('path');
 const os = require('os');
 const fs = require('fs');
-const { buildEntry, parseMetadataYaml, listMetadataFiles } = require('./generate-manifest.js');
+const { buildEntry, parseMetadataYaml, listMetadataFiles, selectPrimaryModelFile } = require('./generate-manifest.js');
 
 test('listMetadataFiles', async (t) => {
   let tmpDir;
@@ -346,5 +346,26 @@ test('parseArgs', async (t) => {
     assert.strictEqual(result2.root, defaultRoot);
     assert.strictEqual(result2.output, path.join(defaultRoot, 'manifest.json'));
 
+  });
+});
+
+test('selectPrimaryModelFile', async (t) => {
+  await t.test('selects file matching collection.parent_model without .bngl extension', () => {
+    const metadata = { collection: { parent_model: 'Barua_2009' } };
+    const modelFiles = ['1000364.s005.txt.bngl', '1000364.s006.txt.bngl', 'Barua_2009.bngl'];
+    assert.strictEqual(selectPrimaryModelFile(metadata, modelFiles), 'Barua_2009.bngl');
+  });
+
+  await t.test('selects file matching collection.parent_model with .bngl extension', () => {
+    const metadata = { collection: { parent_model: 'Barua_2013.bngl' } };
+    const modelFiles = ['1003217.s006.txt.bngl', 'Barua_2013.bngl'];
+    assert.strictEqual(selectPrimaryModelFile(metadata, modelFiles), 'Barua_2013.bngl');
+  });
+
+  await t.test('falls back to modelFiles[0] when parent_model is absent or not in directory', () => {
+    const modelFiles = ['A.bngl', 'B.bngl'];
+    assert.strictEqual(selectPrimaryModelFile({ collection: { parent_model: 'missing' } }, modelFiles), 'A.bngl');
+    assert.strictEqual(selectPrimaryModelFile({ collection: {} }, modelFiles), 'A.bngl');
+    assert.strictEqual(selectPrimaryModelFile({}, modelFiles), 'A.bngl');
   });
 });

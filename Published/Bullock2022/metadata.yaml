@@ -1,0 +1,27 @@
+id: "Bullock2022"
+name: "Bullock 2022"
+description: "Transcriptional cycling model recapitulating chromatin-dependent features of noisy inducible transcription."
+citation:
+  year: "2022"
+  doi: "10.1371/journal.pcbi.1010152"
+  pmid: "36084132"
+  url: "https://doi.org/10.1371/journal.pcbi.1010152"
+  reference: "Bullock ME et al. A transcriptional cycling model recapitulates chromatin-dependent features of noisy inducible transcription. PLOS Comput. Biol. (2022)."
+tags: ["published", "bullock", "2022", "transcription", "chromatin", "noise"]
+category: "gene-expression"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/miller-jensen-lab/bullock_3state_2022"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

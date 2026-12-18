@@ -1,0 +1,27 @@
+id: "Hat2020"
+name: "Hat 2020"
+description: "Model-based optimization of combination protocols for irradiation-insensitive cancers."
+citation:
+  year: "2020"
+  doi: "10.1038/s41598-020-69380-6"
+  pmid: "32724100"
+  url: "https://doi.org/10.1038/s41598-020-69380-6"
+  reference: "Hat B et al. Model-based optimization of combination protocols for irradiation-insensitive cancers. Sci. Rep. (2020)."
+tags: ["published", "hat", "2020", "p53", "radiotherapy", "cancer"]
+category: "regulation"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode", "ssa"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/s41598-020-69380-6"
+playground:
+  visible: true
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

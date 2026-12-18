@@ -1,0 +1,27 @@
+id: "Kocieniewski2026"
+name: "Kocieniewski 2026"
+description: "Rule-based model of MAPK/ERK system regulation encompassing RAF isoforms and 14-3-3 proteins."
+citation:
+  year: "2026"
+  doi: "10.1038/s41598-026-44353-3"
+  pmid: "41865127"
+  url: "https://doi.org/10.1038/s41598-026-44353-3"
+  reference: "Kocieniewski P, Lipniacki T. A computational rule-based model of MAPK/ERK system regulation. Sci. Rep. (2026)."
+tags: ["published", "kocieniewski", "2026", "mapk", "erk", "raf", "signaling"]
+category: "signaling"
+compatibility:
+  bng2_compatible: false
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/s41598-026-44353-3"
+playground:
+  visible: false
+  gallery_categories: []
+  featured: false
+  difficulty: "intermediate"

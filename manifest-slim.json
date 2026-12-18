@@ -1539,7 +1539,7 @@
     "gallery": [
       "cancer"
     ],
-    "collectionId": null
+    "collectionId": "Barua_2009"
   },
   {
     "id": "Barua_2013",
@@ -1559,7 +1559,7 @@
     "origin": "published",
     "visible": true,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -1567,7 +1567,7 @@
       ]
     },
     "gallery": [],
-    "collectionId": null
+    "collectionId": "Barua_2013"
   },
   {
     "id": "BaruaBCR_2012",
@@ -2089,6 +2089,32 @@
       "physics",
       "test-models"
     ],
+    "collectionId": null
+  },
+  {
+    "id": "Bullock2022",
+    "name": "Bullock 2022",
+    "description": "Transcriptional cycling model recapitulating chromatin-dependent features of noisy inducible transcription.",
+    "tags": [
+      "published",
+      "bullock",
+      "2022",
+      "transcription",
+      "chromatin",
+      "noise"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
     "collectionId": null
   },
   {
@@ -4798,6 +4824,35 @@
     "collectionId": null
   },
   {
+    "id": "Erickson2019",
+    "name": "Erickson 2019",
+    "description": "Cell line-specific recruitment of signaling proteins to the insulin-like growth factor 1 receptor (IGF1R).",
+    "tags": [
+      "published",
+      "erickson",
+      "2019",
+      "igf1r",
+      "cell-lines",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": true,
+      "excluded": false,
+      "methods": [
+        "nf",
+        "ode"
+      ]
+    },
+    "gallery": [
+      "cancer"
+    ],
+    "collectionId": "Erickson2019"
+  },
+  {
     "id": "ERK_model",
     "name": "ERK_model.bngl",
     "description": "filename: ERK_model.bngl",
@@ -6583,6 +6638,33 @@
     "collectionId": null
   },
   {
+    "id": "Hat2020",
+    "name": "Hat 2020",
+    "description": "Model-based optimization of combination protocols for irradiation-insensitive cancers.",
+    "tags": [
+      "published",
+      "hat",
+      "2020",
+      "p53",
+      "radiotherapy",
+      "cancer"
+    ],
+    "category": "regulation",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode",
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "collectionId": null
+  },
+  {
     "id": "Haugh2b",
     "name": "Haugh2b",
     "description": "R(KD,Y1~U,Y2~U) 1.00",
@@ -6881,6 +6963,30 @@
       "cancer",
       "test-models"
     ],
+    "collectionId": null
+  },
+  {
+    "id": "Ibrahim2013",
+    "name": "Ibrahim 2013",
+    "description": "Spatial rule-based model of the human mitotic kinetochore.",
+    "tags": [
+      "published",
+      "ibrahim",
+      "2013",
+      "kinetochore",
+      "mitosis",
+      "spatial"
+    ],
+    "category": "regulation",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": []
+    },
+    "gallery": [],
     "collectionId": null
   },
   {
@@ -7467,6 +7573,33 @@
     "collectionId": null
   },
   {
+    "id": "Kirsch2020",
+    "name": "Kirsch 2020",
+    "description": "Co-regulation of the transcription-controlling ATF2 phosphoswitch by JNK and p38.",
+    "tags": [
+      "published",
+      "kirsch",
+      "2020",
+      "jnk",
+      "p38",
+      "atf2",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "collectionId": null
+  },
+  {
     "id": "Kocieniewski_2012",
     "name": "Kocieniewski 2012",
     "description": "Actin dynamics",
@@ -7493,6 +7626,33 @@
     "gallery": [
       "regulation"
     ],
+    "collectionId": null
+  },
+  {
+    "id": "Kocieniewski2026",
+    "name": "Kocieniewski 2026",
+    "description": "Rule-based model of MAPK/ERK system regulation encompassing RAF isoforms and 14-3-3 proteins.",
+    "tags": [
+      "published",
+      "kocieniewski",
+      "2026",
+      "mapk",
+      "erk",
+      "raf",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
     "collectionId": null
   },
   {
@@ -7526,6 +7686,32 @@
     "gallery": [
       "validation"
     ],
+    "collectionId": null
+  },
+  {
+    "id": "Korwek2016",
+    "name": "Korwek 2016",
+    "description": "Importins promote high-frequency NF-kB oscillations increasing information channel capacity.",
+    "tags": [
+      "published",
+      "korwek",
+      "2016",
+      "nfkb",
+      "importins",
+      "oscillations"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
     "collectionId": null
   },
   {
@@ -7844,6 +8030,32 @@
     "collectionId": null
   },
   {
+    "id": "Lin2018",
+    "name": "Lin 2018",
+    "description": "Stochastic and dynamical model of pluripotency in mouse embryonic stem cells.",
+    "tags": [
+      "published",
+      "lin",
+      "2018",
+      "pluripotency",
+      "mesc",
+      "stem-cells"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "collectionId": null
+  },
+  {
     "id": "lipid-mediated-pip3-signaling",
     "name": "lipid mediated pip3 signaling",
     "description": "Kinetic Parameters",
@@ -7928,6 +8140,33 @@
       "neuroscience",
       "native-tutorials"
     ],
+    "collectionId": null
+  },
+  {
+    "id": "Liu2013",
+    "name": "Liu 2013",
+    "description": "Single-cell model of IgE-mediated FceRI signaling in mast cells.",
+    "tags": [
+      "published",
+      "liu",
+      "2013",
+      "fceri",
+      "ige",
+      "immunology",
+      "signaling"
+    ],
+    "category": "immunology",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
     "collectionId": null
   },
   {
@@ -9716,32 +9955,6 @@
     },
     "gallery": [
       "validation"
-    ],
-    "collectionId": null
-  },
-  {
-    "id": "nfsim_aggregation_gelation",
-    "name": "nfsim aggregation gelation",
-    "description": "Model: nfsim_aggregation_gelation.bngl",
-    "tags": [
-      "nfsim",
-      "aggregation",
-      "gelation",
-      "m"
-    ],
-    "category": "other",
-    "origin": "ai-generated",
-    "visible": false,
-    "compatibility": {
-      "bng2": true,
-      "nfsim": false,
-      "excluded": false,
-      "methods": [
-        "nf"
-      ]
-    },
-    "gallery": [
-      "test-models"
     ],
     "collectionId": null
   },
@@ -12854,6 +13067,36 @@
     "collectionId": null
   },
   {
+    "id": "Rukhlenko2022",
+    "name": "Rukhlenko 2022",
+    "description": "Rule-based signaling models for cSTAR control of cell state transitions (SKMEL-133 and TrkA/TrkB).",
+    "tags": [
+      "published",
+      "rukhlenko",
+      "2022",
+      "cstar",
+      "mapk",
+      "trka",
+      "trkb",
+      "cell-fate"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [
+      "cancer"
+    ],
+    "collectionId": "Rukhlenko2022"
+  },
+  {
     "id": "Rule_based_egfr_compart",
     "name": "Rule based egfr compart",
     "description": "Compartmental EGFR model",
@@ -12974,6 +13217,60 @@
     "gallery": [
       "regulation"
     ],
+    "collectionId": null
+  },
+  {
+    "id": "Sarabipour2024",
+    "name": "Sarabipour 2024",
+    "description": "Trafficking dynamics of unligated VEGFR1, VEGFR2, and NRP1 in human endothelial cells.",
+    "tags": [
+      "published",
+      "sarabipour",
+      "2024",
+      "vegfr",
+      "nrp1",
+      "trafficking",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "collectionId": "Sarabipour2024"
+  },
+  {
+    "id": "Sarabipour2025",
+    "name": "Sarabipour 2025",
+    "description": "Impact of ligand binding on VEGFR1, VEGFR2, and NRP1 localization in human endothelial cells.",
+    "tags": [
+      "published",
+      "sarabipour",
+      "2025",
+      "vegfr",
+      "nrp1",
+      "trafficking",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
     "collectionId": null
   },
   {
@@ -13410,6 +13707,32 @@
     "collectionId": null
   },
   {
+    "id": "Singh2018",
+    "name": "Singh 2018",
+    "description": "Shift from stochastic to spatially-ordered expression of serine-glycine synthesis enzymes in 3D microtumors.",
+    "tags": [
+      "published",
+      "singh",
+      "2018",
+      "metabolism",
+      "microtumor",
+      "serine-glycine"
+    ],
+    "category": "metabolism",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
+    "collectionId": null
+  },
+  {
     "id": "SIR",
     "name": "SIR",
     "description": "BioNetGen model: SIR",
@@ -13646,6 +13969,34 @@
       "test-models"
     ],
     "collectionId": null
+  },
+  {
+    "id": "Stites2015",
+    "name": "Stites 2015",
+    "description": "Mechanistic EGFR signaling models integrating multiple cell-line proteomic datasets.",
+    "tags": [
+      "published",
+      "stites",
+      "2015",
+      "egfr",
+      "proteomics",
+      "cell-lines"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": true,
+      "excluded": false,
+      "methods": [
+        "nf"
+      ]
+    },
+    "gallery": [
+      "cancer"
+    ],
+    "collectionId": "Stites2015"
   },
   {
     "id": "stress-response-adaptation",
@@ -13887,6 +14238,32 @@
       "synbio",
       "test-models"
     ],
+    "collectionId": null
+  },
+  {
+    "id": "Szymanska2015",
+    "name": "Szymanska 2015",
+    "description": "Computational analysis of an autophagy/translation switch based on mutual inhibition of MTORC1 and ULK1.",
+    "tags": [
+      "published",
+      "szymanska",
+      "2015",
+      "autophagy",
+      "mtorc1",
+      "ulk1"
+    ],
+    "category": "regulation",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [],
     "collectionId": null
   },
   {
@@ -14734,6 +15111,58 @@
     "collectionId": null
   },
   {
+    "id": "Tse2015",
+    "name": "Tse 2015",
+    "description": "Exclusive genetic switch model investigating DNA-binding kinetics and noise-induced switching.",
+    "tags": [
+      "published",
+      "tse",
+      "2015",
+      "gene-network",
+      "switch",
+      "stochastic"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": false,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "collectionId": null
+  },
+  {
+    "id": "Tse2018",
+    "name": "Tse 2018",
+    "description": "Rare-event sampling of epigenetic landscapes and phenotype transitions in embryonic stem cells.",
+    "tags": [
+      "published",
+      "tse",
+      "2018",
+      "epigenetics",
+      "rare-event",
+      "stem-cells"
+    ],
+    "category": "gene-expression",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ssa"
+      ]
+    },
+    "gallery": [],
+    "collectionId": null
+  },
+  {
     "id": "two-component-system",
     "name": "two component system",
     "description": "BioNetGen model: two component system",
@@ -15224,6 +15653,35 @@
       "physics"
     ],
     "collectionId": null
+  },
+  {
+    "id": "Yonosh2026",
+    "name": "Yonosh 2026",
+    "description": "Processive Ras activation by SOS revealing a general mechanism for digital signaling.",
+    "tags": [
+      "published",
+      "yonosh",
+      "2026",
+      "ras",
+      "sos",
+      "signaling"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": false,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode",
+        "ssa"
+      ]
+    },
+    "gallery": [
+      "cancer"
+    ],
+    "collectionId": "Yonosh2026"
   },
   {
     "id": "Zhang_2021",
