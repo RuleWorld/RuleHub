@@ -4,7 +4,7 @@ description: "G2/Mitosis transition"
 tags: ["published", "kesseler", "2013", "mpf", "cdc25", "wee1", "myt1", "pin1", "pp2a", "prox", "e33"]
 category: "signaling"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false

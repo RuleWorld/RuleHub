@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): replaced non-numeric 'unlimited' max_stoich entries with 1e10 (matching CRM1/Importin) and quoted suffix=>"noDamage".
+# Unmodified original preserved in original/Kesseler_2013.bngl
 ##############################################################################################################################
 #G2 checkpoint and transition to mitosis.
 #Questions about this model should be addressed to:
@@ -715,14 +717,14 @@ end observables
 ################################################################################################################
 
 generate_network\
-({overwrite=>1,check_iso=>1,max_iter=>25,max_stoich=>{MPF=>unlimited,CDC25=>unlimited,PIN1=>unlimited,WEE1=>unlimited,\
-ProX=>unlimited,DUM=>unlimited,MYT1=>unlimited,CRM1=>1e10,Importin=>1e10}});
+({overwrite=>1,check_iso=>1,max_iter=>25,max_stoich=>{MPF=>1e10,CDC25=>1e10,PIN1=>1e10,WEE1=>1e10,\
+ProX=>1e10,DUM=>1e10,MYT1=>1e10,CRM1=>1e10,Importin=>1e10}});
 
 ###########################################################################################################################
 #	1. Normal mitotic entry
 	
 saveConcentrations();
-simulate_ode({t_end=>2667,n_steps=>2667,atol=>1e-12,rtol=>1e-12,sparse=>1,suffix=>noDamage});
+simulate_ode({t_end=>2667,n_steps=>2667,atol=>1e-12,rtol=>1e-12,sparse=>1,suffix=>"noDamage"});
 
 ###########################################################################################################################
 #	2. Constant DNA Damage Signal

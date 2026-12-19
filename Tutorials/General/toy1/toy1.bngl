@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): renamed 'molecules' block to 'molecule types', replaced BNG1 '!-' unbound syntax, and disambiguated duplicate observable names.
+# Unmodified original preserved in original/toy1.bngl
 # All text following the occurence of '#' character in a line is ignored.
  
 # The model consists of a monovalent extracellular ligand, 
@@ -23,11 +25,11 @@ begin parameters
  11 kmA  0.02
 end parameters
 
-begin molecules
+begin molecule types
 L(r)
 R(l,d,Y~U~P)
 A(SH2)
-end molecules
+end molecule types
 
 begin species
   1  L(r)       L0  # Ligand has one site for binding to receptor. 
@@ -73,15 +75,15 @@ begin observables
 
   Molecules R_t1 R(Y~P!?)    # Total of all phosphotyrosines
   Molecules R_t2 R(Y~P!+)    # Total of all phosphotyrosines
-  Molecules R_t3 R(Y~P!-)    # Total of all phosphotyrosines
+  Molecules R_t3 R(Y~P)    # Total of all phosphotyrosines
   Molecules R_t3a R(Y~P)    # Total of all phosphotyrosines
 
-  Molecules R_t1 R(Y!?)    # Total of all phosphotyrosines
-  Molecules R_t2 R(Y!+)    # Total of all phosphotyrosines
-  Molecules R_t3 R(Y!-)    # Total of all phosphotyrosines
-  Molecules R_t3a R(Y)    # Total of all phosphotyrosines
+  Molecules R_t1b R(Y!?)    # Total of all tyrosines
+  Molecules R_t2b R(Y!+)    # Total of all bound tyrosines
+  Molecules R_t3b R(Y)      # Total of all unbound tyrosines
+  Molecules R_t3ab R(Y)     # Total of all unbound tyrosines
   
-Molecules R_t3 R()    # Total of all phosphotyrosines
+  Molecules R_t3c R()       # Total of all receptors
 
   Molecules A_R    A(SH2!1).R(Y~P!1) # Total of all A's associated with phosphotyrosines
   Molecules A_tot  A()     # Total of A. Should be a constant during simulation.

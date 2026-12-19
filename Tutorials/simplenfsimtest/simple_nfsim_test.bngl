@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): added outside compartment PM to Cyto so PM/Cyto recruitment rule uses valid adjacent cBNGL compartments.
+# Unmodified original preserved in original/simple_nfsim_test.bngl
 begin model
 
 # Multi-site binding with scaffolding - a more complex NFsim test
@@ -5,7 +7,7 @@ begin model
 
 begin compartments
   PM   2  1.0   # plasma membrane (2D)
-  Cyto 3  10.0  # cytoplasm (3D, larger volume)
+  Cyto 3  10.0  PM  # cytoplasm (3D, larger volume)
 end compartments
 
 begin parameters

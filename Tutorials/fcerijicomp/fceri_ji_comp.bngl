@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): commented out MCell writeMDL() (requires external geometry file) and enabled generate_network() before ODE simulation.
+# Unmodified original preserved in original/fceri_ji_comp.bngl
 begin model
 begin parameters
     Nav   6.022e8
@@ -130,6 +132,6 @@ end model
 ## actions ##
 #generate_network({overwrite=>1})
 #writeXML()
-writeMDL()
-#generate_network({overwrite=>1})
+# writeMDL() # requires MCell geometry file (default.geometry.mdl)
+generate_network({overwrite=>1})
 simulate({method=>"ode",t_end=>5,n_steps=>1000,atol=>1e-8,rtol=>1e-8})

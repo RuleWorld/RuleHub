@@ -9,5 +9,6 @@ Model of early events in FcεRI signaling, including Lyn recruitment and Syk act
 
 ## Files
 * [fceri_ji.bngl](fceri_ji.bngl) - Base model.
+* [Faeder_2003.bngl](Faeder_2003.bngl) - Updated for BioNetGen 2 & 3 compatibility; unmodified original preserved in `original/Faeder_2003.bngl`.
 
 ## Notes

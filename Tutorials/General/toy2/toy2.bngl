@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): renamed 'molecules' block, declared Null(), fixed missing rate comma, and renamed L_tot/R_tot/A_tot/K_tot parameters to L0/R0/A0/K0 to avoid observable name collision.
+# Unmodified original preserved in original/toy2.bngl
 # This is a test model. A modeler is encouraged to play with this model by changing the file
 # and seing the differences. This model can serve as a template for any model.
 
@@ -11,10 +13,10 @@
 # transphosphorylate the second kinase. 
 
 begin parameters
-L_tot 	1
-R_tot   1
-A_tot 	1
-K_tot	1
+L0    	1
+R0      1
+A0    	1
+K0   	1
 
 kpL 	0.1
 kmL 	0.1
@@ -30,26 +32,27 @@ dM       1
 dC	10
 end parameters
 
-begin molecules
+begin molecule types
 L(r)
 R(l,r,a)
 A(r,k)
 K(a,Y~U~P)
-end molecules
+Null()
+end molecule types
 
 begin species
 L(r)	         0 # Set to zero for equilibration	
 # r binds to l of R
 
-R(l,r,a)         R_tot 
+R(l,r,a)         R0 
 # l binds to r of L
 # r binds to r of R
 
-A(r,k)	         A_tot
+A(r,k)	         A0
 # r binds to a of R
 # k binds to a of K
 
-K(a,Y~U)         K_tot	
+K(a,Y~U)         K0	
 # a binds to k of A
 # Y is phosphorylation site that is either unphosphorylated (U) or
 #   phosphorylated (P)
@@ -62,7 +65,7 @@ begin reaction rules
 # Note: specifying r in R here means that the r component must not 
 #       be bound.  This prevents dissociation of ligand from R
 #       when R is in a dimer.
-1  L(r) + R(l,r) <-> L(r!1).R(l!1,r) kpL kmL
+1  L(r) + R(l,r) <-> L(r!1).R(l!1,r) kpL, kmL
 
 # Aggregation (R+R)
 # Note:  R must be bound to ligand to dimerize.
@@ -114,7 +117,7 @@ generate_network({overwrite=>1});
 simulate_ode({suffix=>"equil",t_end=>1000,n_steps=>10,atol=>1e-10,rtol=>1e-8,sparse=>1,steady_state=>1});
 
 # Kinetics
-setConcentration("L(r)","L_tot");
+setConcentration("L(r)","L0");
 writeSBML({suffix=>"kinetics"});
 simulate_ode({suffix=>"kinetics",t_end=>120,n_steps=>120,atol=>1e-10,rtol=>1e-8});
 

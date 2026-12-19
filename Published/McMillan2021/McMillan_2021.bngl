@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): renamed illegal numeric component names T(1,2,3) to T(s1,s2,s3), prefixed numeric rule labels (3:..14: -> R3:..R14:), and quoted suffix=>"ode".
+# Unmodified original preserved in original/McMillan_2021.bngl
 begin parameters
 
 Na  6.02e23    # Avogadro's number (molecues/mol)
@@ -42,13 +44,13 @@ end parameters
  
 begin molecule types
 R(p,a)
-T(1,2,3)
+T(s1,s2,s3)
 end molecule types
  
 begin seed species
 
 R(p,a) R0_tot
-T(1,2,3) T0_tot
+T(s1,s2,s3) T0_tot
 end seed species
  
  
@@ -60,17 +62,17 @@ Molecules MonomerReceptor R(p,a)
 #Molecules AggregatedReceptor R(p!0,a!0)
  
  
-Molecules freeTNF T(1,2,3)
-Molecules TNF1R  T(1!+,2,3),  T(1,2!+,3), T(1,2,3!+)
-Molecules TNF2R  T(1!+,2!+,3), T(1!+,2,3!+), T(1,2!+,3!+)
-Molecules TNF3R  T(1!+,2!+,3!+)
+Molecules freeTNF T(s1,s2,s3)
+Molecules TNF1R  T(s1!+,s2,s3),  T(s1,s2!+,s3), T(s1,s2,s3!+)
+Molecules TNF2R  T(s1!+,s2!+,s3), T(s1!+,s2,s3!+), T(s1,s2!+,s3!+)
+Molecules TNF3R  T(s1!+,s2!+,s3!+)
 
  
  
  
-#Molecules Aggregate2TNF T(1!+,2!+,3).R(p!+).R(p!+), T(1!+,2,3!+).R(p!+).R(p!+), T(1,2!+,3!+).R(p!+).R(p!+)
-#Molecules Aggregate3TNF T(1!+,2!+,3!+).R(p!+).R(p!+).R(p!+)
-#Molecules NoAggregate3TNF T(1!+,2!+,3!+).R(p).R(p).R(p)
+#Molecules Aggregate2TNF T(s1!+,s2!+,s3).R(p!+).R(p!+), T(s1!+,s2,s3!+).R(p!+).R(p!+), T(s1,s2!+,s3!+).R(p!+).R(p!+)
+#Molecules Aggregate3TNF T(s1!+,s2!+,s3!+).R(p!+).R(p!+).R(p!+)
+#Molecules NoAggregate3TNF T(s1!+,s2!+,s3!+).R(p).R(p).R(p)
  
 end observables
  
@@ -90,25 +92,25 @@ begin reaction rules
  
 #  First  TNF binding event
  
-3: T(1,2,3) + R(a) <->  T(1!1,2,3).R(a!1)   k1, koff     
-4: T(1,2,3) + R(a) <->  T(1,2!1,3).R(a!1)   k1, koff   
-5: T(1,2,3) + R(a) <->  T(1,2,3!1).R(a!1)   k1, koff 
+R3: T(s1,s2,s3) + R(a) <->  T(s1!1,s2,s3).R(a!1)   k1, koff     
+R4: T(s1,s2,s3) + R(a) <->  T(s1,s2!1,s3).R(a!1)   k1, koff   
+R5: T(s1,s2,s3) + R(a) <->  T(s1,s2,s3!1).R(a!1)   k1, koff 
  
 #  Second  TNF binding event
  
-6: T(1!+,2,3) + R(a) <->  T(1!+,2!1,3).R(a!1)  k2, koff  
-7: T(1!+,2,3) + R(a) <->  T(1!+,2,3!1).R(a!1)  k2, koff 
-8: T(1,2!+,3) + R(a) <->  T(1!1,2!+,3).R(a!1)  k2, koff  
-9: T(1,2!+,3) + R(a) <->  T(1,2!+,3!1).R(a!1)  k2, koff  
-10: T(1,2,3!+) + R(a) <-> T(1!1,2,3!+).R(a!1)  k2, koff  
-11: T(1,2,3!+) + R(a) <-> T(1,2!1,3!+).R(a!1)  k2, koff  
+R6: T(s1!+,s2,s3) + R(a) <->  T(s1!+,s2!1,s3).R(a!1)  k2, koff  
+R7: T(s1!+,s2,s3) + R(a) <->  T(s1!+,s2,s3!1).R(a!1)  k2, koff 
+R8: T(s1,s2!+,s3) + R(a) <->  T(s1!1,s2!+,s3).R(a!1)  k2, koff  
+R9: T(s1,s2!+,s3) + R(a) <->  T(s1,s2!+,s3!1).R(a!1)  k2, koff  
+R10: T(s1,s2,s3!+) + R(a) <-> T(s1!1,s2,s3!+).R(a!1)  k2, koff  
+R11: T(s1,s2,s3!+) + R(a) <-> T(s1,s2!1,s3!+).R(a!1)  k2, koff  
  
  
 #  Third  TNF binding event
  
-12: T(1!+,2!+,3) + R(a) <-> T(1!+,2!+,3!1).R(a!1) k3, koff 
-13: T(1!+,2,3!+) + R(a) <-> T(1!+,2!1,3!+).R(a!1) k3, koff 
-14: T(1,2!+,3!+) + R(a) <-> T(1!1,2!+,3!+).R(a!1) k3, koff 
+R12: T(s1!+,s2!+,s3) + R(a) <-> T(s1!+,s2!+,s3!1).R(a!1) k3, koff 
+R13: T(s1!+,s2,s3!+) + R(a) <-> T(s1!+,s2!1,s3!+).R(a!1) k3, koff 
+R14: T(s1,s2!+,s3!+) + R(a) <-> T(s1!1,s2!+,s3!+).R(a!1) k3, koff 
  
  
  
@@ -121,4 +123,4 @@ end reaction rules
 #generate_network({overwrite=>1,max_iter=>1});
 #simulate_nf({suffix=>nf,t_end=>500,n_steps=>5, param=>"-v -cb -dump [500]"});
 generate_network({overwrite=>1});
-simulate_ode({suffix=>ode,n_steps=>5,t_end=>10000});
+simulate_ode({suffix=>"ode",n_steps=>5,t_end=>10000});

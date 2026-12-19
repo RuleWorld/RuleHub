@@ -4,7 +4,7 @@ description: "name dimension volume contained_by"
 tags: ["validation", "rec", "dim", "comp", "kp1", "kp2", "lig", "writemdl", "generate_network", "simulate"]
 category: "validation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: true
   uses_energy: false

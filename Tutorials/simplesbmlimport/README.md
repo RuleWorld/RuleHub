@@ -16,6 +16,8 @@ Citation pending manual curation in tools/migration/doi-database.csv.
 
 - simple_sbml_import.bngl
 
+- BIOMD0000000010.xml
+
 ## Tags
 
 validation, simple, sbml, import, readfile, generate_network, simulate

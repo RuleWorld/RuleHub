@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): fixed dangling bond index (!+ paired with !1) to !1 in SphK-CIB1 observables.
+# Unmodified original preserved in original/Zhang_2023.bngl
 begin model
 
 begin parameters
@@ -314,9 +316,9 @@ begin observables
   Molecules phosphoMEK12tot MEK12(S1~pS!?,S2~pS!?)
   Molecules phosphoERK1tot ERK1(S1~pS!?)
   Molecules phosphoERK2tot ERK2(S2~pS!?)
-  Molecules SphK1 SphK(CIB1bd!+,Serk~S).CIB1(sk1bd!1,location~membrane)
-  Molecules SphK1mempS SphK(CIB1bd!+,Serk~pS).CIB1(sk1bd!1,location~membrane)
-  Molecules SphK1cytosol SphK(CIB1bd!+,Serk~S).CIB1(sk1bd!1,location~cytosol)
+  Molecules SphK1 SphK(CIB1bd!1,Serk~S).CIB1(sk1bd!1,location~membrane)
+  Molecules SphK1mempS SphK(CIB1bd!1,Serk~pS).CIB1(sk1bd!1,location~membrane)
+  Molecules SphK1cytosol SphK(CIB1bd!1,Serk~S).CIB1(sk1bd!1,location~cytosol)
   Molecules activeSphK1 SphK(Serk~pS!?)
   Molecules freeSK1 SphK(CIB1bd,Serk~S)
   Molecules freeSK1mem SphK(CIB1bd!1,Serk~S).CIB1(sk1bd!1,location~membrane)

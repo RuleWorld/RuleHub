@@ -4,7 +4,7 @@ description: "Basic chemical reactions"
 tags: ["published", "tutorials", "chemistry", "a", "b", "c", "d", "e"]
 category: "tutorial"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false

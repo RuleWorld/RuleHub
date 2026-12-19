@@ -4,7 +4,7 @@ description: "Genetic oscillator"
 tags: ["published", "vilar", "2002", "dna", "a", "r"]
 category: "regulation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false

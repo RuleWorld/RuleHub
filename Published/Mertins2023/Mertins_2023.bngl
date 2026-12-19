@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): added missing 'end parameters', fixed parameter name typos (BCLXtot->BCLXLtot, NADPtot->NADtot), and fixed 'begin/end reactions' block wrapper.
+# Unmodified original preserved in original/Mertins_2023.bngl
 begin parameters 
 s1   1e-2  #Basal BaxmRNA synthesis rate
 s2   3e-2  #p53 regulated BaxmRNA synthesis rate due to activation by DNA Damage
@@ -37,6 +39,7 @@ NADtot    1.07e6  #estimated on PARP concentration (i.e. one log higher than PAR
 XRCC1tot  1.07e5  #estimated on PARP concentration
 PARGtot   1.07e4  #relative to PARP as defined in vivo
 Inhtot    0.52e5  #estimated as 0.5 of PARPtot
+end parameters
 
 begin molecule types
 DNADSB(br)
@@ -57,11 +60,11 @@ end molecule types
 begin seed species
 DNADSB(br)   DNADSBtot
 p53(dna)  p53tot
-BclXL(b)  BCLXtot
+BclXL(b)  BCLXLtot
 Bad(S75_S99~0,b)  BADtot
 Fourteen_3_3(b)  SCAFtot
 PARP(DNA,CD~inact,NAD)  PARPtot
-NAD(sub)  NADPtot
+NAD(sub)  NADtot
 XRCC1(Glu~uPAR)  XRCC1tot
 PARG(CD)  PARGtot
 Inh(isub)  Inhtot
@@ -75,7 +78,7 @@ Molecules p53_DNAbound p53(dna!+)
 Molecules PARP_Inhbound PARP(DNA,CD~act,NAD!4).Inh(isub!4)
 end observables
 
-begin reactions
+begin reaction rules
 
 p53(dna) + DNADSB(br) <-> p53(dna!1).DNADSB(br!1) b4, u4
   # PARP binds DNADSB per function
@@ -119,5 +122,3 @@ Bad(S75_S99~PP,b) + Fourteen_3_3(b) <-> Bad(S75_S99~PP,b!3).Fourteen_3_3(b!3)  b
   # Caspase activation by Bax and by other caspases
   Caspase(csp~Pro) -> Caspase(csp~Act)  a1*Bax_free + a2*Caspase_act^2
 end reaction rules
-
-end reactions

@@ -9,7 +9,7 @@ compatibility:
   uses_compartments: false
   uses_energy: false
   uses_functions: true
-  nfsim_compatible: true
+  nfsim_compatible: false
 source:
   origin: "published"
   original_format: "bngl"

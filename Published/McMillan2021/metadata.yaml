@@ -5,7 +5,7 @@ tags: ["published", "nfsim", "mcmillan", "2021", "r0_tot", "t0_tot", "r", "t", "
 category: "signaling"
 compatibility:
   bng2_compatible: true
-  simulation_methods: ["nf"]
+  simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false
   uses_functions: false

@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): aligned molecule types L(p)/P(c~U~F,s) with S(a)/A(c~U~F,s) used throughout seed species, observables, energy patterns, and rules.
+# Unmodified original preserved in original/Kiefhaber_emodel.bngl
 
 # Allow molar units to be used for bimolecular rate constants
 setOption("NumberPerQuantityUnit",6.02214e23)
@@ -27,11 +29,11 @@ begin model
 begin molecule types
 
 # The ligand, L, is a folded protein that has a peptide binding site "p".
-L(p)
+S(a)
 
 # The peptide, P, has a component c that indicates whether is it unfolded,
 # U, or folded, F. P also has a binding site for S.
-P(c~U~F,s)
+A(c~U~F,s)
 
 end molecule types
 

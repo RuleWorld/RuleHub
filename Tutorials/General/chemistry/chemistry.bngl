@@ -1,27 +1,29 @@
+# Compatibility fix (RuleWorld/RuleHub#13): renamed 'molecules' block, resolved E_tot parameter/observable name collision (parameter -> E_init), and added 'Molecules' keyword to observables.
+# Unmodified original preserved in original/chemistry.bngl
 begin parameters
 A_init 	100
 B_init      100
 C_init 	0
 D_init	0
-E_tot       100
+E_init      100
 kp 	1
 km	1
 end parameters
 
-begin molecules
+begin molecule types
 A(e)	           
 B(e)       
 C(e)       
 D(e)       
 E(ac,bd)
-end molecules
+end molecule types
 
 begin species
 A(e)	     A_init      
 B(e)       B_init
 C(e)       C_init
 D(e)       D_init
-E(ac,bd)   E_tot 
+E(ac,bd)   E_init 
 end species
 
 begin reaction rules
@@ -43,12 +45,11 @@ end reaction rules
 
 begin observables
 
-E_tot 	      E
-A_tot             A
-B_tot             B
-C_tot 	      C
-D_tot 	      D
-
+Molecules E_tot 	      E
+Molecules A_tot             A
+Molecules B_tot             B
+Molecules C_tot 	      C
+Molecules D_tot 	      D
 end observables
 
 generate_network({overwrite=>1});

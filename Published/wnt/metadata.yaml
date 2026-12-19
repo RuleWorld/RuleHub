@@ -4,7 +4,7 @@ description: "Wnt signaling"
 tags: ["published", "wnt", "dsh", "axc", "frz", "lrp5", "bcat"]
 category: "regulation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false
