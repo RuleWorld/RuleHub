@@ -4,7 +4,7 @@ description: "DNA damage response"
 tags: ["published", "mertins", "2023", "dnadsb", "p53", "mrna_bax", "bax", "bclxl", "bad", "fourteen_3_3", "caspase"]
 category: "signaling"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false

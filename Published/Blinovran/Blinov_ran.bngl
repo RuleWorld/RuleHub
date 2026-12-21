@@ -1,11 +1,13 @@
+# Compatibility fix (RuleWorld/RuleHub#13): commented out VCell-specific 'anchors' block and added cBNGL compartment nesting hierarchy (EC -> pm -> cyt -> nm -> nuc).
+# Unmodified original preserved in original/Blinov_ran.bngl
 begin model
 
 begin compartments
-nuc	3	1
-cyt	3	1
 EC	3	1
-pm	2	1
-nm	2	1
+pm	2	1	EC
+cyt	3	1	pm
+nm	2	1	cyt
+nuc	3	1	nm
 end compartments
 
 begin parameters
@@ -17,9 +19,10 @@ C(site,Y1~u~p,Y2~u~p,Y3~u~p)
 RCC1(site)
 end molecule types
 
-begin anchors
-RCC1(nuc)
-end anchors
+# VCell-specific anchors block (unsupported in BNG2/BNG3):
+# begin anchors
+# RCC1(nuc)
+# end anchors
 
 begin seed species
 1 @nuc:Ran(cargo!1).C(site!1,Y1~u,Y2~u,Y3~u) 1000.0

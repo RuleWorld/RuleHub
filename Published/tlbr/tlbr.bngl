@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): replaced unsupported RuleMonkey action simulate_rm with simulate_nf using the model's t_end=1000, n_steps=1000.
+# Unmodified original preserved in original/tlbr.bngl
 # Trivalent ligand - bivalent receptor
 # Used to perform scaling and validation tests
 # No rings
@@ -39,4 +41,5 @@ Species Ligbnd1   L(r!+,r,r)
 Species Ligbnd2   L(r!+,r!+,r)
 Molecules Ligbnd3   L(r!+,r!+,r!+)
 end observables
-simulate_rm({t_end=>t_end,n_steps=>n_steps});
+# simulate_rm({t_end=>t_end,n_steps=>n_steps}); # RuleMonkey action unsupported in BNG2/BNG3
+simulate_nf({t_end=>1000,n_steps=>1000});

@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): quoted bareword action argument suffix=>"nf".
+# Unmodified original preserved in original/Ligon_2014.bngl
 begin parameters
   kFast 1e20
   kA 0.016*3600 # attach 
@@ -130,5 +132,5 @@ begin reaction rules
   I -> I + Timer 1
 end reaction rules
 
-simulate_nf({suffix=>nf,t_end=>30*3600,n_steps=>300});
+simulate_nf({suffix=>"nf",t_end=>30*3600,n_steps=>300});
 #writeXML();

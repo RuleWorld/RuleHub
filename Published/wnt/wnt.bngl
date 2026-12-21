@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): renamed deprecated 'molecules' and 'reaction_rules' blocks and replaced unpaired BNG1 bond indices (!1) with !+.
+# Unmodified original preserved in original/wnt.bngl
 begin parameters
 wnt_tot      1.2e3   
 DSH_tot     1.8e2   
@@ -13,14 +15,14 @@ kd            0.006
 
 end parameters
 
-begin molecules
+begin molecule types
 wnt(r)                         
 DSH(f,AxC)                      
 AxC(l,d,b)                      
 frz(w,l,d)                         
 lrp5(l1,l2,l3,l4,l5,f,AD)      
 bcat(a)                       
-end molecules
+end molecule types
 
 begin species
 
@@ -35,31 +37,31 @@ AxC(l,d,b!1).bcat(a!1)           ABcomplex
 end species
 
 
-begin reaction_rules
+begin reaction rules
 
 # Ligand-receptor binding      
 frz(w)   + wnt(r) <-> frz(w!1).wnt(r!1)   kp1, km1   
 
 # Recruitment of DSH      
-frz(w!1,d)   +  DSH(f,AxC) <-> frz(w!1,d!2).DSH(f!2,AxC)   kp1, km1   
+frz(w!+,d)   +  DSH(f,AxC) <-> frz(w!+,d!2).DSH(f!2,AxC)   kp1, km1   
 
 # Recruitment of AxC      
-DSH(f!1,AxC)   +  AxC(d) <-> DSH(f!1,AxC!2).AxC(d!2)   kp1, km1   
+DSH(f!+,AxC)   +  AxC(d) <-> DSH(f!+,AxC!2).AxC(d!2)   kp1, km1   
 
 # Aggregation of frz and lpr5
-frz(w!1,l,d!2).DSH(f!2,AxC!3).AxC(d!3,l) + lrp5(f,AD) <-> frz(w!1,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4).lrp5(f!5,AD!4)          kp1,km1
+frz(w!+,l,d!2).DSH(f!2,AxC!3).AxC(d!3,l) + lrp5(f,AD) <-> frz(w!+,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4).lrp5(f!5,AD!4)          kp1,km1
 
 #Release of Bcat when in complex
-frz(w!1,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4,b!6).lrp5(f!5,AD!4).bcat(a!6) ->  frz(w!1,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4,b).lrp5(f!5,AD!4)  + bcat(a)      kd   
+frz(w!+,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4,b!6).lrp5(f!5,AD!4).bcat(a!6) ->  frz(w!+,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4,b).lrp5(f!5,AD!4)  + bcat(a)      kd   
 
 
-end reaction_rules
+end reaction rules
 
 begin observables
 Molecules     Bcat        bcat(a)
-Molecules     C1          DSH(f!1,AxC!2).AxC(d!2)   
-Molecules     C2          frz(w!1,l,d!2).DSH(f!2,AxC!3).AxC(d!3,l)
-Molecules     C3          frz(w!1,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4,b!6).lrp5(f!5,AD!4).bcat(a!6)
+Molecules     C1          DSH(f!+,AxC!2).AxC(d!2)   
+Molecules     C2          frz(w!+,l,d!2).DSH(f!2,AxC!3).AxC(d!3,l)
+Molecules     C3          frz(w!+,l!5,d!2).DSH(f!2,AxC!3).AxC(d!3,l!4,b!6).lrp5(f!5,AD!4).bcat(a!6)
       
 Molecules     frzTest     frz
 Molecules     bcatTest    bcat

@@ -4,7 +4,7 @@ description: "title: translateSBML.bngl"
 tags: ["translatesbml", "generate_network", "simulate"]
 category: "tutorial"
 compatibility:
-  bng2_compatible: true
+  bng2_compatible: false
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false

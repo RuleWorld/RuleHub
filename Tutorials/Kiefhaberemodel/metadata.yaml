@@ -4,7 +4,7 @@ description: "Allow molar units to be used for bimolecular rate constants"
 tags: ["validation", "kiefhaber", "emodel", "setoption", "l", "p", "s", "a"]
 category: "validation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: true
   uses_energy: true

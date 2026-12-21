@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): commented out MCell writeMDL() (requires external geometry file).
+# Unmodified original preserved in original/rec_dim_comp.bngl
 begin model
 begin parameters
      NaV      6.022e23*1e-15 # molecule -> concentration conversion assuming volume in um^3 (fL)
@@ -47,6 +49,6 @@ end reaction rules
 
 end model
 
-writeMDL()
+# writeMDL() # requires MCell geometry file (default.geometry.mdl)
 generate_network({overwrite=>1})
 simulate({method=>"ode",t_end=>5,n_steps=>1000})

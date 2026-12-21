@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): renamed 'molecules' block, commented BNG1 rule prose labels, replaced unpaired bond index (!2) with !+, and added 'Molecules' keyword to observables.
+# Unmodified original preserved in original/notch.bngl
 # This model follows Figure 2 of Grabner et al. (Nat. Rev. Cancer 6:347-359).
 # It model describes formation of a signaling complex in a nucleus. All signaling steps are very sketchy, but
 # it's easy to add additional biomolecules and their components. The model includes several compartments but
@@ -19,7 +21,7 @@ kp1   0.1
 km1   0.1
 end parameters
 
-begin molecules
+begin molecule types
 Notch(location~ER~G~M,DSLbind,Ibind)
 ICN(location~ER~G~M~N,Nbind,CSLbind,MAMLbind)
 OFUT1()   
@@ -28,7 +30,7 @@ Furin()
 DSL(Nbind)       
 CSL(Ibind,MAMLbind)  
 MAML(Cbind,Ibind) 
-end molecules
+end molecule types
 
 
 begin species    # Species that exist before simulation
@@ -56,22 +58,22 @@ end species
 
 begin reaction rules
 
-1  Fucosylation and translocation from ER to Golgi (G):\
+# 1  Fucosylation and translocation from ER to Golgi (G)
 Notch(location~ER,Ibind) + ICN(location~ER,Nbind,CSLbind) + OFUT1 -> Notch(location~G,Ibind!1).ICN(location~G,Nbind!1,CSLbind) + OFUT1 kp1 
 
-2  Glycosylation, S1 cleavage, translocation from Golgi to Membrane (M) and heterodimerization:\
+# 2  Glycosylation, S1 cleavage, translocation from Golgi to Membrane (M) and heterodimerization
 Notch(location~G).ICN(location~G,CSLbind) + Furin + Fringe -> Notch(location~M).ICN(location~M,CSLbind) + Furin + Fringe  kp1
 
-3  DSL binding:\
+# 3  DSL binding
 Notch(location~M,DSLbind) + DSL(Nbind) <-> Notch(location~M,DSLbind!1).DSL(Nbind!1)  kp1,km1
 
-4  S2, S3 cleavage, ICN dissociation and translocation to Nucleus (N):\
-Notch(location~M,DSLbind!2,Ibind!3).ICN(location~M,Nbind!3) ->  Notch(location~M,DSLbind!2,Ibind) + ICN(location~N,Nbind)  kp1
+# 4  S2, S3 cleavage, ICN dissociation and translocation to Nucleus (N)
+Notch(location~M,DSLbind!+,Ibind!3).ICN(location~M,Nbind!3) ->  Notch(location~M,DSLbind!+,Ibind) + ICN(location~N,Nbind)  kp1
 
-5  Binding CSL to ICN:\
+# 5  Binding CSL to ICN
 ICN(location~N,CSLbind,MAMLbind) + CSL(Ibind,MAMLbind) <-> ICN(location~N,CSLbind!1,MAMLbind).CSL(Ibind!1,MAMLbind)  kp1,km1
 
-5  Binding MAML to CSL-ICN:\
+# 5  Binding MAML to CSL-ICN
 ICN(location~N,CSLbind!1,MAMLbind).CSL(Ibind!1,MAMLbind) + MAML(Cbind,Ibind) <-> \
 ICN(location~N,CSLbind!1,MAMLbind!2).CSL(Ibind!1,MAMLbind!3).MAML(Cbind!3,Ibind!2)  kp1,km1
 
@@ -81,8 +83,8 @@ end reaction rules
 
 begin observables
 
-Notch_ICN_Complex	      Notch.ICN
-Nucleus_complex         ICN.CSL.MAML
+Molecules Notch_ICN_Complex	      Notch.ICN
+Molecules Nucleus_complex         ICN.CSL.MAML
 
 end observables
 

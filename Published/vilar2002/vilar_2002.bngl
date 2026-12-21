@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): fixed 'begin/end molecular types' typo to 'begin/end molecule types'.
+# Unmodified original preserved in original/vilar_2002.bngl
 begin model
 begin parameters
  k1  0.01
@@ -12,7 +14,7 @@ begin parameters
  k10 5
 
 end parameters
-begin molecular types    # define molecules present in the simulation
+begin molecule types    # define molecules present in the simulation
 
   DNA(p,r)
   AmRNA
@@ -22,7 +24,7 @@ begin molecular types    # define molecules present in the simulation
   C
  trash
   
-end molecular types
+end molecule types
 begin seed species      # initial conditions
 
   DNA(p,r)  1

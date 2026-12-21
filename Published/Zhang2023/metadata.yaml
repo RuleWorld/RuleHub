@@ -4,7 +4,7 @@ description: "VEGF signaling"
 tags: ["published", "zhang", "2023", "vegf", "vegfr2", "vegfr1", "nrp1", "pi", "plcgamma", "dag", "ip3_cyto"]
 category: "signaling"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: false
   uses_energy: false

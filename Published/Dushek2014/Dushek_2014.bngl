@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): restored underscores stripped during PDF transcription in generate_network and max_agg.
+# Unmodified original preserved in original/Dushek_2014.bngl
 #Model of a kinase (E) and phosphatase (F) actin on a biosensor (B) .
 begin parameters
 # Modification module
@@ -67,9 +69,9 @@ Molecules E E(b!+)
 end observables
 begin actions
 #Generate network with a maximum oligomer of size 15
-generate network ({ overwrite =>1,max agg=>15}) ;
+generate_network({overwrite=>1,max_agg=>15});
 #Generate network with a maximum oligomer of size 2
-generate network ({ overwrite =>1,max agg=>2}) ;
+generate_network({overwrite=>1,max_agg=>2});
 #Generate Matlab f i l e
-writeMfile ({}) ;
+writeMfile({});
 end actions

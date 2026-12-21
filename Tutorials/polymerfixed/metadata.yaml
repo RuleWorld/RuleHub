@@ -5,7 +5,7 @@ tags: ["polymer", "fixed"]
 category: "other"
 compatibility:
   bng2_compatible: true
-  simulation_methods: ["ode"]
+  simulation_methods: ["nf"]
   uses_compartments: true
   uses_energy: false
   uses_functions: true

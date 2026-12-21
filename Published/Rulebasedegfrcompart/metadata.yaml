@@ -4,7 +4,7 @@ description: "Compartmental EGFR model"
 tags: ["published", "rule", "based", "egfr", "compart", "egf", "grb2", "shc", "generate_network"]
 category: "signaling"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: true
   uses_energy: false

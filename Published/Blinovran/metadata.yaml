@@ -4,7 +4,7 @@ description: "Ran GTPase cycle"
 tags: ["published", "nfsim", "blinov", "ran", "c", "rcc1", "simulate_nf"]
 category: "regulation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["nf"]
   uses_compartments: true
   uses_energy: false

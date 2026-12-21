@@ -8,13 +8,13 @@ Citation pending manual curation in tools/migration/doi-database.csv.
 
 ## Compatibility
 
-- BNG2 compatible: no
+- BNG2 compatible: yes
 - Simulation methods: ode
 - Imported from: test-case
 
 ## Files
 
-- fceri_ji_comp.bngl
+- fceri_ji_comp.bngl (updated for BioNetGen 2 & 3 compatibility; unmodified original preserved in `original/fceri_ji_comp.bngl`)
 
 ## Tags
 

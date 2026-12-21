@@ -1871,7 +1871,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -2251,7 +2251,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
@@ -2523,7 +2523,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
@@ -2941,7 +2941,7 @@
     "origin": "tutorial",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -5474,7 +5474,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -6640,7 +6640,7 @@
     "visible": false,
     "compatibility": {
       "bng2": false,
-      "nfsim": true,
+      "nfsim": false,
       "excluded": false,
       "methods": [
         "ode"
@@ -6873,7 +6873,7 @@
     "origin": "test-case",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -8700,7 +8700,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
@@ -8734,7 +8734,7 @@
     "origin": "test-case",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -11319,7 +11319,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -11352,7 +11352,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -11491,7 +11491,7 @@
       "nfsim": true,
       "excluded": false,
       "methods": [
-        "nf"
+        "ode"
       ]
     },
     "gallery": [
@@ -11524,7 +11524,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
@@ -11727,7 +11727,7 @@
     "origin": "test-case",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
@@ -12773,7 +12773,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -13327,7 +13327,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -14212,7 +14212,7 @@
       "nfsim": true,
       "excluded": false,
       "methods": [
-        "ode"
+        "nf"
       ]
     },
     "gallery": [
@@ -16146,7 +16146,7 @@
     "origin": "test-case",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -16182,7 +16182,7 @@
     "origin": "test-case",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -16538,7 +16538,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -16607,7 +16607,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -16642,7 +16642,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -16906,7 +16906,7 @@
     "origin": "tutorial",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -18520,11 +18520,11 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": true,
       "excluded": false,
       "methods": [
-        "ode"
+        "nf"
       ]
     },
     "gallery": [
@@ -18724,7 +18724,7 @@
     "origin": "tutorial",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -18757,7 +18757,7 @@
     "origin": "tutorial",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -18786,7 +18786,7 @@
     "origin": "tutorial",
     "visible": false,
     "compatibility": {
-      "bng2": true,
+      "bng2": false,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -19075,7 +19075,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -19405,7 +19405,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -19637,7 +19637,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [

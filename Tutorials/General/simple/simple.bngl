@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): quoted bareword action argument suffix=>"ode".
+# Unmodified original preserved in original/simple.bngl
 ## BNGL simple model -- demonstrate core BNG features
 ## To download and install BNG:
 ## 1) go to http://bionetgen.org
@@ -93,7 +95,7 @@ generate_network({overwrite=>1,max_iter=>12,max_agg=>12});
 
 # Run an ODE simulation.  Results saved to files with prefix: "simple_ode"
 saveConcentrations();             # Save concentrations (in memory) for later use.
-simulate_ode({suffix=>ode,t_start=>0,t_end=>12,n_steps=>120});
+simulate_ode({suffix=>"ode",t_start=>0,t_end=>12,n_steps=>120});
 
 # Run a stochastic simulation (Gillespie SSA) with new concentrations/parameters.
 # Results saved to files with prefix: "simple_ssa":

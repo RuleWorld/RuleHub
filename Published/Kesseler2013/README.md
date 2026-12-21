@@ -8,13 +8,13 @@ Citation pending manual curation in tools/migration/doi-database.csv.
 
 ## Compatibility
 
-- BNG2 compatible: no
+- BNG2 compatible: yes
 - Simulation methods: ode
 - Imported from: published
 
 ## Files
 
-- Kesseler_2013.bngl
+- Kesseler_2013.bngl (updated for BioNetGen 2 & 3 compatibility; unmodified original preserved in `original/Kesseler_2013.bngl`)
 
 ## Tags
 

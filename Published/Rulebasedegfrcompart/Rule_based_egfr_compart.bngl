@@ -1,9 +1,11 @@
+# Compatibility fix (RuleWorld/RuleHub#13): commented out VCell-specific 'anchors' block and added cBNGL compartment nesting hierarchy (EC -> M -> Cyt).
+# Unmodified original preserved in original/Rule_based_egfr_compart.bngl
 begin model
 
 begin compartments
-Cyt	3	1
 EC	3	1
-M	2	1
+M	2	1	EC
+Cyt	3	1	M
 end compartments
 
 begin parameters
@@ -16,10 +18,11 @@ Grb2(sh2,sos)
 Shc(sh3,Y773~p~u)
 end molecule types
 
-begin anchors
-EGFR(M)
-EGF(M,EC)
-end anchors
+# VCell-specific anchors block (unsupported in BNG2/BNG3):
+# begin anchors
+# EGFR(M)
+# EGF(M,EC)
+# end anchors
 
 begin seed species
 1 @EC:EGF(rb) 680.0

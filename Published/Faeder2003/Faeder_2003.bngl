@@ -1,3 +1,5 @@
+# Compatibility fix (RuleWorld/RuleHub#13): renamed deprecated 'begin/end molecules' block to 'begin/end molecule types'.
+# Unmodified original preserved in original/Faeder_2003.bngl
 begin model
 begin parameters
     Lig_tot  6.0e3  # units: molecules
@@ -29,12 +31,12 @@ begin parameters
       dc   20            # units: /s
 end parameters
 
-begin molecules
+begin molecule types
 Lig(l,l)           
 Lyn(U,SH2)        
 Syk(tSH2,l~Y~pY,a~Y~pY)  
 Rec(a,b~Y~pY,g~Y~pY)
-end molecules
+end molecule types
 
 begin species
     Lig(l,l)           Lig_tot

@@ -4,8 +4,8 @@ description: "Ligand binding"
 tags: ["published", "immunology", "tlbr", "l", "r", "simulate_rm"]
 category: "immunology"
 compatibility:
-  bng2_compatible: false
-  simulation_methods: ["ode"]
+  bng2_compatible: true
+  simulation_methods: ["nf"]
   uses_compartments: false
   uses_energy: false
   uses_functions: false

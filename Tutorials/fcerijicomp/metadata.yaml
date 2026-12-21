@@ -4,7 +4,7 @@ description: "Ligand-receptor binding"
 tags: ["validation", "fceri", "ji", "comp", "lig", "lyn", "syk", "rec"]
 category: "validation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: ["ode"]
   uses_compartments: true
   uses_energy: false
