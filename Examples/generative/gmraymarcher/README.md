@@ -15,7 +15,7 @@ No external literature citation is associated with this model unless one is adde
 
 ## Files
 
-- gm_ray_marcher.bngl
+- gm_ray_marcher.bngl (updated for BioNetGen 2 & 3 compatibility: split seed species onto one entry per line; unmodified original preserved in `original/gm_ray_marcher.bngl`)
 
 ## Tags
 

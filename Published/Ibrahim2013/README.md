@@ -12,14 +12,13 @@ Ibrahim B et al. Spatial rule-based modeling: a method and its application to th
 
 ## Compatibility
 
-- Target simulator: SRSim (Spatial Rule-Based Simulator). This file is an SRSim rule input rather than a standalone BioNetGen ODE model: it omits `begin molecule types`, `begin observables`, and simulation actions, and uses SRSim-specific hyphenated identifiers (`CenpQ-N`, `CenpC-C`, etc.).
-- BNG2.pl (2.9.3 --check): fail — SRSim-specific hyphenated identifiers (e.g. `CenpQ-N`, `CenpC-C`). File retained verbatim.
-- BNG3 (bng_cpp --check): 0/1 fail (same SRSim hyphenated identifier syntax)
-- Simulation methods: none (SRSim spatial rule-based simulator)
+- Original target simulator: SRSim (Spatial Rule-Based Simulator). The unmodified SRSim input is preserved in `original/rosette_unattached.bngl`.
+- BNG2 compatible: yes (verified with BioNetGen 2.9.7 `--check` and BioNetGen 3.0.0a1 `check`)
+- Simulation methods: none (rule specification without simulation actions)
 
 ## Files
 
-- `rosette_unattached.bngl`
+- `rosette_unattached.bngl` (updated for BioNetGen 2 & 3 compatibility: replaced hyphenated identifiers `CenpQ-N`/`CenpQ-C`/`CenpC-N`/`CenpC-C` with underscores, moved `begin parameters` to top, added `begin molecule types`, completed omitted unbound sites in seed species, and wrapped in `begin model`/`end model`; unmodified original preserved in `original/rosette_unattached.bngl`)
 
 ## Tags
 

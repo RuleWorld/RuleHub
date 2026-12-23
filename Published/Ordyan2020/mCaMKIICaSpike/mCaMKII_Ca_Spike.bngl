@@ -91,7 +91,7 @@ begin molecule types
 end molecule types
 begin seed species
 	Ca() 0.2*(NA*V) #uM (0.5-250)
-	CaM(C~0,N~0,ng,camkii) 10*(NA*V) %(10, 30 50 or 100)*(NA*V)
+	CaM(C~0,N~0,ng,camkii) 10*(NA*V) # %(10, 30 50 or 100)*(NA*V)
 #	Ng(cam) 20*(NA*V) #uM
 	CaMKII(d,r,l,Y286~0,S306~0,cam) 80*(NA*V) #uM (40-200)
 	PP1() 1.25*(NA*V)

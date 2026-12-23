@@ -12,13 +12,12 @@ Tse MJ et al. DNA-Binding Kinetics Determines the Mechanism of Noise-Induced Swi
 
 ## Compatibility
 
-- BNG2.pl (2.9.3 --check): fail — Reversible rules on lines 32–33 omit the comma between forward and reverse rate laws (`kon koff` instead of `kon, koff`), and line 45 uses `t_steps=>100` (invalid option; should be `n_steps=>100`) in `simulate_ssa`. File retained verbatim.
-- BNG3 (bng_cpp --check): 0/1 fail (same missing comma on lines 32–33 and invalid `t_steps` option on line 45)
+- BNG2 compatible: yes (verified with BioNetGen 2.9.7 and BioNetGen 3.0.0a1)
 - Simulation methods: ssa
 
 ## Files
 
-- `exclusive_switch_I.bngl`
+- `exclusive_switch_I.bngl` (updated for BioNetGen 2 & 3 compatibility: added missing commas in `<->` rate laws and changed `t_steps=>100` to `n_steps=>100`; unmodified original preserved in `original/exclusive_switch_I.bngl`)
 
 ## Tags
 

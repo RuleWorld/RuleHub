@@ -29,8 +29,8 @@ begin observables
 	Molecules obb obb()
 end observables
 begin reaction rules
-	o() + a() + a() <-> oaa() kon koff
-	o() + b() + b() <-> obb() kon koff
+	o() + a() + a() <-> oaa() kon, koff
+	o() + b() + b() <-> obb() kon, koff
 	o() -> o() + a() kprod
 	o() -> o() + b() kprod
 	oaa() -> oaa() + a() kprod
@@ -42,4 +42,4 @@ end model
 
 #ACTIONS
 generate_network({overwrite=>1});
-simulate_ssa({t_start=>0,t_end=>0.1,t_steps=>100});
+simulate_ssa({t_start=>0,t_end=>0.1,n_steps=>100});

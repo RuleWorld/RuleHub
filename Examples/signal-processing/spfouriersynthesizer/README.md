@@ -15,7 +15,7 @@ No external literature citation is associated with this model unless one is adde
 
 ## Files
 
-- sp_fourier_synthesizer.bngl
+- sp_fourier_synthesizer.bngl (updated for BioNetGen 2 & 3 compatibility: split seed species onto one entry per line; unmodified original preserved in `original/sp_fourier_synthesizer.bngl`)
 
 ## Tags
 

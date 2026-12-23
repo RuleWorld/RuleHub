@@ -8,13 +8,13 @@ Citation pending manual curation in tools/migration/doi-database.csv.
 
 ## Compatibility
 
-- BNG2 compatible: no
+- BNG2 compatible: yes
 - Simulation methods: ode
 - Imported from: published
 
 ## Files
 
-- mCaMKII_Ca_Spike.bngl
+- mCaMKII_Ca_Spike.bngl (updated for BioNetGen 2 & 3 compatibility: commented out inline `%` note on line 94; unmodified original preserved in `original/mCaMKII_Ca_Spike.bngl`)
 
 ## Tags
 

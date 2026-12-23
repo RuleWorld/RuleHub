@@ -50,11 +50,16 @@ end molecule types
 begin seed species
     # Initialize: sin starts at 0+offset; cos starts at 0 (no offset)
     # For sin(w*t): S(0)=0,C(0)=0
-    S1() 2.0    C1() 0.0    # S1 = 0+offset, C1 = 0
-    S3() 2.0    C3() 3.0
-    S5() 2.0    C5() 3.0
-    S7() 2.0    C7() 3.0
-    S9() 2.0    C9() 3.0
+    S1() 2.0    # S1 = 0+offset
+    C1() 0.0    # C1 = 0
+    S3() 2.0
+    C3() 3.0
+    S5() 2.0
+    C5() 3.0
+    S7() 2.0
+    C7() 3.0
+    S9() 2.0
+    C9() 3.0
     Wave() 2.0
 end seed species
 

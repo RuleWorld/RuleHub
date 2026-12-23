@@ -10,7 +10,7 @@ citation:
 tags: ["published", "ibrahim", "2013", "kinetochore", "mitosis", "spatial"]
 category: "regulation"
 compatibility:
-  bng2_compatible: false
+  bng2_compatible: true
   simulation_methods: []
   uses_compartments: false
   uses_energy: false

@@ -1,12 +1,144 @@
-begin species
+begin model
 
-     CenpU(CenpB,CenpK,CenpO,CenpR,CenpP,CenpM,CenpI,CenpQ-N,bound~no)          CenpU0
-     CenpB(CenpU,CenpA,CenpW,CenpQ-C,CenpC-C,bound~no)          CenpB0
+begin parameters
+
+     CenpU0     6
+     CenpB0     6
+     CenpK0     6
+     CenpO0     6
+     CenpR0     6
+     CenpP0     6
+     CenpA0     0
+     CenpM0     6
+     CenpT0     0
+     CenpW0     6
+     CenpN0     2
+     CenpI0     0
+     CenpS0     6
+     H2A0     0
+     H2B0     0
+     H30     0
+     H40     0
+     CenpX0     0
+     Nnf10     0
+     Mis120     0
+     Dsn10     0
+     Zwint0     0
+     Zwilch0     0
+     Zw100     0
+     Nsl10     0
+     Rod10     0
+     Knl10     6
+     Spc240     0
+     Spc250     0
+     Hec10     0
+     Nuf20     0
+     BubR10     6
+     Bub10     6
+     Mps10     6
+     Bub30     6
+     Mad10     0
+     Mad20     12
+     Cdc200     12
+     Apc10     0
+     Apc20     0
+     Apc30     0
+     Apc40     0
+     Apc50     0
+     Apc60     0
+     Apc70     0
+     Apc80     0
+     Apc100     0
+     Apc110     0
+     Apc120     0
+     Apc130     0
+     CenpQ_N0     0
+     CenpQ_C0     0
+     CenpQChain0     0
+     CenpTChain0     0
+     CenpC_N0     0
+     CenpC_C0     0
+     CenpCChain0     0
+     Ndc80Chain20     0
+
+     k1      1.5e-2
+     k2      1.5e-7
+     k3      1.5
+
+end parameters
+
+begin molecule types
+
+     CenpU(CenpB,CenpK,CenpO,CenpR,CenpP,CenpM,CenpI,CenpQ_N,bound~no~yes)
+     CenpB(CenpU,CenpA,CenpW,CenpQ_C,CenpC_C,bound~no~yes)
+     CenpK(CenpU,CenpO,CenpR,CenpN,bound~no~yes)
+     CenpO(CenpU,CenpK,CenpP,CenpQ_N,CenpQ_C,bound~no~yes)
+     CenpR(CenpU,CenpK,bound~no~yes)
+     CenpP(CenpU,CenpO,CenpQ_C,bound~no~yes)
+     CenpA(CenpB,CenpN,H2A,H4,CenpC_N,bound~no~yes)
+     CenpM(CenpU,CenpT,CenpS,H3,bound~no~yes)
+     CenpT(CenpM,CenpS,H3,CenpTChain,bound~no~yes)
+     CenpW(CenpB,H3,bound~no~yes)
+     CenpN(CenpK,CenpA,bound~no~yes)
+     CenpI(CenpU,bound~no~yes)
+     CenpS(CenpM,CenpT,H3,CenpX,bound~no~yes)
+     H2A(CenpA,H2A,H2B,H3,bound~no~yes)
+     H2B(H2A,H3,H4,bound~no~yes)
+     H3(CenpM,CenpT,CenpW,CenpS,H2A,H2B,H4,bound~no~yes)
+     H4(CenpA,H2B,H3,bound~no~yes)
+     CenpX(CenpS,bound~no~yes)
+     Nnf1(Mis12,CenpCChain,bound~no~yes)
+     Mis12(Nnf1,Dsn1,Zwint,Mps1,bound~no~yes)
+     Dsn1(Mis12,Nsl1,bound~no~yes)
+     Zwint(Mis12,Zwilch,Zw10,Knl1,bound~no~yes)
+     Zwilch(Zwint,Zw10,Rod1,bound~no~yes)
+     Zw10(Zwint,Zwilch,Rod1,Knl1,BubR1,Mad1,Mad2,bound~no~yes)
+     Nsl1(Dsn1,Spc24,Spc25,bound~no~yes)
+     Rod1(Zwilch,Zw10,BubR1,Mad1,Mad2,bound~no~yes)
+     Knl1(Zwint,Zw10,BubR1,Bub1,bound~no~yes)
+     Spc24(Nsl1,Spc25,CenpTChain,Ndc80Chain2,bound~no~yes)
+     Spc25(Nsl1,Spc24,Nuf2,bound~no~yes)
+     Hec1(Nuf2,Mps1,Ndc80Chain2,bound~no~yes)
+     Nuf2(Spc25,Hec1,bound~no~yes)
+     BubR1(Zw10,Rod1,Knl1,Bub1,Mps1,Bub3,Cdc20,Apc3,Apc4,Apc5,bound~no~yes)
+     Bub1(Knl1,BubR1,Bub3,Mad1,bound~no~yes)
+     Mps1(Mis12,Hec1,BubR1,bound~no~yes)
+     Bub3(BubR1,Bub1,bound~no~yes)
+     Mad1(Zw10,Rod1,Bub1,Mad1,Mad2,bound~no~yes)
+     Mad2(Zw10,Rod1,Mad1,Cdc20,bound~no~yes)
+     Cdc20(BubR1,Mad2,Apc2,bound~no~yes)
+     Apc1(Apc2,Apc4,Apc5,Apc11,bound~no~yes)
+     Apc2(Cdc20,Apc1,Apc3,Apc7,Apc8,Apc10,Apc11,bound~no~yes)
+     Apc3(BubR1,Apc2,bound~no~yes)
+     Apc4(BubR1,Apc1,Apc5,Apc12,bound~no~yes)
+     Apc5(BubR1,Apc1,Apc4,Apc12,Apc13,bound~no~yes)
+     Apc6(Apc12,bound~no~yes)
+     Apc7(Apc2,Apc12,Apc13,bound~no~yes)
+     Apc8(Apc2,Apc12,Apc13,bound~no~yes)
+     Apc10(Apc2,bound~no~yes)
+     Apc11(Apc1,Apc2,bound~no~yes)
+     Apc12(Apc4,Apc5,Apc6,Apc7,Apc8,Apc13,bound~no~yes)
+     Apc13(Apc5,Apc7,Apc8,Apc12,bound~no~yes)
+     CenpQ_N(CenpU,CenpO,CenpQ_N,CenpQChain,bound~no~yes)
+     CenpQ_C(CenpB,CenpO,CenpP,CenpQ_C,CenpQChain,bound~no~yes)
+     CenpQChain(CenpQ_N,CenpQ_C,bound~no~yes)
+     CenpTChain(CenpT,Spc24,bound~no~yes)
+     CenpC_N(CenpA,CenpC_C,CenpCChain,bound~no~yes)
+     CenpC_C(CenpB,CenpC_N,CenpC_C,bound~no~yes)
+     CenpCChain(Nnf1,CenpC_N,bound~no~yes)
+     Ndc80Chain2(Spc24,Hec1,Ndc80Chain2,bound~no~yes)
+
+end molecule types
+
+begin seed species
+
+     CenpU(CenpB,CenpK,CenpO,CenpR,CenpP,CenpM,CenpI,CenpQ_N,bound~no)          CenpU0
+     CenpB(CenpU,CenpA,CenpW,CenpQ_C,CenpC_C,bound~no)          CenpB0
      CenpK(CenpU,CenpO,CenpR,CenpN,bound~no)          CenpK0
-     CenpO(CenpU,CenpK,CenpP,CenpQ-N,CenpQ-C,bound~no)          CenpO0
+     CenpO(CenpU,CenpK,CenpP,CenpQ_N,CenpQ_C,bound~no)          CenpO0
      CenpR(CenpU,CenpK,bound~no)          CenpR0
-     CenpP(CenpU,CenpO,CenpQ-C,bound~no)          CenpP0
-     CenpA(CenpB,CenpN,H2A,H4,CenpC-N,bound~no)          CenpA0
+     CenpP(CenpU,CenpO,CenpQ_C,bound~no)          CenpP0
+     CenpA(CenpB,CenpN,H2A,H4,CenpC_N,bound~no)          CenpA0
      CenpM(CenpU,CenpT,CenpS,H3,bound~no)          CenpM0
      CenpT(CenpM,CenpS,H3,CenpTChain,bound~no)          CenpT0
      CenpW(CenpB,H3,bound~no)          CenpW0
@@ -50,27 +182,25 @@ begin species
      Apc11(Apc1,Apc2,bound~no)          Apc110
      Apc12(Apc4,Apc5,Apc6,Apc7,Apc8,Apc13,bound~no)          Apc120
      Apc13(Apc5,Apc7,Apc8,Apc12,bound~no)          Apc130
-     CenpQ-N(CenpU,CenpO,CenpQ-N,CenpQChain,bound~no)          CenpQ-N0
-     CenpQ-C(CenpB,CenpO,CenpP,CenpQ-C,CenpQChain,bound~no)          CenpQ-C0
-     CenpQChain(CenpQ-N,CenpQ-C,bound~no)          CenpQChain0
+     CenpQ_N(CenpU,CenpO,CenpQ_N,CenpQChain,bound~no)          CenpQ_N0
+     CenpQ_C(CenpB,CenpO,CenpP,CenpQ_C,CenpQChain,bound~no)          CenpQ_C0
+     CenpQChain(CenpQ_N,CenpQ_C,bound~no)          CenpQChain0
      CenpTChain(CenpT,Spc24,bound~no)          CenpTChain0
-     CenpC-N(CenpA,CenpC-C,CenpCChain,bound~no)          CenpC-N0
-     CenpC-C(CenpB,CenpC-N,CenpC-C,bound~no)          CenpC-C0
-     CenpCChain(Nnf1,CenpC-N,bound~no)          CenpCChain0
+     CenpC_N(CenpA,CenpC_C,CenpCChain,bound~no)          CenpC_N0
+     CenpC_C(CenpB,CenpC_N,CenpC_C,bound~no)          CenpC_C0
+     CenpCChain(Nnf1,CenpC_N,bound~no)          CenpCChain0
      Ndc80Chain2(Spc24,Hec1,Ndc80Chain2,bound~no)          Ndc80Chain20
-     H2A(H2B!1,CenpA!2).H2B(H2A!1,H4!3).H4(H2B!3,CenpA!4).CenpA(H2A!2,H4!4,bound~yes)     0
-     H2A(H2B!1,H3!2,H2A!9).H2B(H2A!1,H4!3).H4(H2B!3,H3!4).H3(H2A!2,H4!4,bound~yes).H2A(H2B!5,H3!6,H2A!9).H2B(H2A!5,H4!7).H4(H2B!7,H3!8).H3(H2A!6,H4!8)     0
-     Nnf1(Mis12!1,bound~no).Mis12(Nnf1!1,Dsn1!2,bound~no).Dsn1(Mis12!2,Nsl1!3,bound~no).Nsl1(Dsn1!3,bound~no)     0
-     Spc24(Spc25!1,Ndc80Chain2!2,bound~no).Ndc80Chain2(Spc24!2,Hec1!3,bound~no).Ndc80Chain2(Spc24!3,Hec1!4,bound~no).Ndc80Chain2(Spc24!4,Hec1!5,bound~no).Ndc80Chain2(Spc24!5,Hec1!6,bound~no).Ndc80Chain2(Spc24!6,Hec1!7,bound~no).Ndc80Chain2(Spc24!7,Hec1!8,bound~no).Ndc80Chain2(Spc24!8,Hec1!9,bound~no).Ndc80Chain2(Spc24!9,Hec1!10,bound~no).Ndc80Chain2(Spc24!10,Hec1!11,bound~no).Ndc80Chain2(Spc24!11,Hec1!12,bound~no).Ndc80Chain2(Spc24!12,Hec1!13,bound~no).Ndc80Chain2(Spc24!13,Hec1!14,bound~no).Ndc80Chain2(Spc24!14,Hec1!15,bound~no).Ndc80Chain2(Spc24!15,Hec1!16,bound~no).Ndc80Chain2(Spc24!16,Hec1!17,bound~no).Ndc80Chain2(Spc24!17,Hec1!18,bound~no).Ndc80Chain2(Spc24!18,Hec1!19,bound~no).Ndc80Chain2(Spc24!19,Hec1!20,bound~no).Ndc80Chain2(Spc24!20,Hec1!21,bound~no).Ndc80Chain2(Spc24!21,Hec1!22,bound~no).Ndc80Chain2(Spc24!22,Hec1!23,bound~no).Ndc80Chain2(Spc24!23,Hec1!24,bound~no).Ndc80Chain2(Spc24!24,Hec1!25,bound~no).Ndc80Chain2(Spc24!25,Hec1!26,bound~no).Ndc80Chain2(Spc24!26,Hec1!27,Ndc80Chain2!103,bound~no).Ndc80Chain2(Spc24!27,Hec1!28,bound~no).Ndc80Chain2(Spc24!28,Hec1!29,bound~no).Ndc80Chain2(Spc24!29,Hec1!30,bound~no).Ndc80Chain2(Spc24!30,Hec1!31,bound~no).Ndc80Chain2(Spc24!31,Hec1!32,bound~no).Ndc80Chain2(Spc24!32,Hec1!33,bound~no).Ndc80Chain2(Spc24!33,Hec1!34,bound~no).Ndc80Chain2(Spc24!34,Hec1!35,bound~no).Ndc80Chain2(Spc24!35,Hec1!36,bound~no).Ndc80Chain2(Spc24!36,Hec1!37,bound~no).Ndc80Chain2(Spc24!37,Hec1!38,bound~no).Ndc80Chain2(Spc24!38,Hec1!39,bound~no).Ndc80Chain2(Spc24!39,Hec1!40,bound~no).Ndc80Chain2(Spc24!40,Hec1!41,bound~no).Ndc80Chain2(Spc24!41,Hec1!42,bound~no).Ndc80Chain2(Spc24!42,Hec1!43,bound~no).Ndc80Chain2(Spc24!43,Hec1!44,bound~no).Ndc80Chain2(Spc24!44,Hec1!45,bound~no).Ndc80Chain2(Spc24!45,Hec1!46,bound~no).Ndc80Chain2(Spc24!46,Hec1!47,bound~no).Ndc80Chain2(Spc24!47,Hec1!48,bound~no).Ndc80Chain2(Spc24!48,Hec1!49,bound~no).Ndc80Chain2(Spc24!49,Hec1!50,bound~no).Ndc80Chain2(Spc24!50,Hec1!51,bound~no).Hec1(Ndc80Chain2!51,Nuf2!52,bound~no).Nuf2(Hec1!52,Spc25!53,bound~no).Ndc80Chain2(Hec1!53,Spc24!54,bound~no).Ndc80Chain2(Hec1!54,Spc24!55,bound~no).Ndc80Chain2(Hec1!55,Spc24!56,bound~no).Ndc80Chain2(Hec1!56,Spc24!57,bound~no).Ndc80Chain2(Hec1!57,Spc24!58,bound~no).Ndc80Chain2(Hec1!58,Spc24!59,bound~no).Ndc80Chain2(Hec1!59,Spc24!60,bound~no).Ndc80Chain2(Hec1!60,Spc24!61,bound~no).Ndc80Chain2(Hec1!61,Spc24!62,bound~no).Ndc80Chain2(Hec1!62,Spc24!63,bound~no).Ndc80Chain2(Hec1!63,Spc24!64,bound~no).Ndc80Chain2(Hec1!64,Spc24!65,bound~no).Ndc80Chain2(Hec1!65,Spc24!66,bound~no).Ndc80Chain2(Hec1!66,Spc24!67,bound~no).Ndc80Chain2(Hec1!67,Spc24!68,bound~no).Ndc80Chain2(Hec1!68,Spc24!69,bound~no).Ndc80Chain2(Hec1!69,Spc24!70,bound~no).Ndc80Chain2(Hec1!70,Spc24!71,bound~no).Ndc80Chain2(Hec1!71,Spc24!72,bound~no).Ndc80Chain2(Hec1!72,Spc24!73,bound~no).Ndc80Chain2(Hec1!73,Spc24!74,bound~no).Ndc80Chain2(Hec1!74,Spc24!75,bound~no).Ndc80Chain2(Hec1!75,Spc24!76,bound~no).Ndc80Chain2(Hec1!76,Spc24!77,bound~no).Ndc80Chain2(Hec1!77,Spc24!78,Ndc80Chain2!103,bound~no).Ndc80Chain2(Hec1!78,Spc24!79,bound~no).Ndc80Chain2(Hec1!79,Spc24!80,bound~no).Ndc80Chain2(Hec1!80,Spc24!81,bound~no).Ndc80Chain2(Hec1!81,Spc24!82,bound~no).Ndc80Chain2(Hec1!82,Spc24!83,bound~no).Ndc80Chain2(Hec1!83,Spc24!84,bound~no).Ndc80Chain2(Hec1!84,Spc24!85,bound~no).Ndc80Chain2(Hec1!85,Spc24!86,bound~no).Ndc80Chain2(Hec1!86,Spc24!87,bound~no).Ndc80Chain2(Hec1!87,Spc24!88,bound~no).Ndc80Chain2(Hec1!88,Spc24!89,bound~no).Ndc80Chain2(Hec1!89,Spc24!90,bound~no).Ndc80Chain2(Hec1!90,Spc24!91,bound~no).Ndc80Chain2(Hec1!91,Spc24!92,bound~no).Ndc80Chain2(Hec1!92,Spc24!93,bound~no).Ndc80Chain2(Hec1!93,Spc24!94,bound~no).Ndc80Chain2(Hec1!94,Spc24!95,bound~no).Ndc80Chain2(Hec1!95,Spc24!96,bound~no).Ndc80Chain2(Hec1!96,Spc24!97,bound~no).Ndc80Chain2(Hec1!97,Spc24!98,bound~no).Ndc80Chain2(Hec1!98,Spc24!99,bound~no).Ndc80Chain2(Hec1!99,Spc24!100,bound~no).Ndc80Chain2(Hec1!100,Spc24!101,bound~no).Ndc80Chain2(Hec1!101,Spc24!102,bound~no).Spc25(Nuf2!102,Spc24!1,bound~no)     6
-     CenpQ-N(CenpQChain!1,bound~no).CenpQChain(CenpQ-N!1,CenpQ-C!2,bound~no).CenpQChain(CenpQ-N!2,CenpQ-C!3,bound~no).CenpQChain(CenpQ-N!3,CenpQ-C!4,bound~no).CenpQChain(CenpQ-N!4,CenpQ-C!5,bound~no).CenpQ-C(CenpQChain!5,bound~no)     0
-     CenpT(CenpTChain!1,bound~no).CenpTChain(CenpT!1,Spc24!2,bound~no).CenpTChain(CenpT!2,Spc24!3,bound~no).CenpTChain(CenpT!3,Spc24!4,bound~no).CenpTChain(CenpT!4,Spc24!5,bound~no).CenpTChain(CenpT!5,Spc24!6,bound~no).CenpTChain(CenpT!6,Spc24!7,bound~no).CenpTChain(CenpT!7,Spc24!8,bound~no).CenpTChain(CenpT!8,Spc24!9,bound~no).CenpTChain(CenpT!9,Spc24!10,bound~no).CenpTChain(CenpT!10,Spc24!11,bound~no).CenpTChain(CenpT!11,Spc24!12,bound~no).CenpTChain(CenpT!12,Spc24!13,bound~no).CenpTChain(CenpT!13,Spc24!14,bound~no).CenpTChain(CenpT!14,Spc24!15,bound~no).CenpTChain(CenpT!15,Spc24!16,bound~no).CenpTChain(CenpT!16,Spc24!17,bound~no).CenpTChain(CenpT!17,Spc24!18,bound~no).CenpTChain(CenpT!18,Spc24!19,bound~no).CenpTChain(CenpT!19,Spc24!20,bound~no).CenpTChain(CenpT!20,bound~no)     0
-     CenpCChain(CenpC-N!1,bound~no).CenpCChain(Nnf1!1,CenpC-N!2,bound~no).CenpCChain(Nnf1!2,CenpC-N!3,bound~no).CenpCChain(Nnf1!3,CenpC-N!4,bound~no).CenpC-N(CenpCChain!4,CenpC-C!5,bound~no).CenpCChain(Nnf1!5,CenpC-N!6,bound~no).CenpCChain(Nnf1!6,CenpC-N!7,bound~no).CenpCChain(Nnf1!7,CenpC-N!8,bound~no).CenpCChain(Nnf1!8,CenpC-N!9,bound~no).CenpC-C(CenpC-N!9,bound~no)     0
-     Apc1(Apc2!1,Apc4!2,Apc5!3,Apc11!4,bound~no).Apc2(Apc1!1,Apc3!5,Apc7!6,Apc8!7,Apc10!8,Apc11!9,bound~no).Apc3(Apc2!5,bound~no).Apc4(Apc1!2,Apc5!10,Apc12!11,bound~no).Apc5(Apc1!3,Apc4!10,Apc12!12,Apc13!13,bound~no).Apc6(Apc12!14,bound~no).Apc7(Apc2!6,Apc12!15,Apc13!16,bound~no).Apc8(Apc2!7,Apc12!17,Apc13!18,bound~no).Apc10(Apc2!8,bound~no).Apc11(Apc1!4,Apc2!9,bound~no).Apc12(Apc4!11,Apc5!12,Apc6!14,Apc7!15,Apc8!17,Apc13!19,bound~no).Apc13(Apc5!13,Apc7!16,Apc8!18,Apc12!19,bound~no)     0
-     Mad2(Mad1!1,bound~no).Mad1(Mad2!1,Mad1!2,bound~no).Mad1(Mad1!2,Mad2!3,bound~no).Mad2(Mad1!3,bound~no)     0
-     Rod1(Zw10!1,Zwilch!2,bound~no).Zwilch(Rod1!2,Zw10!3,Zwint!5,bound~no).Zw10(Rod1!1,Zwilch!3,Zwint!4,bound~no).Zwint(Zw10!4,Zwilch!5,bound~no)     0
-
-end species
-
+     H2A(CenpA!2,H2A,H2B!1,H3,bound~no).H2B(H2A!1,H3,H4!3,bound~no).H4(CenpA!4,H2B!3,H3,bound~no).CenpA(CenpB,CenpN,H2A!2,H4!4,CenpC_N,bound~yes)     0
+     H2A(CenpA,H2A!9,H2B!1,H3!2,bound~no).H2B(H2A!1,H3,H4!3,bound~no).H4(CenpA,H2B!3,H3!4,bound~no).H3(CenpM,CenpT,CenpW,CenpS,H2A!2,H2B,H4!4,bound~yes).H2A(CenpA,H2A!9,H2B!5,H3!6,bound~no).H2B(H2A!5,H3,H4!7,bound~no).H4(CenpA,H2B!7,H3!8,bound~no).H3(CenpM,CenpT,CenpW,CenpS,H2A!6,H2B,H4!8,bound~no)     0
+     Nnf1(Mis12!1,CenpCChain,bound~no).Mis12(Nnf1!1,Dsn1!2,Zwint,Mps1,bound~no).Dsn1(Mis12!2,Nsl1!3,bound~no).Nsl1(Dsn1!3,Spc24,Spc25,bound~no)     0
+     Spc24(Nsl1,Spc25!1,CenpTChain,Ndc80Chain2!2,bound~no).Ndc80Chain2(Spc24!2,Hec1!3,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!3,Hec1!4,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!4,Hec1!5,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!5,Hec1!6,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!6,Hec1!7,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!7,Hec1!8,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!8,Hec1!9,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!9,Hec1!10,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!10,Hec1!11,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!11,Hec1!12,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!12,Hec1!13,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!13,Hec1!14,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!14,Hec1!15,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!15,Hec1!16,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!16,Hec1!17,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!17,Hec1!18,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!18,Hec1!19,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!19,Hec1!20,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!20,Hec1!21,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!21,Hec1!22,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!22,Hec1!23,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!23,Hec1!24,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!24,Hec1!25,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!25,Hec1!26,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!26,Hec1!27,Ndc80Chain2!103,bound~no).Ndc80Chain2(Spc24!27,Hec1!28,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!28,Hec1!29,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!29,Hec1!30,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!30,Hec1!31,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!31,Hec1!32,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!32,Hec1!33,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!33,Hec1!34,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!34,Hec1!35,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!35,Hec1!36,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!36,Hec1!37,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!37,Hec1!38,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!38,Hec1!39,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!39,Hec1!40,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!40,Hec1!41,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!41,Hec1!42,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!42,Hec1!43,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!43,Hec1!44,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!44,Hec1!45,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!45,Hec1!46,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!46,Hec1!47,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!47,Hec1!48,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!48,Hec1!49,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!49,Hec1!50,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!50,Hec1!51,Ndc80Chain2,bound~no).Hec1(Nuf2!52,Mps1,Ndc80Chain2!51,bound~no).Nuf2(Spc25!53,Hec1!52,bound~no).Ndc80Chain2(Spc24!54,Hec1!53,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!55,Hec1!54,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!56,Hec1!55,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!57,Hec1!56,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!58,Hec1!57,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!59,Hec1!58,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!60,Hec1!59,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!61,Hec1!60,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!62,Hec1!61,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!63,Hec1!62,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!64,Hec1!63,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!65,Hec1!64,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!66,Hec1!65,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!67,Hec1!66,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!68,Hec1!67,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!69,Hec1!68,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!70,Hec1!69,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!71,Hec1!70,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!72,Hec1!71,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!73,Hec1!72,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!74,Hec1!73,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!75,Hec1!74,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!76,Hec1!75,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!77,Hec1!76,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!78,Hec1!77,Ndc80Chain2!103,bound~no).Ndc80Chain2(Spc24!79,Hec1!78,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!80,Hec1!79,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!81,Hec1!80,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!82,Hec1!81,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!83,Hec1!82,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!84,Hec1!83,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!85,Hec1!84,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!86,Hec1!85,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!87,Hec1!86,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!88,Hec1!87,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!89,Hec1!88,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!90,Hec1!89,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!91,Hec1!90,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!92,Hec1!91,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!93,Hec1!92,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!94,Hec1!93,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!95,Hec1!94,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!96,Hec1!95,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!97,Hec1!96,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!98,Hec1!97,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!99,Hec1!98,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!100,Hec1!99,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!101,Hec1!100,Ndc80Chain2,bound~no).Ndc80Chain2(Spc24!102,Hec1!101,Ndc80Chain2,bound~no).Spc25(Nsl1,Spc24!1,Nuf2!102,bound~no)     6
+     CenpQ_N(CenpU,CenpO,CenpQ_N,CenpQChain!1,bound~no).CenpQChain(CenpQ_N!1,CenpQ_C!2,bound~no).CenpQChain(CenpQ_N!2,CenpQ_C!3,bound~no).CenpQChain(CenpQ_N!3,CenpQ_C!4,bound~no).CenpQChain(CenpQ_N!4,CenpQ_C!5,bound~no).CenpQ_C(CenpB,CenpO,CenpP,CenpQ_C,CenpQChain!5,bound~no)     0
+     CenpT(CenpM,CenpS,H3,CenpTChain!1,bound~no).CenpTChain(CenpT!1,Spc24!2,bound~no).CenpTChain(CenpT!2,Spc24!3,bound~no).CenpTChain(CenpT!3,Spc24!4,bound~no).CenpTChain(CenpT!4,Spc24!5,bound~no).CenpTChain(CenpT!5,Spc24!6,bound~no).CenpTChain(CenpT!6,Spc24!7,bound~no).CenpTChain(CenpT!7,Spc24!8,bound~no).CenpTChain(CenpT!8,Spc24!9,bound~no).CenpTChain(CenpT!9,Spc24!10,bound~no).CenpTChain(CenpT!10,Spc24!11,bound~no).CenpTChain(CenpT!11,Spc24!12,bound~no).CenpTChain(CenpT!12,Spc24!13,bound~no).CenpTChain(CenpT!13,Spc24!14,bound~no).CenpTChain(CenpT!14,Spc24!15,bound~no).CenpTChain(CenpT!15,Spc24!16,bound~no).CenpTChain(CenpT!16,Spc24!17,bound~no).CenpTChain(CenpT!17,Spc24!18,bound~no).CenpTChain(CenpT!18,Spc24!19,bound~no).CenpTChain(CenpT!19,Spc24!20,bound~no).CenpTChain(CenpT!20,Spc24,bound~no)     0
+     CenpCChain(Nnf1,CenpC_N!1,bound~no).CenpCChain(Nnf1!1,CenpC_N!2,bound~no).CenpCChain(Nnf1!2,CenpC_N!3,bound~no).CenpCChain(Nnf1!3,CenpC_N!4,bound~no).CenpC_N(CenpA,CenpC_C!5,CenpCChain!4,bound~no).CenpCChain(Nnf1!5,CenpC_N!6,bound~no).CenpCChain(Nnf1!6,CenpC_N!7,bound~no).CenpCChain(Nnf1!7,CenpC_N!8,bound~no).CenpCChain(Nnf1!8,CenpC_N!9,bound~no).CenpC_C(CenpB,CenpC_N!9,CenpC_C,bound~no)     0
+     Apc1(Apc2!1,Apc4!2,Apc5!3,Apc11!4,bound~no).Apc2(Cdc20,Apc1!1,Apc3!5,Apc7!6,Apc8!7,Apc10!8,Apc11!9,bound~no).Apc3(BubR1,Apc2!5,bound~no).Apc4(BubR1,Apc1!2,Apc5!10,Apc12!11,bound~no).Apc5(BubR1,Apc1!3,Apc4!10,Apc12!12,Apc13!13,bound~no).Apc6(Apc12!14,bound~no).Apc7(Apc2!6,Apc12!15,Apc13!16,bound~no).Apc8(Apc2!7,Apc12!17,Apc13!18,bound~no).Apc10(Apc2!8,bound~no).Apc11(Apc1!4,Apc2!9,bound~no).Apc12(Apc4!11,Apc5!12,Apc6!14,Apc7!15,Apc8!17,Apc13!19,bound~no).Apc13(Apc5!13,Apc7!16,Apc8!18,Apc12!19,bound~no)     0
+     Mad2(Zw10,Rod1,Mad1!1,Cdc20,bound~no).Mad1(Zw10,Rod1,Bub1,Mad1!2,Mad2!1,bound~no).Mad1(Zw10,Rod1,Bub1,Mad1!2,Mad2!3,bound~no).Mad2(Zw10,Rod1,Mad1!3,Cdc20,bound~no)     0
+     Rod1(Zwilch!2,Zw10!1,BubR1,Mad1,Mad2,bound~no).Zwilch(Zwint!5,Zw10!3,Rod1!2,bound~no).Zw10(Zwint!4,Zwilch!3,Rod1!1,Knl1,BubR1,Mad1,Mad2,bound~no).Zwint(Mis12,Zwilch!5,Zw10!4,Knl1,bound~no)     0
+end seed species
 
 begin reaction rules
 
@@ -89,18 +219,18 @@ begin reaction rules
      CenpU(CenpM!1,bound~yes).CenpM(CenpU!1,bound~no)      ->      CenpU(CenpM!1,bound~yes).CenpM(CenpU!1,bound~yes)      k3
      CenpU(CenpI,bound~yes) + CenpI(CenpU)      ->      CenpU(CenpI!1,bound~yes).CenpI(CenpU!1)      k1
      CenpU(CenpI!1,bound~yes).CenpI(CenpU!1,bound~no)      ->      CenpU(CenpI!1,bound~yes).CenpI(CenpU!1,bound~yes)      k3
-     CenpU(CenpQ-N,bound~yes) + CenpQ-N(CenpU)      ->      CenpU(CenpQ-N!1,bound~yes).CenpQ-N(CenpU!1)      k1
-     CenpU(CenpQ-N!1,bound~yes).CenpQ-N(CenpU!1,bound~no)      ->      CenpU(CenpQ-N!1,bound~yes).CenpQ-N(CenpU!1,bound~yes)      k3
+     CenpU(CenpQ_N,bound~yes) + CenpQ_N(CenpU)      ->      CenpU(CenpQ_N!1,bound~yes).CenpQ_N(CenpU!1)      k1
+     CenpU(CenpQ_N!1,bound~yes).CenpQ_N(CenpU!1,bound~no)      ->      CenpU(CenpQ_N!1,bound~yes).CenpQ_N(CenpU!1,bound~yes)      k3
      CenpB(CenpU,bound~yes) + CenpU(CenpB)      ->      CenpB(CenpU!1,bound~yes).CenpU(CenpB!1)      k1
      CenpB(CenpU!1,bound~yes).CenpU(CenpB!1,bound~no)      ->      CenpB(CenpU!1,bound~yes).CenpU(CenpB!1,bound~yes)      k3
      CenpB(CenpA,bound~yes) + CenpA(CenpB)      ->      CenpB(CenpA!1,bound~yes).CenpA(CenpB!1)      k1
      CenpB(CenpA!1,bound~yes).CenpA(CenpB!1,bound~no)      ->      CenpB(CenpA!1,bound~yes).CenpA(CenpB!1,bound~yes)      k3
      CenpB(CenpW,bound~yes) + CenpW(CenpB)      ->      CenpB(CenpW!1,bound~yes).CenpW(CenpB!1)      k1
      CenpB(CenpW!1,bound~yes).CenpW(CenpB!1,bound~no)      ->      CenpB(CenpW!1,bound~yes).CenpW(CenpB!1,bound~yes)      k3
-     CenpB(CenpQ-C,bound~yes) + CenpQ-C(CenpB)      ->      CenpB(CenpQ-C!1,bound~yes).CenpQ-C(CenpB!1)      k1
-     CenpB(CenpQ-C!1,bound~yes).CenpQ-C(CenpB!1,bound~no)      ->      CenpB(CenpQ-C!1,bound~yes).CenpQ-C(CenpB!1,bound~yes)      k3
-     CenpB(CenpC-C,bound~yes) + CenpC-C(CenpB)      ->      CenpB(CenpC-C!1,bound~yes).CenpC-C(CenpB!1)      k1
-     CenpB(CenpC-C!1,bound~yes).CenpC-C(CenpB!1,bound~no)      ->      CenpB(CenpC-C!1,bound~yes).CenpC-C(CenpB!1,bound~yes)      k3
+     CenpB(CenpQ_C,bound~yes) + CenpQ_C(CenpB)      ->      CenpB(CenpQ_C!1,bound~yes).CenpQ_C(CenpB!1)      k1
+     CenpB(CenpQ_C!1,bound~yes).CenpQ_C(CenpB!1,bound~no)      ->      CenpB(CenpQ_C!1,bound~yes).CenpQ_C(CenpB!1,bound~yes)      k3
+     CenpB(CenpC_C,bound~yes) + CenpC_C(CenpB)      ->      CenpB(CenpC_C!1,bound~yes).CenpC_C(CenpB!1)      k1
+     CenpB(CenpC_C!1,bound~yes).CenpC_C(CenpB!1,bound~no)      ->      CenpB(CenpC_C!1,bound~yes).CenpC_C(CenpB!1,bound~yes)      k3
      CenpK(CenpU,bound~yes) + CenpU(CenpK)      ->      CenpK(CenpU!1,bound~yes).CenpU(CenpK!1)      k1
      CenpK(CenpU!1,bound~yes).CenpU(CenpK!1,bound~no)      ->      CenpK(CenpU!1,bound~yes).CenpU(CenpK!1,bound~yes)      k3
      CenpK(CenpO,bound~yes) + CenpO(CenpK)      ->      CenpK(CenpO!1,bound~yes).CenpO(CenpK!1)      k1
@@ -115,10 +245,10 @@ begin reaction rules
      CenpO(CenpK!1,bound~yes).CenpK(CenpO!1,bound~no)      ->      CenpO(CenpK!1,bound~yes).CenpK(CenpO!1,bound~yes)      k3
      CenpO(CenpP,bound~yes) + CenpP(CenpO)      ->      CenpO(CenpP!1,bound~yes).CenpP(CenpO!1)      k1
      CenpO(CenpP!1,bound~yes).CenpP(CenpO!1,bound~no)      ->      CenpO(CenpP!1,bound~yes).CenpP(CenpO!1,bound~yes)      k3
-     CenpO(CenpQ-N,bound~yes) + CenpQ-N(CenpO)      ->      CenpO(CenpQ-N!1,bound~yes).CenpQ-N(CenpO!1)      k1
-     CenpO(CenpQ-N!1,bound~yes).CenpQ-N(CenpO!1,bound~no)      ->      CenpO(CenpQ-N!1,bound~yes).CenpQ-N(CenpO!1,bound~yes)      k3
-     CenpO(CenpQ-C,bound~yes) + CenpQ-C(CenpO)      ->      CenpO(CenpQ-C!1,bound~yes).CenpQ-C(CenpO!1)      k1
-     CenpO(CenpQ-C!1,bound~yes).CenpQ-C(CenpO!1,bound~no)      ->      CenpO(CenpQ-C!1,bound~yes).CenpQ-C(CenpO!1,bound~yes)      k3
+     CenpO(CenpQ_N,bound~yes) + CenpQ_N(CenpO)      ->      CenpO(CenpQ_N!1,bound~yes).CenpQ_N(CenpO!1)      k1
+     CenpO(CenpQ_N!1,bound~yes).CenpQ_N(CenpO!1,bound~no)      ->      CenpO(CenpQ_N!1,bound~yes).CenpQ_N(CenpO!1,bound~yes)      k3
+     CenpO(CenpQ_C,bound~yes) + CenpQ_C(CenpO)      ->      CenpO(CenpQ_C!1,bound~yes).CenpQ_C(CenpO!1)      k1
+     CenpO(CenpQ_C!1,bound~yes).CenpQ_C(CenpO!1,bound~no)      ->      CenpO(CenpQ_C!1,bound~yes).CenpQ_C(CenpO!1,bound~yes)      k3
      CenpR(CenpU,bound~yes) + CenpU(CenpR)      ->      CenpR(CenpU!1,bound~yes).CenpU(CenpR!1)      k1
      CenpR(CenpU!1,bound~yes).CenpU(CenpR!1,bound~no)      ->      CenpR(CenpU!1,bound~yes).CenpU(CenpR!1,bound~yes)      k3
      CenpR(CenpK,bound~yes) + CenpK(CenpR)      ->      CenpR(CenpK!1,bound~yes).CenpK(CenpR!1)      k1
@@ -127,8 +257,8 @@ begin reaction rules
      CenpP(CenpU!1,bound~yes).CenpU(CenpP!1,bound~no)      ->      CenpP(CenpU!1,bound~yes).CenpU(CenpP!1,bound~yes)      k3
      CenpP(CenpO,bound~yes) + CenpO(CenpP)      ->      CenpP(CenpO!1,bound~yes).CenpO(CenpP!1)      k1
      CenpP(CenpO!1,bound~yes).CenpO(CenpP!1,bound~no)      ->      CenpP(CenpO!1,bound~yes).CenpO(CenpP!1,bound~yes)      k3
-     CenpP(CenpQ-C,bound~yes) + CenpQ-C(CenpP)      ->      CenpP(CenpQ-C!1,bound~yes).CenpQ-C(CenpP!1)      k1
-     CenpP(CenpQ-C!1,bound~yes).CenpQ-C(CenpP!1,bound~no)      ->      CenpP(CenpQ-C!1,bound~yes).CenpQ-C(CenpP!1,bound~yes)      k3
+     CenpP(CenpQ_C,bound~yes) + CenpQ_C(CenpP)      ->      CenpP(CenpQ_C!1,bound~yes).CenpQ_C(CenpP!1)      k1
+     CenpP(CenpQ_C!1,bound~yes).CenpQ_C(CenpP!1,bound~no)      ->      CenpP(CenpQ_C!1,bound~yes).CenpQ_C(CenpP!1,bound~yes)      k3
      CenpA(CenpB,bound~yes) + CenpB(CenpA)      ->      CenpA(CenpB!1,bound~yes).CenpB(CenpA!1)      k1
      CenpA(CenpB!1,bound~yes).CenpB(CenpA!1,bound~no)      ->      CenpA(CenpB!1,bound~yes).CenpB(CenpA!1,bound~yes)      k3
      CenpA(CenpN,bound~yes) + CenpN(CenpA)      ->      CenpA(CenpN!1,bound~yes).CenpN(CenpA!1)      k1
@@ -137,8 +267,8 @@ begin reaction rules
      CenpA(H2A!1,bound~yes).H2A(CenpA!1,bound~no)      ->      CenpA(H2A!1,bound~yes).H2A(CenpA!1,bound~yes)      k3
      CenpA(H4,bound~yes) + H4(CenpA)      ->      CenpA(H4!1,bound~yes).H4(CenpA!1)      k1
      CenpA(H4!1,bound~yes).H4(CenpA!1,bound~no)      ->      CenpA(H4!1,bound~yes).H4(CenpA!1,bound~yes)      k3
-     CenpA(CenpC-N,bound~yes) + CenpC-N(CenpA)      ->      CenpA(CenpC-N!1,bound~yes).CenpC-N(CenpA!1)      k1
-     CenpA(CenpC-N!1,bound~yes).CenpC-N(CenpA!1,bound~no)      ->      CenpA(CenpC-N!1,bound~yes).CenpC-N(CenpA!1,bound~yes)      k3
+     CenpA(CenpC_N,bound~yes) + CenpC_N(CenpA)      ->      CenpA(CenpC_N!1,bound~yes).CenpC_N(CenpA!1)      k1
+     CenpA(CenpC_N!1,bound~yes).CenpC_N(CenpA!1,bound~no)      ->      CenpA(CenpC_N!1,bound~yes).CenpC_N(CenpA!1,bound~yes)      k3
      CenpM(CenpU,bound~yes) + CenpU(CenpM)      ->      CenpM(CenpU!1,bound~yes).CenpU(CenpM!1)      k1
      CenpM(CenpU!1,bound~yes).CenpU(CenpM!1,bound~no)      ->      CenpM(CenpU!1,bound~yes).CenpU(CenpM!1,bound~yes)      k3
      CenpM(CenpT,bound~yes) + CenpT(CenpM)      ->      CenpM(CenpT!1,bound~yes).CenpT(CenpM!1)      k1
@@ -447,48 +577,48 @@ begin reaction rules
      Apc13(Apc8!1,bound~yes).Apc8(Apc13!1,bound~no)      ->      Apc13(Apc8!1,bound~yes).Apc8(Apc13!1,bound~yes)      k3
      Apc13(Apc12,bound~yes) + Apc12(Apc13)      ->      Apc13(Apc12!1,bound~yes).Apc12(Apc13!1)      k1
      Apc13(Apc12!1,bound~yes).Apc12(Apc13!1,bound~no)      ->      Apc13(Apc12!1,bound~yes).Apc12(Apc13!1,bound~yes)      k3
-     CenpQ-N(CenpU,bound~yes) + CenpU(CenpQ-N)      ->      CenpQ-N(CenpU!1,bound~yes).CenpU(CenpQ-N!1)      k1
-     CenpQ-N(CenpU!1,bound~yes).CenpU(CenpQ-N!1,bound~no)      ->      CenpQ-N(CenpU!1,bound~yes).CenpU(CenpQ-N!1,bound~yes)      k3
-     CenpQ-N(CenpO,bound~yes) + CenpO(CenpQ-N)      ->      CenpQ-N(CenpO!1,bound~yes).CenpO(CenpQ-N!1)      k1
-     CenpQ-N(CenpO!1,bound~yes).CenpO(CenpQ-N!1,bound~no)      ->      CenpQ-N(CenpO!1,bound~yes).CenpO(CenpQ-N!1,bound~yes)      k3
-     CenpQ-N(CenpQ-N,bound~yes) + CenpQ-N(CenpQ-N)      ->      CenpQ-N(CenpQ-N!1,bound~yes).CenpQ-N(CenpQ-N!1)      k1
-     CenpQ-N(CenpQ-N!1,bound~yes).CenpQ-N(CenpQ-N!1,bound~no)      ->      CenpQ-N(CenpQ-N!1,bound~yes).CenpQ-N(CenpQ-N!1,bound~yes)      k3
-     CenpQ-N(CenpQChain,bound~yes) + CenpQChain(CenpQ-N)      ->      CenpQ-N(CenpQChain!1,bound~yes).CenpQChain(CenpQ-N!1)      k1
-     CenpQ-N(CenpQChain!1,bound~yes).CenpQChain(CenpQ-N!1,bound~no)      ->      CenpQ-N(CenpQChain!1,bound~yes).CenpQChain(CenpQ-N!1,bound~yes)      k3
-     CenpQ-C(CenpB,bound~yes) + CenpB(CenpQ-C)      ->      CenpQ-C(CenpB!1,bound~yes).CenpB(CenpQ-C!1)      k1
-     CenpQ-C(CenpB!1,bound~yes).CenpB(CenpQ-C!1,bound~no)      ->      CenpQ-C(CenpB!1,bound~yes).CenpB(CenpQ-C!1,bound~yes)      k3
-     CenpQ-C(CenpO,bound~yes) + CenpO(CenpQ-C)      ->      CenpQ-C(CenpO!1,bound~yes).CenpO(CenpQ-C!1)      k1
-     CenpQ-C(CenpO!1,bound~yes).CenpO(CenpQ-C!1,bound~no)      ->      CenpQ-C(CenpO!1,bound~yes).CenpO(CenpQ-C!1,bound~yes)      k3
-     CenpQ-C(CenpP,bound~yes) + CenpP(CenpQ-C)      ->      CenpQ-C(CenpP!1,bound~yes).CenpP(CenpQ-C!1)      k1
-     CenpQ-C(CenpP!1,bound~yes).CenpP(CenpQ-C!1,bound~no)      ->      CenpQ-C(CenpP!1,bound~yes).CenpP(CenpQ-C!1,bound~yes)      k3
-     CenpQ-C(CenpQ-C,bound~yes) + CenpQ-C(CenpQ-C)      ->      CenpQ-C(CenpQ-C!1,bound~yes).CenpQ-C(CenpQ-C!1)      k1
-     CenpQ-C(CenpQ-C!1,bound~yes).CenpQ-C(CenpQ-C!1,bound~no)      ->      CenpQ-C(CenpQ-C!1,bound~yes).CenpQ-C(CenpQ-C!1,bound~yes)      k3
-     CenpQ-C(CenpQChain,bound~yes) + CenpQChain(CenpQ-C)      ->      CenpQ-C(CenpQChain!1,bound~yes).CenpQChain(CenpQ-C!1)      k1
-     CenpQ-C(CenpQChain!1,bound~yes).CenpQChain(CenpQ-C!1,bound~no)      ->      CenpQ-C(CenpQChain!1,bound~yes).CenpQChain(CenpQ-C!1,bound~yes)      k3
-     CenpQChain(CenpQ-N,bound~yes) + CenpQ-N(CenpQChain)      ->      CenpQChain(CenpQ-N!1,bound~yes).CenpQ-N(CenpQChain!1)      k1
-     CenpQChain(CenpQ-N!1,bound~yes).CenpQ-N(CenpQChain!1,bound~no)      ->      CenpQChain(CenpQ-N!1,bound~yes).CenpQ-N(CenpQChain!1,bound~yes)      k3
-     CenpQChain(CenpQ-C,bound~yes) + CenpQ-C(CenpQChain)      ->      CenpQChain(CenpQ-C!1,bound~yes).CenpQ-C(CenpQChain!1)      k1
-     CenpQChain(CenpQ-C!1,bound~yes).CenpQ-C(CenpQChain!1,bound~no)      ->      CenpQChain(CenpQ-C!1,bound~yes).CenpQ-C(CenpQChain!1,bound~yes)      k3
+     CenpQ_N(CenpU,bound~yes) + CenpU(CenpQ_N)      ->      CenpQ_N(CenpU!1,bound~yes).CenpU(CenpQ_N!1)      k1
+     CenpQ_N(CenpU!1,bound~yes).CenpU(CenpQ_N!1,bound~no)      ->      CenpQ_N(CenpU!1,bound~yes).CenpU(CenpQ_N!1,bound~yes)      k3
+     CenpQ_N(CenpO,bound~yes) + CenpO(CenpQ_N)      ->      CenpQ_N(CenpO!1,bound~yes).CenpO(CenpQ_N!1)      k1
+     CenpQ_N(CenpO!1,bound~yes).CenpO(CenpQ_N!1,bound~no)      ->      CenpQ_N(CenpO!1,bound~yes).CenpO(CenpQ_N!1,bound~yes)      k3
+     CenpQ_N(CenpQ_N,bound~yes) + CenpQ_N(CenpQ_N)      ->      CenpQ_N(CenpQ_N!1,bound~yes).CenpQ_N(CenpQ_N!1)      k1
+     CenpQ_N(CenpQ_N!1,bound~yes).CenpQ_N(CenpQ_N!1,bound~no)      ->      CenpQ_N(CenpQ_N!1,bound~yes).CenpQ_N(CenpQ_N!1,bound~yes)      k3
+     CenpQ_N(CenpQChain,bound~yes) + CenpQChain(CenpQ_N)      ->      CenpQ_N(CenpQChain!1,bound~yes).CenpQChain(CenpQ_N!1)      k1
+     CenpQ_N(CenpQChain!1,bound~yes).CenpQChain(CenpQ_N!1,bound~no)      ->      CenpQ_N(CenpQChain!1,bound~yes).CenpQChain(CenpQ_N!1,bound~yes)      k3
+     CenpQ_C(CenpB,bound~yes) + CenpB(CenpQ_C)      ->      CenpQ_C(CenpB!1,bound~yes).CenpB(CenpQ_C!1)      k1
+     CenpQ_C(CenpB!1,bound~yes).CenpB(CenpQ_C!1,bound~no)      ->      CenpQ_C(CenpB!1,bound~yes).CenpB(CenpQ_C!1,bound~yes)      k3
+     CenpQ_C(CenpO,bound~yes) + CenpO(CenpQ_C)      ->      CenpQ_C(CenpO!1,bound~yes).CenpO(CenpQ_C!1)      k1
+     CenpQ_C(CenpO!1,bound~yes).CenpO(CenpQ_C!1,bound~no)      ->      CenpQ_C(CenpO!1,bound~yes).CenpO(CenpQ_C!1,bound~yes)      k3
+     CenpQ_C(CenpP,bound~yes) + CenpP(CenpQ_C)      ->      CenpQ_C(CenpP!1,bound~yes).CenpP(CenpQ_C!1)      k1
+     CenpQ_C(CenpP!1,bound~yes).CenpP(CenpQ_C!1,bound~no)      ->      CenpQ_C(CenpP!1,bound~yes).CenpP(CenpQ_C!1,bound~yes)      k3
+     CenpQ_C(CenpQ_C,bound~yes) + CenpQ_C(CenpQ_C)      ->      CenpQ_C(CenpQ_C!1,bound~yes).CenpQ_C(CenpQ_C!1)      k1
+     CenpQ_C(CenpQ_C!1,bound~yes).CenpQ_C(CenpQ_C!1,bound~no)      ->      CenpQ_C(CenpQ_C!1,bound~yes).CenpQ_C(CenpQ_C!1,bound~yes)      k3
+     CenpQ_C(CenpQChain,bound~yes) + CenpQChain(CenpQ_C)      ->      CenpQ_C(CenpQChain!1,bound~yes).CenpQChain(CenpQ_C!1)      k1
+     CenpQ_C(CenpQChain!1,bound~yes).CenpQChain(CenpQ_C!1,bound~no)      ->      CenpQ_C(CenpQChain!1,bound~yes).CenpQChain(CenpQ_C!1,bound~yes)      k3
+     CenpQChain(CenpQ_N,bound~yes) + CenpQ_N(CenpQChain)      ->      CenpQChain(CenpQ_N!1,bound~yes).CenpQ_N(CenpQChain!1)      k1
+     CenpQChain(CenpQ_N!1,bound~yes).CenpQ_N(CenpQChain!1,bound~no)      ->      CenpQChain(CenpQ_N!1,bound~yes).CenpQ_N(CenpQChain!1,bound~yes)      k3
+     CenpQChain(CenpQ_C,bound~yes) + CenpQ_C(CenpQChain)      ->      CenpQChain(CenpQ_C!1,bound~yes).CenpQ_C(CenpQChain!1)      k1
+     CenpQChain(CenpQ_C!1,bound~yes).CenpQ_C(CenpQChain!1,bound~no)      ->      CenpQChain(CenpQ_C!1,bound~yes).CenpQ_C(CenpQChain!1,bound~yes)      k3
      CenpTChain(CenpT,bound~yes) + CenpT(CenpTChain)      ->      CenpTChain(CenpT!1,bound~yes).CenpT(CenpTChain!1)      k1
      CenpTChain(CenpT!1,bound~yes).CenpT(CenpTChain!1,bound~no)      ->      CenpTChain(CenpT!1,bound~yes).CenpT(CenpTChain!1,bound~yes)      k3
      CenpTChain(Spc24,bound~yes) + Spc24(CenpTChain)      ->      CenpTChain(Spc24!1,bound~yes).Spc24(CenpTChain!1)      k1
      CenpTChain(Spc24!1,bound~yes).Spc24(CenpTChain!1,bound~no)      ->      CenpTChain(Spc24!1,bound~yes).Spc24(CenpTChain!1,bound~yes)      k3
-     CenpC-N(CenpA,bound~yes) + CenpA(CenpC-N)      ->      CenpC-N(CenpA!1,bound~yes).CenpA(CenpC-N!1)      k1
-     CenpC-N(CenpA!1,bound~yes).CenpA(CenpC-N!1,bound~no)      ->      CenpC-N(CenpA!1,bound~yes).CenpA(CenpC-N!1,bound~yes)      k3
-     CenpC-N(CenpC-C,bound~yes) + CenpC-C(CenpC-N)      ->      CenpC-N(CenpC-C!1,bound~yes).CenpC-C(CenpC-N!1)      k1
-     CenpC-N(CenpC-C!1,bound~yes).CenpC-C(CenpC-N!1,bound~no)      ->      CenpC-N(CenpC-C!1,bound~yes).CenpC-C(CenpC-N!1,bound~yes)      k3
-     CenpC-N(CenpCChain,bound~yes) + CenpCChain(CenpC-N)      ->      CenpC-N(CenpCChain!1,bound~yes).CenpCChain(CenpC-N!1)      k1
-     CenpC-N(CenpCChain!1,bound~yes).CenpCChain(CenpC-N!1,bound~no)      ->      CenpC-N(CenpCChain!1,bound~yes).CenpCChain(CenpC-N!1,bound~yes)      k3
-     CenpC-C(CenpB,bound~yes) + CenpB(CenpC-C)      ->      CenpC-C(CenpB!1,bound~yes).CenpB(CenpC-C!1)      k1
-     CenpC-C(CenpB!1,bound~yes).CenpB(CenpC-C!1,bound~no)      ->      CenpC-C(CenpB!1,bound~yes).CenpB(CenpC-C!1,bound~yes)      k3
-     CenpC-C(CenpC-N,bound~yes) + CenpC-N(CenpC-C)      ->      CenpC-C(CenpC-N!1,bound~yes).CenpC-N(CenpC-C!1)      k1
-     CenpC-C(CenpC-N!1,bound~yes).CenpC-N(CenpC-C!1,bound~no)      ->      CenpC-C(CenpC-N!1,bound~yes).CenpC-N(CenpC-C!1,bound~yes)      k3
-     CenpC-C(CenpC-C,bound~yes) + CenpC-C(CenpC-C)      ->      CenpC-C(CenpC-C!1,bound~yes).CenpC-C(CenpC-C!1)      k1
-     CenpC-C(CenpC-C!1,bound~yes).CenpC-C(CenpC-C!1,bound~no)      ->      CenpC-C(CenpC-C!1,bound~yes).CenpC-C(CenpC-C!1,bound~yes)      k3
+     CenpC_N(CenpA,bound~yes) + CenpA(CenpC_N)      ->      CenpC_N(CenpA!1,bound~yes).CenpA(CenpC_N!1)      k1
+     CenpC_N(CenpA!1,bound~yes).CenpA(CenpC_N!1,bound~no)      ->      CenpC_N(CenpA!1,bound~yes).CenpA(CenpC_N!1,bound~yes)      k3
+     CenpC_N(CenpC_C,bound~yes) + CenpC_C(CenpC_N)      ->      CenpC_N(CenpC_C!1,bound~yes).CenpC_C(CenpC_N!1)      k1
+     CenpC_N(CenpC_C!1,bound~yes).CenpC_C(CenpC_N!1,bound~no)      ->      CenpC_N(CenpC_C!1,bound~yes).CenpC_C(CenpC_N!1,bound~yes)      k3
+     CenpC_N(CenpCChain,bound~yes) + CenpCChain(CenpC_N)      ->      CenpC_N(CenpCChain!1,bound~yes).CenpCChain(CenpC_N!1)      k1
+     CenpC_N(CenpCChain!1,bound~yes).CenpCChain(CenpC_N!1,bound~no)      ->      CenpC_N(CenpCChain!1,bound~yes).CenpCChain(CenpC_N!1,bound~yes)      k3
+     CenpC_C(CenpB,bound~yes) + CenpB(CenpC_C)      ->      CenpC_C(CenpB!1,bound~yes).CenpB(CenpC_C!1)      k1
+     CenpC_C(CenpB!1,bound~yes).CenpB(CenpC_C!1,bound~no)      ->      CenpC_C(CenpB!1,bound~yes).CenpB(CenpC_C!1,bound~yes)      k3
+     CenpC_C(CenpC_N,bound~yes) + CenpC_N(CenpC_C)      ->      CenpC_C(CenpC_N!1,bound~yes).CenpC_N(CenpC_C!1)      k1
+     CenpC_C(CenpC_N!1,bound~yes).CenpC_N(CenpC_C!1,bound~no)      ->      CenpC_C(CenpC_N!1,bound~yes).CenpC_N(CenpC_C!1,bound~yes)      k3
+     CenpC_C(CenpC_C,bound~yes) + CenpC_C(CenpC_C)      ->      CenpC_C(CenpC_C!1,bound~yes).CenpC_C(CenpC_C!1)      k1
+     CenpC_C(CenpC_C!1,bound~yes).CenpC_C(CenpC_C!1,bound~no)      ->      CenpC_C(CenpC_C!1,bound~yes).CenpC_C(CenpC_C!1,bound~yes)      k3
      CenpCChain(Nnf1,bound~yes) + Nnf1(CenpCChain)      ->      CenpCChain(Nnf1!1,bound~yes).Nnf1(CenpCChain!1)      k1
      CenpCChain(Nnf1!1,bound~yes).Nnf1(CenpCChain!1,bound~no)      ->      CenpCChain(Nnf1!1,bound~yes).Nnf1(CenpCChain!1,bound~yes)      k3
-     CenpCChain(CenpC-N,bound~yes) + CenpC-N(CenpCChain)      ->      CenpCChain(CenpC-N!1,bound~yes).CenpC-N(CenpCChain!1)      k1
-     CenpCChain(CenpC-N!1,bound~yes).CenpC-N(CenpCChain!1,bound~no)      ->      CenpCChain(CenpC-N!1,bound~yes).CenpC-N(CenpCChain!1,bound~yes)      k3
+     CenpCChain(CenpC_N,bound~yes) + CenpC_N(CenpCChain)      ->      CenpCChain(CenpC_N!1,bound~yes).CenpC_N(CenpCChain!1)      k1
+     CenpCChain(CenpC_N!1,bound~yes).CenpC_N(CenpCChain!1,bound~no)      ->      CenpCChain(CenpC_N!1,bound~yes).CenpC_N(CenpCChain!1,bound~yes)      k3
      Ndc80Chain2(Spc24,bound~yes) + Spc24(Ndc80Chain2)      ->      Ndc80Chain2(Spc24!1,bound~yes).Spc24(Ndc80Chain2!1)      k1
      Ndc80Chain2(Spc24!1,bound~yes).Spc24(Ndc80Chain2!1,bound~no)      ->      Ndc80Chain2(Spc24!1,bound~yes).Spc24(Ndc80Chain2!1,bound~yes)      k3
      Ndc80Chain2(Hec1,bound~yes) + Hec1(Ndc80Chain2)      ->      Ndc80Chain2(Hec1!1,bound~yes).Hec1(Ndc80Chain2!1)      k1
@@ -497,82 +627,16 @@ begin reaction rules
      Ndc80Chain2(Ndc80Chain2!1,bound~yes).Ndc80Chain2(Ndc80Chain2!1,bound~no)      ->      Ndc80Chain2(Ndc80Chain2!1,bound~yes).Ndc80Chain2(Ndc80Chain2!1,bound~yes)      k3
     Ndc80Chain2(Spc24!1,bound~yes).Ndc80Chain2(Hec1!1,bound~no)      ->      Ndc80Chain2(Spc24!1,bound~yes).Ndc80Chain2(Hec1!1,bound~yes)      k3 
      Ndc80Chain2(Hec1!1,bound~yes).Ndc80Chain2(Spc24!1,bound~no)      ->      Ndc80Chain2(Hec1!1,bound~yes).Ndc80Chain2(Spc24!1,bound~yes)      k3 
-     CenpQChain(CenpQ-N!1,bound~yes).CenpQChain(CenpQ-C!1,bound~no)      ->      CenpQChain(CenpQ-N!1,bound~yes).CenpQChain(CenpQ-C!1,bound~yes)      k3 
-     CenpQChain(CenpQ-C!1,bound~yes).CenpQChain(CenpQ-N!1,bound~no)      ->      CenpQChain(CenpQ-C!1,bound~yes).CenpQChain(CenpQ-N!1,bound~yes)      k3 
+     CenpQChain(CenpQ_N!1,bound~yes).CenpQChain(CenpQ_C!1,bound~no)      ->      CenpQChain(CenpQ_N!1,bound~yes).CenpQChain(CenpQ_C!1,bound~yes)      k3 
+     CenpQChain(CenpQ_C!1,bound~yes).CenpQChain(CenpQ_N!1,bound~no)      ->      CenpQChain(CenpQ_C!1,bound~yes).CenpQChain(CenpQ_N!1,bound~yes)      k3 
      CenpTChain(CenpT!1,bound~yes).CenpTChain(Spc24!1,bound~no)      ->      CenpTChain(CenpT!1,bound~yes).CenpTChain(Spc24!1,bound~yes)      k3 
      CenpTChain(Spc24!1,bound~yes).CenpTChain(CenpT!1,bound~no)      ->      CenpTChain(Spc24!1,bound~yes).CenpTChain(CenpT!1,bound~yes)      k3 
-     CenpCChain(Nnf1!1,bound~yes).CenpCChain(CenpC-N!1,bound~no)      ->      CenpCChain(Nnf1!1,bound~yes).CenpCChain(CenpC-N!1,bound~yes)      k3
-     CenpCChain(CenpC-N!1,bound~yes).CenpCChain(Nnf1!1,bound~no)      ->      CenpCChain(CenpC-N!1,bound~yes).CenpCChain(Nnf1!1,bound~yes)      k3
-     CenpCChain(Nnf1!1,bound~yes).CenpC-N(CenpCChain!1,bound~no)      ->      CenpCChain(Nnf1!1,bound~yes).CenpC-N(CenpCChain!1,bound~yes)      k3
+     CenpCChain(Nnf1!1,bound~yes).CenpCChain(CenpC_N!1,bound~no)      ->      CenpCChain(Nnf1!1,bound~yes).CenpCChain(CenpC_N!1,bound~yes)      k3
+     CenpCChain(CenpC_N!1,bound~yes).CenpCChain(Nnf1!1,bound~no)      ->      CenpCChain(CenpC_N!1,bound~yes).CenpCChain(Nnf1!1,bound~yes)      k3
+     CenpCChain(Nnf1!1,bound~yes).CenpC_N(CenpCChain!1,bound~no)      ->      CenpCChain(Nnf1!1,bound~yes).CenpC_N(CenpCChain!1,bound~yes)      k3
 
 #Dissoziationsregeln
 
 end reaction rules
 
-
-begin parameters
-
-     CenpU0     6
-     CenpB0     6
-     CenpK0     6
-     CenpO0     6
-     CenpR0     6
-     CenpP0     6
-     CenpA0     0
-     CenpM0     6
-     CenpT0     0
-     CenpW0     6
-     CenpN0     2
-     CenpI0     0
-     CenpS0     6
-     H2A0     0
-     H2B0     0
-     H30     0
-     H40     0
-     CenpX0     0
-     Nnf10     0
-     Mis120     0
-     Dsn10     0
-     Zwint0     0
-     Zwilch0     0
-     Zw100     0
-     Nsl10     0
-     Rod10     0
-     Knl10     6
-     Spc240     0
-     Spc250     0
-     Hec10     0
-     Nuf20     0
-     BubR10     6
-     Bub10     6
-     Mps10     6
-     Bub30     6
-     Mad10     0
-     Mad20     12
-     Cdc200     12
-     Apc10     0
-     Apc20     0
-     Apc30     0
-     Apc40     0
-     Apc50     0
-     Apc60     0
-     Apc70     0
-     Apc80     0
-     Apc100     0
-     Apc110     0
-     Apc120     0
-     Apc130     0
-     CenpQ-N0     0
-     CenpQ-C0     0
-     CenpQChain0     0
-     CenpTChain0     0
-     CenpC-N0     0
-     CenpC-C0     0
-     CenpCChain0     0
-     Ndc80Chain20     0
-
-     k1      1.5e-2
-     k2      1.5e-7
-     k3      1.5
-
-end parameters
+end model
