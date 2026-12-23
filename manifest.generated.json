@@ -8105,7 +8105,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": []
@@ -11451,7 +11451,7 @@
     "origin": "published",
     "visible": true,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [
@@ -18910,7 +18910,7 @@
     "origin": "published",
     "visible": false,
     "compatibility": {
-      "bng2": false,
+      "bng2": true,
       "nfsim": false,
       "excluded": false,
       "methods": [

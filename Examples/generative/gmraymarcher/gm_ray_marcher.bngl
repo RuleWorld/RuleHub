@@ -46,9 +46,18 @@ begin molecule types
 end molecule types
 
 begin seed species
-    Ray0() 0    Ray1() 0    Ray2() 0    Ray3() 0
-    Hit0() 0    Hit1() 0    Hit2() 0    Hit3() 0
-    Bright0() 0 Bright1() 0 Bright2() 0 Bright3() 0
+    Ray0() 0
+    Ray1() 0
+    Ray2() 0
+    Ray3() 0
+    Hit0() 0
+    Hit1() 0
+    Hit2() 0
+    Hit3() 0
+    Bright0() 0
+    Bright1() 0
+    Bright2() 0
+    Bright3() 0
 end seed species
 
 begin observables
